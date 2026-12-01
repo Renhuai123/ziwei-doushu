@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="194" viewBox="0 0 520 194" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">诸葛亮的名与字怎样取中道</title>
+  <desc id="desc">按倪师的讲法，名亮是太过，字孔明是小孔里发出的光，是不及。把名和字合起来看，取乎中道。</desc>
+  <rect width="520" height="194" rx="10" fill="#fbf9f3"/>
+  <g fill="none" stroke="#657974" stroke-width="2">
+    <path d="M132 100 V115 H388 V100 M260 115 V134"/>
+    <path d="M254 128 L260 134 L266 128"/>
+  </g>
+  <rect x="16" y="14" width="232" height="86" rx="8" fill="#f3e7d6"/>
+  <rect x="272" y="14" width="232" height="86" rx="8" fill="#e3eeec"/>
+  <rect x="122" y="139" width="276" height="41" rx="8" fill="#28534b"/>
+  <g font-family="sans-serif" text-anchor="middle" fill="#243733">
+    <g font-size="21" font-weight="bold">
+      <text x="132" y="45">名“亮”</text>
+      <text x="388" y="45">字“孔明”</text>
+    </g>
+    <g font-size="17">
+      <text x="132" y="77">名太亮，太过</text>
+      <text x="388" y="77">小孔里发出的光，不及</text>
+    </g>
+    <text x="260" y="166" font-size="20" fill="#ffffff">合看名与字，取乎中道</text>
+  </g>
+</svg>

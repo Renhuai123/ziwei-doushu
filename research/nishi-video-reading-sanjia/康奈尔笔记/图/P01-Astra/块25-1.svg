@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-labelledby="title desc">
+  <title id="title">听者怎样问回传话人</title>
+  <desc id="desc">听者问传话的人，敢不敢当着那位小姐的面再讲。下方两支是倪师在例子中对敢与不敢的判断。</desc>
+  <rect width="640" height="230" rx="12" fill="#faf8f1"/>
+  <path d="M320 91V116 M164 140V116H476V140" fill="none" stroke="#526d65" stroke-width="2.5"/>
+  <rect x="26" y="14" width="588" height="78" rx="10" fill="#24483e"/>
+  <rect x="26" y="139" width="276" height="75" rx="9" fill="#e0ede5"/>
+  <rect x="338" y="139" width="276" height="75" rx="9" fill="#f1e6d8"/>
+  <g text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="320" y="42" fill="#e1eee6" font-size="16">听话的人问传话人</text>
+    <text x="320" y="73" fill="#fff" font-size="21">敢当着那位小姐的面，说她背后讲过这话吗？</text>
+    <g fill="#203c32">
+      <text x="164" y="167" font-size="19" font-weight="bold">敢</text>
+      <text x="164" y="197" font-size="18">倪师说「这话是真的」</text>
+    </g>
+    <g fill="#4d3627">
+      <text x="476" y="167" font-size="19" font-weight="bold">不敢</text>
+      <text x="476" y="197" font-size="18">倪师说「邪言轻出于口」</text>
+    </g>
+  </g>
+</svg>

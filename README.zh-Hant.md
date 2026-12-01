@@ -40,7 +40,7 @@
 
 | | 章節 | 一句話 |
 |---|------|--------|
-| 一 | [本輪更新](#一本輪更新2026-11-21) | 17 集康奈爾筆記全文公開；193 幅黑板示意圖、26 張命盤逐格重畫；研究目錄首頁改成圖文版（11-13：160 萬幀逐幀精讀併入本倉） |
+| 一 | [本輪更新](#一本輪更新2026-12-01) | 三家 AI 各自獨立學完 17 集：51 份康奈爾筆記、3,121 張三家自畫示意圖、40 個三家並排案例（11-21：17 集康奈爾筆記全文公開；193 幅黑板示意圖、26 張命盤逐格重畫；研究目錄首頁改成圖文版（11-13：160 萬幀逐幀精讀併入本倉）） |
 | 二·新 | [13 維解讀數據集 v4.0](#二新13-維解讀數據集-v402026-10-15) | 2026-10-15 新版斷語，67.5 萬命盤，按年份下載 |
 | 二 | [51.8 萬命盤樣本數據集](#二518-萬命盤樣本數據集) | 規格、下載、用途、許可 |
 | 三 | [快速開始](#三快速開始) | 克隆到跑起來 |
@@ -55,7 +55,27 @@
 
 ---
 
-## 一、本輪更新（2026-11-21）
+## 一、本輪更新（2026-12-01）
+
+本輪請三家 AI——GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash——**各自獨立**把倪師《天紀》紫微 17 集學了一遍：23,282 句字幕每句配一幀畫面，切成 613 塊，一塊一塊寫康奈爾筆記，三家互相看不到對方寫的。三家 × 17 集 **51 份康奈爾筆記**、三家自己用程式碼畫的 **3,121 張示意圖**、17 集**三家並排對照**，全部放在 [`research/nishi-video-reading-sanjia/`](./research/nishi-video-reading-sanjia/README.md)（內容為簡體），首頁有 **40 個案例**：同一段課，三家各畫一張，並排看三家理解得一樣不一樣。
+
+這是合併出最終版之前的**三份原始筆記**；下一步是逐條合併，分歧的回課堂畫面重新核對。上一版逐幀精讀（下面「上一輪更新」）原樣保留。帶課堂畫面（已打碼）的網頁版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
+
+<div align="center">
+
+<table>
+<tr><th>案例</th><th>🟢 GPT-6.2 Astra</th><th>🟠 Kimi K3.1 Pro</th><th>🔵 DeepSeek V4.1 Flash</th></tr>
+<tr><td valign="top"><b>三方四正</b><br><sub>P03 · 20:27–22:43</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P03-Astra/%E5%9D%9714-1.svg" width="180" alt="P03 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P03-Kimi/%E5%9D%9714-1.svg" width="180" alt="P03 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P03-DeepSeek/%E5%9D%9714-1.svg" width="180" alt="P03 DeepSeek"></a></td></tr>
+<tr><td valign="top"><b>面相十二宮</b><br><sub>P09 · 29:46–31:23</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P09-23.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P09-Astra/%E5%9D%9723-2.svg" width="180" alt="P09 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P09-23.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P09-Kimi/%E5%9D%9723-2.svg" width="180" alt="P09 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P09-23.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P09-DeepSeek/%E5%9D%9723-1.svg" width="180" alt="P09 DeepSeek"></a></td></tr>
+<tr><td valign="top"><b>龍捲風三戶例</b><br><sub>P19 · 18:41–20:24</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P19-13.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P19-Astra/%E5%9D%9713-1.svg" width="180" alt="P19 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P19-13.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P19-Kimi/%E5%9D%9713-1.svg" width="180" alt="P19 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P19-13.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P19-DeepSeek/%E5%9D%9713-2.svg" width="180" alt="P19 DeepSeek"></a></td></tr>
+<tr><td valign="top"><b>中庭短喪偶相</b><br><sub>P17 · 32:58–35:13</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P17-24.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Astra/%E5%9D%9724-1.svg" width="180" alt="P17 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P17-24.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Kimi/%E5%9D%9724-1.svg" width="180" alt="P17 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P17-24.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-DeepSeek/%E5%9D%9724-1.svg" width="180" alt="P17 DeepSeek"></a></td></tr>
+</table>
+
+<sub>點圖進網站上那一塊的三家並排對照。圖都是 AI 自己畫的，可能畫錯。</sub>
+
+</div>
+
+### 上一輪更新（2026-11-21）
 
 本輪把倪師《天紀》紫微 17 集的**康奈爾筆記全文公開**，並給筆記配上我們**照講課重畫的圖**：黑板示意圖 **193 幅**、命例命盤 **26 張**，圖插在對應問答旁邊，圖文對照著讀。下面是 17 集裡挑出的 **16 個圖文案例**（每集 1 個）。
 
@@ -213,7 +233,7 @@
 
 **4. 研究目錄首頁改成圖文版** —— [`research/nishi-video-reading/`](./research/nishi-video-reading/README.md) 首頁現在是：17 集圖文筆記目錄（每集幾幅圖、幾張命盤）、**16 個圖文案例畫廊**（每集 1 個，點圖進那一集）、數字總覽、流程、片源上限、現狀與展望。
 
-### 上一輪更新（2026-11-13）
+### 更早一輪（2026-11-13）
 
 本輪把倪師《天紀》紫微 **17 集、1,604,675 幀**的逐幀精讀做完併入本倉：逐幀層 **133,731 窗全部跑滿**，17 集康奈爾筆記全部出稿，公開摘要 **344 條要點**發佈。原姊妹倉 nishi-ziwei-video-reading 連同提交歷史併到 [`research/nishi-video-reading/`](./research/nishi-video-reading/)，原倉庫歸檔只讀，後續更新都在本倉。
 

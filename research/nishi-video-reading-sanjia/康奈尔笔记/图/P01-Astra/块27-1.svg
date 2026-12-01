@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="440" viewBox="0 0 540 440" role="img" aria-labelledby="title desc">
+  <title id="title">第533句板书局部</title>
+  <desc id="desc">左边写着48，下方偏左圈着2天。右上方圈着神，形在神的下面。</desc>
+  <rect width="540" height="440" rx="8" fill="#36594f"/>
+  <g fill="none" stroke="#edf0df" stroke-width="2.5">
+    <ellipse cx="145" cy="339" rx="85" ry="59" transform="rotate(25 145 339)"/>
+    <ellipse cx="378" cy="124" rx="68" ry="79" transform="rotate(-14 378 124)"/>
+  </g>
+  <g fill="#f5f4e8" font-family="STKaiti, KaiTi, PingFang SC, sans-serif" text-anchor="middle">
+    <text x="183" y="250" font-size="50" transform="rotate(10 183 234)">48</text>
+    <text x="145" y="355" font-size="49" transform="rotate(14 145 338)">2天</text>
+    <text x="378" y="148" font-size="66">神</text>
+    <text x="392" y="263" font-size="61">形</text>
+  </g>
+</svg>

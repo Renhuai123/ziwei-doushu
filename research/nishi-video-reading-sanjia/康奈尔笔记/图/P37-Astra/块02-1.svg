@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 425' role='img' aria-labelledby='face-title'>
+<title id='face-title'>正面脸图的八处六神，按看图人的左右标注</title>
+<rect width='700' height='425' rx='12' fill='#faf8f2'/>
+<g stroke='#847261' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'>
+<path fill='#fff1dd' d='M258 171 Q250 91 350 88 Q450 91 442 171 L434 242 Q426 308 350 339 Q274 308 266 242 Z'/>
+<path d='M261 183 Q239 174 247 208 Q251 231 266 237 M439 183 Q461 174 453 208 Q449 231 434 237 M261 169 Q278 150 288 123 Q350 145 412 123 Q425 149 439 169'/>
+<path d='M281 187 Q301 176 320 184 M380 184 Q399 176 419 187 M287 198 Q303 209 318 198 M382 198 Q397 209 413 198 M350 197 L340 228 L359 228 Z M326 261 Q350 269 374 261 M335 268 Q350 277 365 268'/>
+</g>
+<g fill='none' stroke='#759289' stroke-width='1.5'><path d='M350 77 V148 M216 132 H255 L291 153 M484 132 H445 L409 153 M210 218 H281 M490 218 H419 M214 305 H260 L305 280 M486 305 H440 L395 280 M350 315 V349'/></g>
+<g fill='#38695e'><circle cx='350' cy='148' r='3'/><circle cx='291' cy='153' r='3'/><circle cx='409' cy='153' r='3'/><circle cx='281' cy='218' r='3'/><circle cx='419' cy='218' r='3'/><circle cx='305' cy='280' r='3'/><circle cx='395' cy='280' r='3'/><circle cx='350' cy='315' r='3'/></g>
+<g font-family='sans-serif' text-anchor='middle' fill='#273e39'>
+<g font-size='21' font-weight='bold'><text x='350' y='43'>朱雀</text><text x='145' y='113'>螣蛇</text><text x='555' y='113'>勾陈</text><text x='145' y='202'>青龙</text><text x='555' y='202'>白虎</text><text x='145' y='289'>勾陈</text><text x='555' y='289'>螣蛇</text><text x='350' y='373'>玄武</text></g>
+<g font-size='15'><text x='350' y='65'>额中 · 离 · 南</text><text x='145' y='137'>图左额角 · 巽 · 东南</text><text x='555' y='137'>图右额角 · 坤 · 西南</text><text x='145' y='226'>图左颊 · 震 · 东</text><text x='555' y='226'>图右颊 · 兑 · 西</text><text x='145' y='313'>嘴角左下 · 艮 · 东北</text><text x='555' y='313'>嘴角右下 · 乾 · 西北</text><text x='350' y='396'>下巴 · 坎 · 北</text></g>
+</g></svg>

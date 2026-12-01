@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="460" viewBox="0 0 250 460" role="img">
+  <title>学与思的两列板书（简体转写）</title>
+  <desc>左列学而不思则罔，右列思而不学则殆。左列的学与罔各有一个圈，不思旁有一道竖线。</desc>
+  <rect width="250" height="460" fill="#38594f"/>
+  <g stroke="#edece1" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <ellipse cx="68" cy="49" rx="34" ry="37"/>
+    <path d="M98 173 L109 278"/>
+    <ellipse cx="82" cy="404" rx="47" ry="36"/>
+  </g>
+  <g fill="#f6f4e9" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="37">
+    <text><tspan x="68" y="63">学</tspan><tspan x="70" y="134">而</tspan><tspan x="72" y="205">不</tspan><tspan x="75" y="276">思</tspan><tspan x="79" y="347">则</tspan><tspan x="83" y="419">罔</tspan></text>
+    <text><tspan x="159" y="63">思</tspan><tspan x="162" y="132">而</tspan><tspan x="165" y="197">不</tspan><tspan x="168" y="258">学</tspan><tspan x="172" y="325">则</tspan><tspan x="178" y="384">殆</tspan></text>
+  </g>
+</svg>

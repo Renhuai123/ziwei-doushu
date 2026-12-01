@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="246" viewBox="0 0 680 246" role="img" aria-labelledby="title desc">
+  <title id="title">盗跖答徒弟时的板书局部，简体转写</title>
+  <desc id="desc">左边竖写盗跖，盗的右边有箭头指向道。再往右下方写圣，智在圣的右边，位置略低。</desc>
+  <rect width="680" height="246" rx="8" fill="#345950"/>
+  <g fill="#f6f4e8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="48" text-anchor="middle">
+    <text x="73" y="76">盗</text>
+    <text x="70" y="184">跖</text>
+    <text x="237" y="80">道</text>
+    <text x="460" y="174">圣</text>
+    <text x="586" y="206">智</text>
+  </g>
+  <path d="M111 58 H190 M178 49 L190 58 L178 67" fill="none" stroke="#f6f4e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

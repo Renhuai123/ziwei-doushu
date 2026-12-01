@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-labelledby="board-title board-desc">
+  <title id="board-title">倪师讲的板书，按简体转写</title>
+  <desc id="board-desc">左边两列竖写祖师留下法、惜无传法人。中间从书向右画箭头指到形，下方单写神。右上横写老师并画下划线，旁边竖写正名。</desc>
+  <rect width="600" height="340" fill="#355957"/>
+  <g fill="#faf9ec" font-family="sans-serif" font-size="34" text-anchor="middle">
+    <text><tspan x="54" y="58">祖</tspan><tspan x="54" y="108">师</tspan><tspan x="54" y="158">留</tspan><tspan x="54" y="208">下</tspan><tspan x="54" y="258">法</tspan></text>
+    <text><tspan x="125" y="58">惜</tspan><tspan x="125" y="108">无</tspan><tspan x="125" y="158">传</tspan><tspan x="125" y="208">法</tspan><tspan x="125" y="258">人</tspan></text>
+    <text x="223" y="178">书</text>
+    <text x="397" y="185">形</text>
+    <text x="335" y="297">神</text>
+    <text x="441" y="91">老师</text>
+    <text><tspan x="528" y="44">正</tspan><tspan x="528" y="94">名</tspan></text>
+  </g>
+  <g fill="none" stroke="#faf9ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M252 168 L365 168 M352 160 L365 168 L352 176"/>
+    <path d="M404 109 Q442 108 479 98"/>
+  </g>
+</svg>

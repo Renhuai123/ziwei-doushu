@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 146" role="img" aria-labelledby="t d">
+<title id="t">假设、验证、果</title><desc id="d">据逐块笔记还原。假设与验证之间是短横，验证向右指到果。两端下方有弧线，弧线上方有两条短横。</desc>
+<rect width="520" height="146" rx="8" fill="#24423b"/>
+<g fill="#f5f4df" font-family="sans-serif" text-anchor="middle" font-size="30"><text x="83" y="53">假设</text><text x="253" y="53">验证</text><text x="433" y="53">果</text></g>
+<g fill="none" stroke="#f5f4df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M139 43h57 M305 43h84m-10-8 10 8-10 8 M84 69Q257 174 432 69 M245 88h25m-25 9h25"/></g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="164" viewBox="0 0 740 164" role="img" aria-labelledby="p01b36-title p01b36-desc">
+  <title id="p01b36-title">从探究因和从看到果出发的两段讲述</title>
+  <desc id="p01b36-desc">上行是倪师举的讨论例子，先探究因，反复设想怎么做，最后不做决策。下行是倪师主张的做法，事先知果，论成败找方向，再以果做决策。</desc>
+  <defs>
+    <marker id="p01b36-arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#526568"/></marker>
+  </defs>
+  <rect width="740" height="164" fill="#ffffff"/>
+  <g fill="#f5f1e9" stroke="#9c8a70"><rect x="16" y="16" width="172" height="54" rx="7"/><rect x="248" y="16" width="244" height="54" rx="7"/><rect x="552" y="16" width="172" height="54" rx="7"/></g>
+  <g fill="#e9f3ef" stroke="#729587"><rect x="16" y="94" width="172" height="54" rx="7"/><rect x="248" y="94" width="244" height="54" rx="7"/><rect x="552" y="94" width="172" height="54" rx="7"/></g>
+  <g fill="none" stroke="#526568" stroke-width="2" marker-end="url(#p01b36-arrow)"><path d="M195 43 H239"/><path d="M499 43 H543"/><path d="M195 121 H239"/><path d="M499 121 H543"/></g>
+  <g text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="21" fill="#243837"><text x="102" y="50">事先探究因</text><text x="370" y="50">反复设想怎么做</text><text x="638" y="50">不做决策</text><text x="102" y="128">事先知果</text><text x="370" y="128">论成败，找方向</text><text x="638" y="128">以果做决策</text></g>
+</svg>

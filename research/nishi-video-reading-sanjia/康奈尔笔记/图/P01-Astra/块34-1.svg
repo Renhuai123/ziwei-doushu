@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="boardTitle">
+  <title id="boardTitle">板书局部，形与神上下各有一个圈，右边另一个圈圈着天文</title>
+  <rect width="480" height="360" rx="10" fill="#2e4b43"/>
+  <g fill="none" stroke="#e3e8dc" stroke-width="3">
+    <ellipse cx="225" cy="62" rx="46" ry="49" transform="rotate(8 225 62)"/>
+    <ellipse cx="225" cy="221" rx="77" ry="58" transform="rotate(8 225 221)"/>
+    <ellipse cx="358" cy="258" rx="62" ry="83" transform="rotate(-12 358 258)"/>
+  </g>
+  <g fill="#f8f7eb" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" text-anchor="middle">
+    <text x="96" y="134">算命</text>
+    <text x="225" y="73">形</text>
+    <text x="225" y="233">神</text>
+    <text x="292" y="103">上</text>
+    <text x="316" y="165">知</text>
+    <text x="343" y="237">天</text>
+    <text x="373" y="308">文</text>
+  </g>
+</svg>

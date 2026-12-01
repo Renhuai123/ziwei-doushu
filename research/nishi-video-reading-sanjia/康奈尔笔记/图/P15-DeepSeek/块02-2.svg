@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='520' viewBox='0 0 760 520'>
+  <rect x='0' y='0' width='760' height='520' fill='#f7fbff'/>
+  <text x='20' y='30' font-size='22' fill='#111'>AI 归纳：先辨格，再辨宫与时限</text>
+  <g font-size='20' fill='#111'>
+    <rect x='30' y='55' width='300' height='64' rx='8' fill='#e8f3e8' stroke='#3b7a57' stroke-width='2'/>
+    <text x='45' y='92'>见太阳在午、巨门旺</text>
+    <rect x='30' y='150' width='380' height='64' rx='8' fill='#eef3ff' stroke='#315c9d' stroke-width='2'/>
+    <text x='45' y='187'>先定宫职：命／大限／流年／夫妻</text>
+    <rect x='30' y='245' width='360' height='64' rx='8' fill='#fff3e6' stroke='#a25a1d' stroke-width='2'/>
+    <text x='45' y='282'>再看二星是否庙旺、会到命宫</text>
+    <rect x='30' y='340' width='390' height='64' rx='8' fill='#f6e9f6' stroke='#7b3f7b' stroke-width='2'/>
+    <text x='45' y='377'>本命带财；十年大运到此也主财</text>
+    <rect x='30' y='435' width='420' height='64' rx='8' fill='#fff8d8' stroke='#8a7420' stroke-width='2'/>
+    <text x='45' y='472'>再落行业：多商、巨贾、大生意</text>
+  </g>
+  <g stroke='#333' stroke-width='3' fill='none' marker-end='url(#arrow)'>
+    <line x1='180' y1='119' x2='180' y2='148'/>
+    <line x1='220' y1='214' x2='220' y2='243'/>
+    <line x1='210' y1='309' x2='210' y2='338'/>
+    <line x1='240' y1='404' x2='240' y2='433'/>
+  </g>
+  <defs>
+    <marker id='arrow' markerWidth='10' markerHeight='10' refX='9' refY='3' orient='auto'>
+      <path d='M0,0 L0,6 L9,3 z' fill='#333'/>
+    </marker>
+  </defs>
+  <rect x='470' y='245' width='250' height='120' rx='8' fill='#ffecec' stroke='#b33a3a' stroke-width='2'/>
+  <text x='488' y='282' font-size='18' fill='#7a1f1f'>提醒：缺庙旺、不会命，</text>
+  <text x='488' y='310' font-size='18' fill='#7a1f1f'>或未落适龄限运时，</text>
+  <text x='488' y='338' font-size='18' fill='#7a1f1f'>不可直接断巨富。</text>
+</svg>

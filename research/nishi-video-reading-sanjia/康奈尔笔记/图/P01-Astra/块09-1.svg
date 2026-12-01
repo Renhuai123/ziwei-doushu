@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 660 152" width="660" height="152" role="img" aria-labelledby="t d">
+  <title id="t">思而不学与学而后思</title>
+  <desc id="d">上行从思而不学读到自以为是、到头来害了自己。下行从学而后思读到培养智慧、明辨是非。</desc>
+  <rect x="4" y="6" width="652" height="64" rx="8" fill="#f6ece4"/>
+  <rect x="4" y="82" width="652" height="64" rx="8" fill="#e8f2ee"/>
+  <g stroke="#586260" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 38h50m-7 -6 7 6-7 6 M400 38h50m-7 -6 7 6-7 6"/>
+    <path d="M170 114h50m-7 -6 7 6-7 6 M400 114h50m-7 -6 7 6-7 6"/>
+  </g>
+  <g font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" fill="#1c322f" text-anchor="middle">
+    <text x="88" y="46">思而不学</text><text x="310" y="46">自以为是</text><text x="552" y="46">到头来害了自己</text>
+    <text x="88" y="122">学而后思</text><text x="310" y="122">培养智慧</text><text x="552" y="122">明辨是非</text>
+  </g>
+</svg>

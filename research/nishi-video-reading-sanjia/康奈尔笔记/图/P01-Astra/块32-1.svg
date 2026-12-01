@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="174" viewBox="0 0 660 174" role="img" aria-labelledby="t d">
+  <title id="t">两处“加强”各指什么</title>
+  <desc id="d">算命这一部分把命与相合看，求的是准确。第二堂易经讲人间道，补过去做事的不足，练习看到时机就下决策去做。</desc>
+  <rect width="660" height="174" rx="8" fill="#faf8f2"/>
+  <path d="M20 75H640" stroke="#c6cabe"/>
+  <g font-family="sans-serif" font-size="19" fill="#233a32">
+    <g font-weight="bold">
+      <text x="22" y="47">算命</text>
+      <text x="22" y="112">第二堂《易经》</text>
+    </g>
+    <text x="188" y="47">命相同参</text>
+    <text x="188" y="112">人间道</text>
+    <text x="350" y="47">加强算命的准确性</text>
+    <text x="350" y="112">补过去做事的不足</text>
+    <text x="350" y="146">看到时机，马上决定怎么做</text>
+  </g>
+  <g fill="none" stroke="#486956" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M282 40H331m-7-5 7 5-7 5"/>
+    <path d="M282 105H331m-7-5 7 5-7 5"/>
+  </g>
+</svg>

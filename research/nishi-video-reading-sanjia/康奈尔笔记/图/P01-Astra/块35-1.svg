@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="340" viewBox="0 0 500 340" role="img" aria-labelledby="board-title">
+  <title id="board-title">第687句板书节录。形和神各有一圈，神字圈的上方写用，天文两字同圈，右下竖写妙用。</title>
+  <rect width="500" height="340" rx="8" fill="#30564c"/>
+  <g fill="none" stroke="#e8ecdf" stroke-width="2.4">
+    <ellipse cx="151" cy="41" rx="31" ry="29"/>
+    <ellipse cx="146" cy="150" rx="44" ry="39"/>
+    <ellipse cx="246" cy="182" rx="36" ry="57" transform="rotate(-12 246 182)"/>
+  </g>
+  <g fill="#f6f5e9" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27">
+    <text x="68" y="83">算命</text>
+    <text x="151" y="51">形</text>
+    <text x="147" y="106">用</text>
+    <text x="146" y="162" font-size="34">神</text>
+    <text x="203" y="62">上</text>
+    <text x="216" y="116">知</text>
+    <text x="239" y="165">天</text>
+    <text x="252" y="216">文</text>
+    <text x="298" y="50">下</text>
+    <text x="310" y="101">知</text>
+    <text x="322" y="147">地</text>
+    <text x="335" y="193">理</text>
+    <text x="375" y="46">中</text>
+    <text x="390" y="94">知</text>
+    <text x="404" y="134">人</text>
+    <text x="418" y="181">事</text>
+    <text x="355" y="261">妙</text>
+    <text x="347" y="308">用</text>
+  </g>
+</svg>

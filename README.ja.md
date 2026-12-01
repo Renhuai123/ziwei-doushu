@@ -34,7 +34,27 @@
 >
 > 紫微斗数には、六親（父母、兄弟、子女など）の読み取りに関して既知の限界があります。倪海厦先生は『天紀』の中で「斗数はもともと六親を見るのがやや弱い」と述べています（[第 2 講 前半 · 00:25:27](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1527)）。伝統的な手法の中では、鉄板神数が六親の確認に独自の強みを持っています（[00:03:15](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=195)）。それでも倪先生が紫微斗数を中核に据えたのは、地理・環境・人事と組み合わせて読むことができ、上は天文を知り、下は地理を知り、その間の人事を知るという完全な体系を形作れるからです（[00:25:43](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1543)）。そのため、六親に関する解釈はあくまで参考情報です。[ouranic.cn](https://ouranic.cn/?from=gh-readme-ja) の父母宮、兄弟宮、子女宮のセクションにも同じ注記があります。
 
-## 最新の更新（2026-11-21）
+## 最新の更新（2026-12-01）
+
+今回は 3 つの AI——GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash——が、倪海厦先生の紫微斗数 17 講を**それぞれ独立に**学びました。字幕 23,282 文の一文ごとに 1 フレームの映像を添え、613 ブロックに分けて、ブロックごとにコーネル式ノートを書きます。3 者は互いのノートを一切見ていません。3 者 × 17 講の **51 本のコーネルノート**、AI が自分でコードで描いた **3,121 枚の図**、各講の 3 者並列比較は [`research/nishi-video-reading-sanjia/`](./research/nishi-video-reading-sanjia/README.md)（中国語）にあり、トップページには **40 の事例**（講義の同じ場面を 3 者がそれぞれ描いた図）を並べています。
+
+これは統合前の **3 つの生ノート**です。次は項目ごとに統合し、食い違いは映像に戻って再確認します。前回のフレーム単位精読（下記）はそのまま残しています。映像（モザイク済み）付きのウェブ版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
+
+<div align="center">
+
+<table>
+<tr><th>事例</th><th>🟢 GPT-6.2 Astra</th><th>🟠 Kimi K3.1 Pro</th><th>🔵 DeepSeek V4.1 Flash</th></tr>
+<tr><td valign="top"><b>三方四正</b><br><sub>P03 · 20:27–22:43</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P03-Astra/%E5%9D%9714-1.svg" width="180" alt="P03 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P03-Kimi/%E5%9D%9714-1.svg" width="180" alt="P03 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P03-DeepSeek/%E5%9D%9714-1.svg" width="180" alt="P03 DeepSeek"></a></td></tr>
+<tr><td valign="top"><b>顔の十二宮</b><br><sub>P09 · 29:46–31:23</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P09-23.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P09-Astra/%E5%9D%9723-2.svg" width="180" alt="P09 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P09-23.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P09-Kimi/%E5%9D%9723-2.svg" width="180" alt="P09 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P09-23.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P09-DeepSeek/%E5%9D%9723-1.svg" width="180" alt="P09 DeepSeek"></a></td></tr>
+<tr><td valign="top"><b>竜巻と三軒の家</b><br><sub>P19 · 18:41–20:24</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P19-13.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P19-Astra/%E5%9D%9713-1.svg" width="180" alt="P19 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P19-13.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P19-Kimi/%E5%9D%9713-1.svg" width="180" alt="P19 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P19-13.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P19-DeepSeek/%E5%9D%9713-2.svg" width="180" alt="P19 DeepSeek"></a></td></tr>
+<tr><td valign="top"><b>中停が短い相</b><br><sub>P17 · 32:58–35:13</sub></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P17-24.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Astra/%E5%9D%9724-1.svg" width="180" alt="P17 Astra"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P17-24.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Kimi/%E5%9D%9724-1.svg" width="180" alt="P17 Kimi"></a></td><td align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P17-24.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-DeepSeek/%E5%9D%9724-1.svg" width="180" alt="P17 DeepSeek"></a></td></tr>
+</table>
+
+<sub>図をクリックすると、そのブロックの 3 者並列比較が開きます。図はすべて AI が描いたもので、誤りを含む可能性があります。</sub>
+
+</div>
+
+### 前回の更新（2026-11-21）
 
 『天紀』紫微全 17 回のコーネル式ノートの**全文を公開**し、ノートに**講義をもとに私たちが描き直した図**を添えました：板書の図解 **193 点**、事例の命盤 **26 枚**です。図は対応する問答のすぐそばに置いてあり、文と図を照らし合わせて読めます。下に、各回から 1 件ずつ選んだ **16 件の図解事例**を並べています。
 
@@ -76,7 +96,7 @@
 - **事例の命盤 26 枚を 1 マスずつ描き直し**（2026-11-20）：動画に示された命盤をもとに描き直しました。宮名、宮の干支、主星、補佐星はフレームごとに確認したオーバーレイの書き起こしから取り、どの命盤も Astra と Grok がそれぞれ動画のフレームと照合しています。命盤から逆算した生年月日は公開しません。
 - **研究ディレクトリのトップページを図文版に**：[`research/nishi-video-reading/`](./research/nishi-video-reading/README.md) のトップページは、全 17 回の図文ノートの一覧（回ごとの図と命盤の数）、**16 件の図解事例のギャラリー**（各回 1 件、クリックで開く）、主要な数値、作業の流れ、ソースの限界、現状と今後（中国語）で構成しています。
 
-### 前回の更新（2026-11-13）
+### 前々回の更新（2026-11-13）
 
 倪海厦『天紀』紫微の講義の 1 フレームずつの精読が完了し、このリポジトリに収録されました：**17 回、1,604,675 フレーム**、**133,731 のフレーム層ウィンドウ**をすべて完了し、全 17 回のコーネル式ノートを作成し、**344 件の公開要約ポイント**を公開しました。以前の姉妹リポジトリ nishi-ziwei-video-reading は、コミット履歴ごと [`research/nishi-video-reading/`](./research/nishi-video-reading/) に統合されました。旧リポジトリはアーカイブ（読み取り専用）となり、今後の更新はすべてこちらで行います。
 
@@ -88,7 +108,7 @@
 - **ソースの限界を明示**：動画そのものからは得られないことが 3 つあります。「ここ / これ」の約 5 分の 2 は特定できません（2,805 件の質問のうち 42.5%、全件）。チョークの文字のほぼ 3 分の 2 は判読できません（228 の文字位置のうち 64%、パイロットのサンプルのみ）。最も明瞭なソースである、編集で追加された印刷された命盤のオーバーレイは、再生時間の 29.1% しかカバーしていません（全件）。[160 万フレームを 1 フレームずつ読む](#160-万フレームを-1-フレームずつ読む2026-11-13)をご覧ください。
 - **ディレクトリの内容**：計画と 2 回の独立レビュー、5 つのパイロット実験の設計と結果、すべてのスクリプトとプロンプト、すべての数値の出典を示す日付入りの作業ログ、そして公開要約です。講義の動画映像、フレーム画像、全文の書き起こしは含まれていません。`tsconfig.json` は `research/` を型チェックの対象から除外するようになりました。[ライセンス](#ライセンス)をご覧ください。
 
-### 前々回の更新（2026-10-15）
+### それ以前の更新（2026-10-15）
 
 ![更新の概要](./docs/update-20261015.png)
 

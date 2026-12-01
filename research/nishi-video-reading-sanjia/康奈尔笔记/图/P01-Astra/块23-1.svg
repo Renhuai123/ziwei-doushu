@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 210" width="510" height="210" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">小人右边的两行板书。谗言易入耳一行被圈起，两行字各有下划线。</title>
+  <rect width="510" height="210" rx="6" fill="#30524a"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" letter-spacing="3" fill="#f3f3df">
+    <text x="34" y="86">小人</text>
+    <text x="211" y="86">谗言易入耳</text>
+    <text x="211" y="165">邪言轻出口</text>
+  </g>
+  <g fill="#f3f3df"><circle cx="141" cy="68" r="2.2"/><circle cx="143" cy="82" r="2.2"/></g>
+  <g fill="none" stroke="#e0e5d5" stroke-width="2.3" stroke-linecap="round">
+    <path d="M32 101 Q72 103 113 108"/>
+    <path d="M207 101 Q302 102 400 112"/>
+    <path d="M207 180 Q305 182 400 191"/>
+    <path d="M189 74 C183 39 228 19 295 21 C358 21 429 45 433 81 C439 108 390 119 312 116 C245 113 195 104 189 74 Z"/>
+  </g>
+</svg>

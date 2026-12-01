@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="248" viewBox="0 0 780 248" role="img" aria-labelledby="title desc">
+  <title id="title">命相同参</title>
+  <desc id="desc">命这一边列出两种推命方法，相这一边列出长相和进门时的气色。两条线汇到同参。</desc>
+  <rect width="780" height="248" rx="12" fill="#faf8f2"/>
+  <g fill="none" stroke="#667369" stroke-width="2">
+    <path d="M244 143 V165 Q244 172 251 172 H618 Q625 172 625 165 V143"/>
+    <path d="M433 172 V191"/>
+  </g>
+  <rect x="16" y="16" width="456" height="127" rx="9" fill="#e7efe8"/>
+  <rect x="486" y="16" width="278" height="127" rx="9" fill="#f3e8da"/>
+  <rect x="351" y="191" width="164" height="42" rx="21" fill="#304d41"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <g font-size="24" font-weight="700" fill="#273f34">
+      <text x="37" y="51">命</text>
+      <text x="507" y="51">相</text>
+    </g>
+    <g font-size="18" fill="#26352d">
+      <text x="37" y="87">易经推命术　按子平法排八卦</text>
+      <text x="37" y="119">紫微斗数　依生辰八字，以年的干支为主</text>
+      <text x="507" y="87">人长的样子</text>
+      <text x="507" y="119">进门当时的气色</text>
+    </g>
+    <text x="433" y="219" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">命相同参</text>
+  </g>
+</svg>

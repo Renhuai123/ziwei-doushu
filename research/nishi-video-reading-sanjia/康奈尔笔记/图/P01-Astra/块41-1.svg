@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="182" viewBox="0 0 800 182" role="img" aria-label="倪师两次说假设，先说假设你是对的，后来请学员假设我是对的">
+  <title>两次假设里的“你”和“我”</title>
+  <rect x="1" y="1" width="798" height="180" rx="10" fill="#fbfaf6" stroke="#c8d2ca"/>
+  <path d="M24 91H776" fill="none" stroke="#c8d2ca"/>
+  <g font-family="sans-serif">
+    <g fill="#365e53" font-size="16">
+      <text x="26" y="31">第801、802句　倪师追问对方</text>
+      <text x="26" y="121">第818至820句　倪师叮嘱学员</text>
+    </g>
+    <g fill="#20332a" font-size="21">
+      <text x="26" y="67">假设你是对的</text>
+      <text x="274" y="67">你没有去验证</text>
+      <text x="522" y="67">你怎么知道 我是错呢</text>
+      <text x="26" y="157">你先假设我是对的</text>
+      <text x="274" y="157">再去学过了以后</text>
+      <text x="522" y="157">再去深思熟虑 再去看</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#547669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M215 60h32m-6-5 6 5-6 5 M463 60h32m-6-5 6 5-6 5"/>
+    <path d="M215 150h32m-6-5 6 5-6 5 M463 150h32m-6-5 6 5-6 5"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="424" viewBox="0 0 552 424" role="img" aria-labelledby="t d">
+  <title id="t">讲到“易”时的板书局部</title>
+  <desc id="d">从左边的“繁”画箭头指向圈中的“简”。“形”在上，“易”在右。“他懂了”竖写在圈的右下方。弧线下仅转写能辨清的数字。</desc>
+  <rect width="552" height="424" rx="10" fill="#31564c"/>
+  <g fill="none" stroke="#e8ecdf" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M119 176 Q162 173 202 169 M191 161 L203 169 L194 181"/>
+    <path d="M114 235 Q152 257 196 245"/>
+    <path d="M238 220 C201 207 189 156 211 121 C235 83 287 82 316 108 C351 140 345 201 303 233"/>
+    <path d="M375 249 L391 381"/>
+  </g>
+  <g fill="#f5f3e7" font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+    <text x="71" y="194" font-size="52">繁</text>
+    <text x="269" y="190" font-size="54">简</text>
+    <text x="286" y="72" font-size="38">形</text>
+    <text x="444" y="194" font-size="56">易</text>
+    <text x="154" y="322" font-size="34">200</text>
+    <g font-size="34">
+      <text x="338" y="268">他</text>
+      <text x="351" y="320">懂</text>
+      <text x="367" y="379">了</text>
+    </g>
+  </g>
+</svg>

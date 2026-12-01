@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="182" viewBox="0 0 700 182" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">读《出师表》的两条路</title>
+  <desc id="desc">从文辞中追问诸葛亮是怎样的人，可以读到他的心。老师讲完，大家开始背，背了半天还是形。</desc>
+  <rect width="700" height="182" rx="12" fill="#faf8f2"/>
+  <g fill="none" stroke="#657268" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M158 91 H179 V48 H198 M191 43 L198 48 L191 53"/>
+    <path d="M179 91 V137 H198 M191 132 L198 137 L191 142"/>
+    <path d="M434 48 H480 M473 43 L480 48 L473 53"/>
+    <path d="M434 137 H480 M473 132 L480 137 L473 142"/>
+  </g>
+  <rect x="12" y="65" width="146" height="52" rx="8" fill="#e9e6dc"/>
+  <rect x="202" y="12" width="232" height="72" rx="8" fill="#e3eee8"/>
+  <rect x="202" y="111" width="232" height="52" rx="8" fill="#f2e7d8"/>
+  <rect x="484" y="22" width="202" height="52" rx="8" fill="#e3eee8"/>
+  <rect x="484" y="111" width="202" height="52" rx="8" fill="#f2e7d8"/>
+  <g fill="#23352d" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" text-anchor="middle">
+    <text x="85" y="97">读《出师表》</text>
+    <text x="318" y="41">文辞有什么意义？</text>
+    <text x="318" y="67">诸葛亮是怎样的人？</text>
+    <text x="585" y="54">读到他的心</text>
+    <text x="318" y="143">老师讲完，大家开始背</text>
+    <text x="585" y="143">背了半天还是形</text>
+  </g>
+</svg>

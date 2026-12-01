@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="154" viewBox="0 0 640 154" role="img" aria-labelledby="title desc">
+  <title id="title">把书背下来和把图想通</title>
+  <desc id="desc">上行从背书说到遇事仍会忘，下行从读图说到自己想通后的所得。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#49636a"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="68" rx="9" fill="#f1f2f2"/>
+  <rect x="1" y="84" width="638" height="68" rx="9" fill="#e7f3ef"/>
+  <g fill="none" stroke="#49636a" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M167 35 H211"/><path d="M368 35 H412"/>
+    <path d="M167 118 H211"/><path d="M368 118 H412"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21" fill="#20393b" text-anchor="middle">
+    <text x="89" y="43">把书背起来</text><text x="290" y="43">事情来了</text><text x="521" y="43">还是会忘掉</text>
+    <text x="89" y="126">从图上学</text><text x="290" y="126">自己把图想通</text><text x="521" y="126">「它就完全是你的」</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+  <line x1="50" y1="100" x2="550" y2="100" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="black"/>
+    </marker>
+  </defs>
+  <text x="500" y="130" font-family="sans-serif" font-size="14">时间流逝</text>
+  
+  <circle cx="150" cy="100" r="5" fill="black"/>
+  <text x="100" y="80" font-family="sans-serif" font-size="14">枯黑/枯干</text>
+  <text x="100" y="140" font-family="sans-serif" font-size="12" fill="gray">已发生</text>
+
+  <circle cx="300" cy="100" r="5" fill="black"/>
+  <text x="240" y="80" font-family="sans-serif" font-size="14">黄无光/暗淡</text>
+  <text x="230" y="140" font-family="sans-serif" font-size="12" fill="gray">刚发生（两周内）</text>
+
+  <circle cx="450" cy="100" r="5" fill="black"/>
+  <text x="400" y="80" font-family="sans-serif" font-size="14">黑黑暗暗</text>
+  <text x="390" y="140" font-family="sans-serif" font-size="12" fill="gray">将发生（还未发生）</text>
+</svg>

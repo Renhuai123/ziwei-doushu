@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='420' viewBox='0 0 720 420'>
+  <rect x='0' y='0' width='720' height='420' fill='#fbfbf2'/>
+  <text x='20' y='30' font-size='22' fill='#111'>倪师板书示意</text>
+  <g stroke='#1e5b3a' stroke-width='2' fill='none'>
+    <rect x='130' y='60' width='460' height='300'/>
+    <line x1='130' y1='160' x2='590' y2='160'/>
+    <line x1='130' y1='260' x2='590' y2='260'/>
+    <line x1='280' y1='60' x2='280' y2='360'/>
+    <line x1='440' y1='60' x2='440' y2='360'/>
+  </g>
+  <text x='295' y='130' font-size='26' fill='#111'>太阳（午）</text>
+  <text x='160' y='310' font-size='24' fill='#111'>命宫</text>
+  <text x='455' y='230' font-size='24' fill='#111'>巨门（庙旺）</text>
+  <text x='300' y='220' font-size='26' fill='#7a1f1f'>巨日会命</text>
+  <text x='545' y='200' font-size='24' fill='#111'>大财</text>
+  <circle cx='555' cy='235' r='22' stroke='#111' stroke-width='2' fill='none'/>
+  <text x='546' y='243' font-size='22' fill='#111'>财</text>
+  <g stroke='#1f5f9f' stroke-width='3' fill='none'>
+    <line x1='315' y1='135' x2='470' y2='215'/>
+    <line x1='470' y1='215' x2='185' y2='300'/>
+    <line x1='185' y1='300' x2='315' y2='135'/>
+  </g>
+  <text x='35' y='80' font-size='24' fill='#1e5b3a'>日</text>
+  <text x='35' y='115' font-size='24' fill='#1e5b3a'>丽</text>
+  <text x='35' y='150' font-size='24' fill='#1e5b3a'>中</text>
+  <text x='35' y='185' font-size='24' fill='#1e5b3a'>天</text>
+  <text x='35' y='220' font-size='24' fill='#1e5b3a'>格</text>
+</svg>

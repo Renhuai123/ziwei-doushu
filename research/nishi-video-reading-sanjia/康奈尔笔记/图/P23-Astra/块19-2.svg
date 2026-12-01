@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='500' height='285' viewBox='0 0 500 285' role='img' aria-label='按黑板上南下北的方向，标出正东南地风升、正西南坤为地、正西北地天泰'>
+<title>母亲三处住位的笔记配图</title>
+<rect width='500' height='285' rx='10' fill='#faf8f2'/>
+<g font-family='sans-serif' text-anchor='middle' fill='#243b3b'>
+<text x='250' y='28' font-size='17'>南</text><text x='250' y='269' font-size='17'>北</text><text x='55' y='148' font-size='17'>东</text><text x='445' y='148' font-size='17'>西</text>
+<rect x='85' y='43' width='330' height='198' fill='#ffffff'/><g fill='#dfede7'><rect x='85' y='43' width='110' height='66'/><rect x='305' y='43' width='110' height='66'/><rect x='305' y='175' width='110' height='66'/></g>
+<rect x='85' y='43' width='330' height='198' fill='none' stroke='#526d69' stroke-width='2'/><path d='M195 43 V241 M305 43 V241 M85 109 H415 M85 175 H415' fill='none' stroke='#9cafa6'/>
+<g font-size='15'><text x='140' y='67'>正东南</text><text x='360' y='67'>正西南</text><text x='360' y='199'>正西北</text></g>
+<g font-size='19' font-weight='bold'><text x='140' y='94'>地风升</text><text x='360' y='94'>坤为地</text><text x='360' y='226'>地天泰</text></g>
+</g></svg>

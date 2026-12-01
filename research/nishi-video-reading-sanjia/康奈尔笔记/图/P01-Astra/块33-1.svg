@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="335" viewBox="0 0 600 335" role="img" aria-labelledby="bt bd" xml:lang="zh-CN">
+  <title id="bt">“算命”右侧的三列板书与两个粉笔圈</title>
+  <desc id="bd">“算命”右上方的“形”单独圈起。旁边三列从左到右竖写“上知天文”“下知地理”“中知人事”。第一列下半部的“天文”二字另圈在一起。</desc>
+  <rect width="600" height="335" rx="6" fill="#2d5148"/>
+  <g fill="none" stroke="#e5eada" stroke-width="3" stroke-linecap="round">
+    <path d="M214 94 C195 100 160 98 151 82 C139 61 151 32 169 21 C187 10 207 14 217 32 C226 49 224 77 215 88"/>
+    <path d="M301 312 C269 302 237 277 231 247 C224 213 245 175 273 170 C303 165 335 198 345 229 C354 260 346 291 333 310"/>
+  </g>
+  <g fill="#f4f3e6" text-anchor="middle" font-family="KaiTi, STKaiti, serif" font-size="32">
+    <text x="82" y="122" font-size="43">算命</text>
+    <text x="184" y="71" font-size="39">形</text>
+    <text><tspan x="264" y="86">上</tspan><tspan x="275" y="148">知</tspan><tspan x="286" y="218">天</tspan><tspan x="305" y="286">文</tspan></text>
+    <text><tspan x="384" y="76">下</tspan><tspan x="394" y="139">知</tspan><tspan x="407" y="202">地</tspan><tspan x="422" y="271">理</tspan></text>
+    <text><tspan x="498" y="66">中</tspan><tspan x="509" y="127">知</tspan><tspan x="521" y="191">人</tspan><tspan x="537" y="257">事</tspan></text>
+  </g>
+</svg>

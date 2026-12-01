@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150">
+  <rect x="50" y="50" width="120" height="50" fill="lightyellow" stroke="black"/>
+  <text x="70" y="80" font-family="sans-serif" font-size="14">父母宫黯淡</text>
+  
+  <line x1="170" y1="75" x2="230" y2="75" stroke="black" stroke-width="2" marker-end="url(#arrow2)"/>
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="black"/>
+    </marker>
+  </defs>
+
+  <rect x="230" y="30" width="140" height="90" fill="lightblue" stroke="black"/>
+  <text x="250" y="55" font-family="sans-serif" font-size="14">庶出</text>
+  <text x="250" y="80" font-family="sans-serif" font-size="14">给人家养的</text>
+  <text x="250" y="105" font-family="sans-serif" font-size="14">或者螟蛉子</text>
+</svg>

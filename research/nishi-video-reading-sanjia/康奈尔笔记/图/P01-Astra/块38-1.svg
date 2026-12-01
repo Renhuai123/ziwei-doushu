@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 208" width="650" height="208" role="img" aria-labelledby="title desc">
+  <title id="title">从第757句的白字和红字读到学、思、问</title>
+  <desc id="desc">上方两行分别抄录第757句的主字幕和后期红字。下方按第758、759句排出学完、回去思虑、再问问题的次序。</desc>
+  <rect width="650" height="208" rx="12" fill="#faf8f2"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="14" y="12" width="622" height="84" rx="8" fill="#263936"/>
+    <g font-size="16" fill="#ffffff">
+      <text x="34" y="45">第757句 · 白字主字幕</text>
+      <text x="34" y="77">同一画面 · 后期红字</text>
+    </g>
+    <g font-size="22">
+      <text x="270" y="46" fill="#ffffff">你们学而后 先再思</text>
+      <text x="270" y="78" fill="#ffc2ab">你们先学完 而后再思</text>
+    </g>
+    <g fill="none" stroke="#678078" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M154 142 H241 M233 136 L241 142 L233 148"/>
+      <path d="M404 142 H491 M483 136 L491 142 L483 148"/>
+    </g>
+    <g text-anchor="middle" fill="#183d35" font-size="24" font-weight="600">
+      <text x="90" y="150">学完</text>
+      <text x="325" y="150">回去思虑</text>
+      <text x="560" y="150">再问问题</text>
+    </g>
+    <g text-anchor="middle" fill="#4d635c" font-size="15">
+      <text x="90" y="181">第758句</text>
+      <text x="325" y="181">第758、759句</text>
+      <text x="560" y="181">第759句</text>
+    </g>
+  </g>
+</svg>

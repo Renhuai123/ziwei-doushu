@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="186" viewBox="0 0 580 186" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">韩愈与杜牧的名和字</title>
+  <desc id="desc">愈有超越的意思，退之用一个退字回应它。牧已经很谦虚，牧之沿用了牧字。</desc>
+  <rect width="580" height="186" rx="10" fill="#fbfaf6"/>
+  <g font-family="sans-serif" fill="#253832">
+    <g font-size="16" fill="#4c625b">
+      <text x="28" y="32">人名</text><text x="136" y="32">倪师怎样解这个名</text><text x="351" y="32">字怎样回应名</text>
+    </g>
+    <path d="M28 45H552 M28 112H552" stroke="#c7d0c9" fill="none"/>
+    <g font-size="23">
+      <text x="28" y="87">韩愈</text><text x="136" y="87">愈是超越</text><text x="351" y="87" font-weight="bold">退之</text>
+      <text x="28" y="154">杜牧</text><text x="136" y="154">牧已很谦虚</text><text x="351" y="154" font-weight="bold">牧之</text>
+    </g>
+    <path d="M282 80h43m-8 -6 8 6 -8 6 M282 147h43m-8 -6 8 6 -8 6" stroke="#557265" fill="none" stroke-width="2" stroke-linejoin="round"/>
+    <g font-size="17" fill="#4c625b"><text x="420" y="86">用“退”收住</text><text x="420" y="153">把“牧”留下</text></g>
+  </g>
+</svg>

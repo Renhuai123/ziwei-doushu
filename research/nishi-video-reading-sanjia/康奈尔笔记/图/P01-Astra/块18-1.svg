@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="444" viewBox="0 0 460 444" role="img" aria-labelledby="board-title board-desc">
+  <title id="board-title">倪师讲的 · “图”字和“圣”“智”外的大弧线</title>
+  <desc id="board-desc">据第349、358至360句的板书局部合绘，文字转为简体。“时”原有小圈，大弧线只描出画面中可见的部分。</desc>
+  <rect width="460" height="444" rx="4" fill="#34594c"/>
+  <g fill="none" stroke="#e8eedc" stroke-width="3.5" stroke-linecap="round">
+    <ellipse cx="286" cy="356" rx="76" ry="65" transform="rotate(-8 286 356)"/>
+    <path d="M110 243 C129 204 160 178 207 165 C257 150 315 160 361 187 C408 215 430 260 424 303 C421 338 397 368 362 391"/>
+  </g>
+  <g fill="#f4f5e8" font-family="sans-serif" text-anchor="middle">
+    <text x="82" y="163" font-size="62">图</text>
+    <text x="227" y="93" font-size="56">孟</text>
+    <text x="267" y="146" font-size="36">子</text>
+    <text x="200" y="246" font-size="60">圣</text>
+    <text x="370" y="288" font-size="60">智</text>
+    <text x="286" y="377" font-size="58">时</text>
+  </g>
+</svg>

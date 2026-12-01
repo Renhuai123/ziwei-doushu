@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='300' viewBox='0 0 900 300'>
+<rect x='8' y='8' width='884' height='284' fill='#ffffff' stroke='#333333'/>
+<text x='24' y='36' font-size='20' fill='#111111'>P15-27 判断链（AI归纳）</text>
+<rect x='24' y='66' width='160' height='58' fill='#eef4ff' stroke='#345a8a'/>
+<text x='40' y='88' font-size='14' fill='#111111'>朋友宫本来就不好</text>
+<text x='40' y='108' font-size='14' fill='#111111'>被杀、丢进河里</text>
+<text x='190' y='101' font-size='24' fill='#345a8a'>→</text>
+<rect x='220' y='66' width='130' height='58' fill='#fff2e8' stroke='#9a5a2a'/>
+<text x='240' y='88' font-size='14' fill='#111111'>这会看大限了</text>
+<text x='240' y='108' font-size='14' fill='#111111'>33～42 田宅甲子</text>
+<text x='356' y='101' font-size='24' fill='#9a5a2a'>→</text>
+<rect x='386' y='66' width='178' height='58' fill='#eef9ee' stroke='#2f6b3a'/>
+<text x='404' y='88' font-size='14' fill='#111111'>紫微 平＋红框科</text>
+<text x='404' y='108' font-size='14' fill='#111111'>紫微星化科在33-42</text>
+<text x='570' y='101' font-size='24' fill='#2f6b3a'>→</text>
+<rect x='600' y='66' width='250' height='58' fill='#fff8d8' stroke='#8a711a'/>
+<text x='618' y='88' font-size='14' fill='#111111'>先问命格：做生意还是做官</text>
+<text x='618' y='108' font-size='14' fill='#111111'>化科是否得正位</text>
+<rect x='120' y='180' width='280' height='62' fill='#ffffff' stroke='#666666' stroke-dasharray='5 4'/>
+<text x='140' y='204' font-size='14' fill='#111111'>若根本不会做生意</text>
+<text x='140' y='226' font-size='14' fill='#111111'>紫微化科只能称可惜</text>
+<rect x='470' y='180' width='300' height='62' fill='#ffffff' stroke='#666666' stroke-dasharray='5 4'/>
+<text x='490' y='204' font-size='14' fill='#111111'>若本来是个做官的</text>
+<text x='490' y='226' font-size='14' fill='#111111'>当官要科甲：大利最好</text>
+<line x1='250' y1='124' x2='250' y2='180' stroke='#666666' stroke-width='2'/>
+<line x1='610' y1='124' x2='610' y2='180' stroke='#666666' stroke-width='2'/>
+</svg>

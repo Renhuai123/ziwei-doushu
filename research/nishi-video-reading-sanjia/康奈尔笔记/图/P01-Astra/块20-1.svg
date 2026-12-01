@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="310" viewBox="0 0 420 310" role="img" aria-labelledby="board-title board-desc">
+  <title id="board-title">《阴符经》与两列引文</title>
+  <desc id="board-desc">第400句板书局部，按简体转写。三列都从上往下读，左为书名，中为聋者善视，右为瞽者善听。</desc>
+  <rect width="420" height="310" fill="#365650"/>
+  <g fill="#f0f1e4" font-family="Kaiti SC, STKaiti, KaiTi, serif" font-size="37" text-anchor="middle">
+    <text><tspan x="65" y="98">阴</tspan><tspan x="74" y="165">符</tspan><tspan x="85" y="232">经</tspan></text>
+    <text><tspan x="172" y="57">聋</tspan><tspan x="183" y="127">者</tspan><tspan x="197" y="197">善</tspan><tspan x="212" y="267">视</tspan></text>
+    <text><tspan x="298" y="53">瞽</tspan><tspan x="308" y="123">者</tspan><tspan x="320" y="193">善</tspan><tspan x="334" y="263">听</tspan></text>
+  </g>
+</svg>

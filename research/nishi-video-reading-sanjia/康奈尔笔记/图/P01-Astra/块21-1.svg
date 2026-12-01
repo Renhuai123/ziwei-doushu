@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="184" viewBox="0 0 700 184" role="img" aria-labelledby="caption">
+  <title id="caption">聋者和瞽者各自听不到、看不到什么，又怎样仔细看、仔细听</title>
+  <rect width="700" height="184" rx="12" fill="#f6f5ef"/>
+  <path d="M22 92H678" stroke="#c5cec8"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <g fill="#205345" font-size="24" font-weight="600">
+      <text x="27" y="56">聋者善视</text>
+      <text x="27" y="146">瞽者善听</text>
+    </g>
+    <g fill="#263b35" font-size="23">
+      <text x="162" y="56">听不到旁人怎么说</text>
+      <text x="162" y="146">看不到相貌和衣着</text>
+      <text x="488" y="56">用眼睛仔细看</text>
+      <text x="488" y="146">用耳朵仔细听</text>
+    </g>
+    <g text-anchor="middle" fill="#385d51" font-size="17">
+      <text x="410" y="38">只好</text>
+      <text x="410" y="128">只好</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#557769" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M359 49H461m-8-6 8 6-8 6"/>
+    <path d="M359 139H461m-8-6 8 6-8 6"/>
+  </g>
+</svg>

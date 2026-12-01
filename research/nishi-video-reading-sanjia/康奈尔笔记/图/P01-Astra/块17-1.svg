@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="180" viewBox="0 0 660 180" role="img" aria-labelledby="title desc">
+  <title id="title">一念之间的两种去向</title>
+  <desc id="desc">按第335、336句整理。在一念之间选择待在大陆上或到台湾，倪师说未来40年不一样。</desc>
+  <rect width="660" height="180" fill="#fff"/>
+  <g fill="none" stroke="#536870" stroke-width="2" stroke-linejoin="round">
+    <path d="M148 90 H177 V48 H212 M177 90 V132 H212"/>
+    <path d="M374 48 H406 V90 H438 M374 132 H406 V90"/>
+  </g>
+  <g fill="#f1f5f5" stroke="#72888a" stroke-width="1.5">
+    <rect x="16" y="66" width="132" height="48" rx="7"/>
+    <rect x="212" y="24" width="162" height="48" rx="7"/>
+    <rect x="212" y="108" width="162" height="48" rx="7"/>
+    <rect x="438" y="66" width="204" height="48" rx="7"/>
+  </g>
+  <g fill="#1c3539" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21" text-anchor="middle">
+    <text x="82" y="97">一念之间</text>
+    <text x="293" y="55">待在大陆上</text>
+    <text x="293" y="139">到台湾</text>
+    <text x="540" y="97">未来40年不一样</text>
+  </g>
+</svg>
