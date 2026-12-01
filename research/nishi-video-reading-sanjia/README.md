@@ -10,9 +10,9 @@
 
 <table>
 <tr>
-<td align="center"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Astra/%E5%9D%9724-1.svg" width="250" alt="GPT-6.2 Astra"><br><sub>🟢 GPT-6.2 Astra</sub></td>
-<td align="center"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Kimi/%E5%9D%9724-1.svg" width="250" alt="Kimi K3.1 Pro"><br><sub>🟠 Kimi K3.1 Pro</sub></td>
-<td align="center"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-DeepSeek/%E5%9D%9724-1.svg" width="250" alt="DeepSeek V4.1 Flash"><br><sub>🔵 DeepSeek V4.1 Flash</sub></td>
+<td align="center"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Astra/%E5%9D%9724-1.svg" width="250" alt="GPT-6.2 Astra"><br><sub>GPT-6.2 Astra</sub></td>
+<td align="center"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-Kimi/%E5%9D%9724-1.svg" width="250" alt="Kimi K3.1 Pro"><br><sub>Kimi K3.1 Pro</sub></td>
+<td align="center"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P17-DeepSeek/%E5%9D%9724-1.svg" width="250" alt="DeepSeek V4.1 Flash"><br><sub>DeepSeek V4.1 Flash</sub></td>
 </tr>
 </table>
 
@@ -49,7 +49,7 @@
 
 ## 二、从这里开始读：17 集
 
-| 集 | 时长 | 句数 | 三家并排对照 | 🟢 Astra | 🟠 Kimi | 🔵 DeepSeek | 网站（带画面） |
+| 集 | 时长 | 句数 | 三家并排对照 | Astra | Kimi | DeepSeek | 网站（带画面） |
 |---|---|---|---|---|---|---|---|
 | **P01**　紫微部分第 1 集 | 39:01 | 847 | [打开](对照/P01-%E5%85%A8%E9%9B%86%E5%AF%B9%E7%85%A7.md) | [打开](康奈尔笔记/P01-Astra.md) | [打开](康奈尔笔记/P01-Kimi.md) | [打开](康奈尔笔记/P01-DeepSeek.md) | [打开](https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01.html) |
 | **P03**　紫微部分第 2 集 | 68:40 | 1,659 | [打开](对照/P03-%E5%85%A8%E9%9B%86%E5%AF%B9%E7%85%A7.md) | [打开](康奈尔笔记/P03-Astra.md) | [打开](康奈尔笔记/P03-Kimi.md) | [打开](康奈尔笔记/P03-DeepSeek.md) | [打开](https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03.html) |
@@ -74,7 +74,7 @@
 每个案例是同一段课，三家各自画的一张示意图并排。图都是 AI 自己用代码画的，**可能画错**——这正是要看的：三家对同一处板书、同一张命盘、同一个面相，理解得一样不一样。点图进网站上那一块的三家并排对照（有原话和课堂画面）。
 
 <table>
-<tr><th width="22%">案例</th><th>🟢 GPT-6.2 Astra</th><th>🟠 Kimi K3.1 Pro</th><th>🔵 DeepSeek V4.1 Flash</th></tr>
+<tr><th width="22%">案例</th><th>GPT-6.2 Astra</th><th>Kimi K3.1 Pro</th><th>DeepSeek V4.1 Flash</th></tr>
 <tr><td valign="top"><b>1 · 同名同笔画验姓名学</b><br><sub>P01 · 09:40–10:33</sub><br><sub>同名同姓、笔画一样的人，命运真的会一样吗？</sub></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-11.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-Astra/%E5%9D%9711-1.svg" width="230" alt="P01 同名同笔画验姓名学 · Astra"></a></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-11.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-Kimi/%E5%9D%9711-1.svg" width="230" alt="P01 同名同笔画验姓名学 · Kimi"></a></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-11.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-DeepSeek/%E5%9D%9711-1.svg" width="230" alt="P01 同名同笔画验姓名学 · DeepSeek"></a></td></tr>
 <tr><td valign="top"><b>2 · 盗亦有道</b><br><sub>P01 · 12:14–13:30</sub><br><sub>盗跖说做贼也有道，他讲的「圣」和「智」各指什么？</sub></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-14.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-Astra/%E5%9D%9714-1.svg" width="230" alt="P01 盗亦有道 · Astra"></a></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-14.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-Kimi/%E5%9D%9714-1.svg" width="230" alt="P01 盗亦有道 · Kimi"></a></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-14.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-DeepSeek/%E5%9D%9714-1.svg" width="230" alt="P01 盗亦有道 · DeepSeek"></a></td></tr>
 <tr><td valign="top"><b>3 · 买鱼缸与形神</b><br><sub>P01 · 31:56–32:39</sub><br><sub>算命的叫你买个鱼缸回家，命就能改吗？</sub></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-34.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-Astra/%E5%9D%9734-1.svg" width="230" alt="P01 买鱼缸与形神 · Astra"></a></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-34.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-Kimi/%E5%9D%9734-1.svg" width="230" alt="P01 买鱼缸与形神 · Kimi"></a></td><td align="center" valign="top"><a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P01-34.html"><img src="%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P01-DeepSeek/%E5%9D%9734-1.svg" width="230" alt="P01 买鱼缸与形神 · DeepSeek"></a></td></tr>
@@ -122,7 +122,7 @@
 - 17 集，共 14.9 小时、23,282 句字幕，切成 613 块；每家每块一份笔记，每集另有一份全集总结。
 - 下表是 Claude 对三家笔记逐条做的机械核对（不判对错，只核时间码和原话出处）：
 
-| | 🟢 Astra | 🟠 Kimi | 🔵 DeepSeek |
+| | Astra | Kimi | DeepSeek |
 |---|---|---|---|
 | 笔记条目 | 14,510 | 10,380 | 10,858 |
 | 其中 口述 / 板书 / 命盘小图 | 9,094 / 2,926 / 2,490 | 7,225 / 1,635 / 1,520 | 7,744 / 1,475 / 1,639 |
