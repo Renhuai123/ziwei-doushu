@@ -8,7 +8,6 @@ import { Solar, LunarMonth } from 'lunar-javascript';
 import type { BirthInfo, LunarInfo, Star, Palace, DaXian, DaXianSiHua, ZiweiChart } from './types';
 import { BRANCHES, STEMS } from './constants';
 import { schoolStarBrightness, type BrightnessSchool } from './school-data';
-import { SCHOOL_AX } from './school-tables.generated';
 import { DEFAULT_LEAP_MONTH } from './school-config';
 // 飞星派工具仅供导出，不再在排盘时调用（倪师《天纪 03》：四化星永远固定不动）
 // import { detectSelfSihua, getSiHuaByStem } from './sihua';
@@ -338,45 +337,21 @@ function parseWuxingJu(name: string): number {
 
 // ─── 主函数：生成命盘 ────────────────────────────────────────────
 // ─────────────────────────────────────────────────────────────────────────
-// 天魁天钺 · 默认派(KY1)修正
+// 天魁天钺：不做派别搬宫，直接用 iztro 的排法（= 古诀口径）。
 //
-// 用户决策(2026-05-30):排盘对齐主流排盘默认口径(金标准盘对照实证,见 docs/school-parity-report.md)。
-// 实测 10 天干年仅【辛年】与 iztro 现状不同:
-//   辛年  默认口径 = 天魁在寅 / 天钺在午;iztro(主流) = 天魁在午 / 天钺在寅。
-// ⚠️ 默认派在辛年与主流「辛马虎 = 魁午钺寅」口诀相反(魁钺对调)。这是主流排盘软件的
-//    既定排法,此处遵用户「对齐默认口径」决定。其余 9 个天干年默认口径与 iztro 本就一致。
-// 回退:删除 generateChart 内 applySchoolKuiyue(...) 调用即恢复 iztro 主流派。
+// 历史：2026-05-30 曾按一张「金标准盘」截图把辛年魁钺对调（天魁寅 / 天钺午），
+// 当时的注释即写明「与主流口诀相反」，而注释引用的 docs/school-parity-report.md
+// 从未随仓库发布。复核四处独立依据，全部指向「魁午钺寅」：
+//   1. 〈紫微斗数全书〉「六辛逢马虎」—— 天魁午、天钺寅；
+//   2. 八字天乙贵人：辛年贵人在寅午，阳贵午（天魁）、阴贵寅（天钺）；
+//   3. iztro 原生排法（astro.bySolar）即魁午钺寅；
+//   4. 本仓库 constants.ts 的 TIANKUI_TABLE 辛年写的也是 [6,2]（午 / 寅），
+//      school-tables 里 KY_ARR2 / KY_ARR3 两套同样是 [7,3]（子起一，午 / 寅）。
+// 只有被当作默认的 KY_ARR1 那一行是 [3,7]，与上述四处全部相反，故删除搬宫。
+// 其余 9 个天干年 KY_ARR1 与 iztro 本就一致，无需补丁。
+// 影响面：农历年干为辛的盘在 1950–2026 全集中计 69,456 张（10.29%）。
+// 回归：scripts/regression/kuiyue-xinnian.test.ts
 // ─────────────────────────────────────────────────────────────────────────
-function relocateStar(palaces: Palace[], name: string, targetBranch: number): void {
-  let moved: Star | undefined;
-  for (const p of palaces) {
-    const i = p.stars.findIndex((s) => s.name === name);
-    if (i >= 0) {
-      if (p.branch === targetBranch) return; // 已在目标宫,无需移动
-      moved = p.stars[i];
-      p.stars.splice(i, 1);
-      break;
-    }
-  }
-  if (!moved) return;
-  const target = palaces.find((p) => p.branch === targetBranch);
-  if (target) {
-    target.stars.push(moved);
-    // ★ 2026-06-20 天魁天钺换位（默认派 KY1）后,亮度仍是 iztro 旧宫位算的（错位）。按新宫地支重算亮度。
-    const rb = schoolStarBrightness(moved.name, targetBranch, currentBrightSchool);
-    moved.brightnessRaw = extractRawBrightness(rb);
-    moved.brightness = rb ? mapBrightness(rb) : undefined;
-  }
-}
-
-function applySchoolKuiyue(palaces: Palace[], yearStemCn: string): void {
-  const gan = STEMS.indexOf(yearStemCn); // 甲=0 … 癸=9
-  if (gan < 0) return;
-  const row = SCHOOL_AX.KY_ARR1[gan + 1]; // KY 表「甲=1」起;子起一编码
-  if (!row) return;
-  relocateStar(palaces, '天魁', row[0] - 1); // 子起一(子=1) → BRANCHES 索引(子=0)
-  relocateStar(palaces, '天钺', row[1] - 1);
-}
 
 /**
  * 本命顶栏「大耗」（年支星，不是宫底博士十二神那颗）。
@@ -578,9 +553,7 @@ export function generateChart(
     };
   });
 
-  // ★ 天魁天钺对齐默认派(KY1)——用户决策 2026-05-30,实测仅辛年与现状不同(见上方函数注释)
-  const yearStemCn = (astrolabe.rawDates?.chineseDate?.yearly?.[0]) as string | undefined;
-  if (yearStemCn) applySchoolKuiyue(palaces, yearStemCn);
+  // 天魁天钺不再搬宫：iztro 原生即古诀口径（辛年魁午钺寅），见上方说明。
 
   // ── 当前年龄 & 大限 ──
   // ★ 用 iztro horoscope.age.nominalAge（中国虚岁口径，与 daXianAge 范围一致）
