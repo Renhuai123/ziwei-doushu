@@ -32,11 +32,42 @@ This repo is an open snapshot of the engine behind [ouranic.cn](https://ouranic.
 >
 > Zi Wei Dou Shu has known limits when it comes to family relations (parents, siblings, children and so on). In *Tian Ji*, Master Ni Haixia said that "Dou Shu has always been somewhat weaker at reading family relations" ([lecture 2, part 1 · 00:25:27](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1527)). Among traditional methods, Tie Ban Shen Shu has its own strengths in checking family relations ([00:03:15](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=195)); Master Ni still kept Zi Wei Dou Shu at the core because it can be read together with geography, surroundings and human affairs, forming a complete system that knows the heavens above, the earth below and human affairs in between ([00:25:43](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1543)). Readings about family relations are therefore for reference only; the Parents, Siblings and Children sections on [ouranic.cn](https://ouranic.cn/?from=gh-readme-en) carry the same note.
 
-## Latest update (2026-12-01)
+## Latest update (2026-12-04)
+
+**The final merged edition** brings together the notes on all 17 episodes of Ni Haixia's *Tian Ji* lectures on Zi Wei Dou Shu, covering **613 blocks and 26,337 statements**. We lined up what GPT-6.2 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash wrote about the same point and checked each statement against the subtitles or the video. Each entry tells you whose wording we used and how confidently we could establish what was said or shown. Where none of the three got it right, we wrote a new account based on that check.
+
+- We marked 25,731 statements **certain**, 368 **possible** and 238 **undetermined**.
+- We used Astra's wording for 18,763 statements, Kimi's for 4,214 and DeepSeek's for 1,696. The other 1,664 use wording from a fresh check of the source.
+
+As of 2026-12-04, we are still rechecking entries and the [counts](./research/nishi-video-reading-final/数据/统计.json) will change. See the [final edition index](./research/nishi-video-reading-final/) for the latest figures.
+
+Each episode has a set of notes to read and a structured JSON file, both in Chinese. The final edition contains no video screenshots. To compare what each AI originally wrote, see the [independent study notes from the previous update](./research/nishi-video-reading-sanjia/).
+
+| Episode | Final notes | Structured data |
+|---|---|---|
+| 1 (P01) | [Read notes](./research/nishi-video-reading-final/最终版/P01.md) | [JSON](./research/nishi-video-reading-final/数据/P01.json) |
+| 2 (P03) | [Read notes](./research/nishi-video-reading-final/最终版/P03.md) | [JSON](./research/nishi-video-reading-final/数据/P03.json) |
+| 3 (P05) | [Read notes](./research/nishi-video-reading-final/最终版/P05.md) | [JSON](./research/nishi-video-reading-final/数据/P05.json) |
+| 4 (P07) | [Read notes](./research/nishi-video-reading-final/最终版/P07.md) | [JSON](./research/nishi-video-reading-final/数据/P07.json) |
+| 5 (P09) | [Read notes](./research/nishi-video-reading-final/最终版/P09.md) | [JSON](./research/nishi-video-reading-final/数据/P09.json) |
+| 6 (P11) | [Read notes](./research/nishi-video-reading-final/最终版/P11.md) | [JSON](./research/nishi-video-reading-final/数据/P11.json) |
+| 7 (P13) | [Read notes](./research/nishi-video-reading-final/最终版/P13.md) | [JSON](./research/nishi-video-reading-final/数据/P13.json) |
+| 8 (P15) | [Read notes](./research/nishi-video-reading-final/最终版/P15.md) | [JSON](./research/nishi-video-reading-final/数据/P15.json) |
+| 9 (P17) | [Read notes](./research/nishi-video-reading-final/最终版/P17.md) | [JSON](./research/nishi-video-reading-final/数据/P17.json) |
+| 10 (P19) | [Read notes](./research/nishi-video-reading-final/最终版/P19.md) | [JSON](./research/nishi-video-reading-final/数据/P19.json) |
+| 11 (P21) | [Read notes](./research/nishi-video-reading-final/最终版/P21.md) | [JSON](./research/nishi-video-reading-final/数据/P21.json) |
+| 12 (P23) | [Read notes](./research/nishi-video-reading-final/最终版/P23.md) | [JSON](./research/nishi-video-reading-final/数据/P23.json) |
+| 13 (P25) | [Read notes](./research/nishi-video-reading-final/最终版/P25.md) | [JSON](./research/nishi-video-reading-final/数据/P25.json) |
+| 14 (P27) | [Read notes](./research/nishi-video-reading-final/最终版/P27.md) | [JSON](./research/nishi-video-reading-final/数据/P27.json) |
+| 15 (P29) | [Read notes](./research/nishi-video-reading-final/最终版/P29.md) | [JSON](./research/nishi-video-reading-final/数据/P29.json) |
+| 16 (P37) | [Read notes](./research/nishi-video-reading-final/最终版/P37.md) | [JSON](./research/nishi-video-reading-final/数据/P37.json) |
+| 17 (P48) | [Read notes](./research/nishi-video-reading-final/最终版/P48.md) | [JSON](./research/nishi-video-reading-final/数据/P48.json) |
+
+### Previous update (2026-12-01) · Independent study notes from three AIs
 
 This round, three AIs — GPT-6.2 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash — each studied Ni Haixia's 17 Zi Wei Dou Shu lectures **independently**: 23,282 subtitle lines, each paired with one video frame, split into 613 blocks; each AI wrote Cornell notes block by block without ever seeing the others' notes. The results — **51 Cornell notes** (3 AIs × 17 lectures), **3,121 diagrams** the AIs drew themselves in code, and a three-way comparison for every lecture — are in [`research/nishi-video-reading-sanjia/`](./research/nishi-video-reading-sanjia/README.md) (in Chinese). Below are **80 cases**: the same moment of a lecture, drawn by each of the three.
 
-These are the three **raw** sets of notes before merging; the next step is to merge them item by item and re-check disagreements against the video. The previous frame-by-frame study (below) is kept unchanged. Web version with (masked) video frames: [renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/).
+These are the three **raw** sets of notes. For the wording we chose after comparing the accounts and checking disagreements against the video, see the [final merged notes](./research/nishi-video-reading-final/). The earlier frame-by-frame study is in the [November 21 update](#earlier-update-2026-11-21). Web version with (masked) video frames: [renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/).
 
 <div align="center">
 
@@ -137,7 +168,7 @@ These are the three **raw** sets of notes before merging; the next step is to me
 
 </div>
 
-### Previous update (2026-11-21)
+### Earlier update (2026-11-21)
 
 The full Cornell notes for all 17 *Tian Ji* Zi Wei episodes are now public, illustrated with **images we redrew from the lectures**: **193 chalkboard diagrams** and **26 case charts**. Each image sits next to the question it belongs to, so text and images read together. Below are **16 illustrated cases**, one from each episode.
 
@@ -186,7 +217,7 @@ The frame-by-frame reading of Ni Haixia's *Tian Ji* Zi Wei lectures is finished 
 ![Update overview](./docs/update-20261113.png)
 
 - **Scale, no frame skipped**: 1,604,675 frames across 17 episodes, each listed with its sha256, no sampling. The frame layer (DeepSeek, 12 frames per window) finished all 133,731 windows on 2026-11-13 (the pilot covered 2 episodes, P17 and P05, 16,876 windows). Claude labelled all 2,805 "here / this" pointing questions blind, from the original frames.
-- **Cornell notes for all 17 episodes**: 1,734 cues and 6,413 notes, each tagged with its evidence (speech / overlay / chalkboard / pointing / inference) and frame numbers. Of the 14,825 passages of Master Ni's speech quoted in the notes, 14,824 were found character for character in the subtitles (the remaining one exists only in the audio and is marked as such); 2,613 uncertain points are listed separately as "to check" instead of being mixed into the notes. The full notes were kept in a private repository at the time; they have been public since 2026-11-20 (see the latest update).
+- **Cornell notes for all 17 episodes**: 1,734 cues and 6,413 notes, each tagged with its evidence (speech / overlay / chalkboard / pointing / inference) and frame numbers. Of the 14,825 passages of Master Ni's speech quoted in the notes, 14,824 were found character for character in the subtitles (the remaining one exists only in the audio and is marked as such); 2,613 uncertain points are listed separately as "to check" instead of being mixed into the notes. The full notes were kept in a private repository at the time; they have been public since 2026-11-20 (see the [November 21 update](#earlier-update-2026-11-21)).
 - **Public summaries**: 344 key points for the 17 episodes in [`research/nishi-video-reading/summaries/`](./research/nishi-video-reading/summaries/README.md) (in Chinese), one file per episode; every point has a timestamp that jumps to that second of the Bilibili video. Quotes are kept to short phrases and there are no screenshots.
 - **Limits of the source, stated openly**: three things the video itself cannot give. About two in five "here / this" cannot be resolved (42.5% of 2,805 questions, full run); nearly two thirds of chalk characters are unreadable (64% of 228 character positions, pilot sample only); the printed chart overlays added in editing, the clearest source, cover only 29.1% of running time (full run). See [1.6 million frames, read frame by frame](#16-million-frames-read-frame-by-frame-2026-11-13).
 - **What the directory holds**: the plan and two rounds of independent review, design and results of five pilot experiments, all scripts and prompts, a dated work log giving the source of every number, and the public summaries. It contains no video footage, frame images or full transcripts of the lectures. `tsconfig.json` now excludes `research/` from type checking. See [License](#license).

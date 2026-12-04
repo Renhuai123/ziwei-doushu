@@ -40,7 +40,8 @@
 
 | | 章節 | 一句話 |
 |---|------|--------|
-| 一 | [本輪更新](#一本輪更新2026-12-01) | 三家 AI 各自獨立學完 17 集：51 份康奈爾筆記、3,121 張三家自畫示意圖、80 個三家並排案例（11-21：17 集康奈爾筆記全文公開；193 幅黑板示意圖、26 張命盤逐格重畫；研究目錄首頁改成圖文版（11-13：160 萬幀逐幀精讀併入本倉）） |
+| 一 | [本輪更新（12-04）](#一本輪更新2026-12-04) | 三家合併最終版，17 集、613 個區塊、26,337 條說法 |
+| | [上一輪更新（12-01）](#上一輪更新2026-12-01-三家-ai-獨立學習筆記) | 三家 AI 獨立學習筆記，51 份康奈爾筆記、3,121 張自繪示意圖、80 個並排案例。更早見[11-21 圖文筆記](#更早的更新2026-11-21)和[11-13 逐幀精讀](#更早一輪2026-11-13) |
 | 二·新 | [13 維解讀數據集 v4.0](#二新13-維解讀數據集-v402026-10-15) | 2026-10-15 新版斷語，67.5 萬命盤，按年份下載 |
 | 二 | [51.8 萬命盤樣本數據集](#二518-萬命盤樣本數據集) | 規格、下載、用途、許可 |
 | 三 | [快速開始](#三快速開始) | 克隆到跑起來 |
@@ -55,11 +56,42 @@
 
 ---
 
-## 一、本輪更新（2026-12-01）
+## 一、本輪更新（2026-12-04）
+
+**三家合併最終版**收錄了倪海廈《天紀》紫微斗數 17 集的學習筆記，共 **613 個區塊、26,337 條說法**。我們把 GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 寫到的同一件事排在一起，逐條對照字幕或課堂畫面，標明最後採用誰的寫法、對這條課堂紀錄有多大把握。三家都沒寫對的，就用重新核對後的寫法。
+
+- **定檔**　確定 25,731 條，可能 368 條，無法確定 238 條。
+- **採用**　Astra 18,763 條，Kimi 4,214 條，DeepSeek 1,696 條，重新核對 1,664 條。
+
+截至 2026-12-04，回頭複核仍在進行，[統計數字](./research/nishi-video-reading-final/数据/统计.json)會變，以[最終版目錄首頁](./research/nishi-video-reading-final/)為準。
+
+每集有一份可以直接閱讀的筆記和一份結構化資料（JSON），內容為簡體中文。最終版不含影片截圖。想看三家原來各自怎麼寫，可以讀[上一輪的三家獨立學習筆記](./research/nishi-video-reading-sanjia/)。
+
+| 集 | 最終版筆記 | 結構化資料 |
+|---|---|---|
+| 第 1 集（P01） | [讀筆記](./research/nishi-video-reading-final/最终版/P01.md) | [JSON](./research/nishi-video-reading-final/数据/P01.json) |
+| 第 2 集（P03） | [讀筆記](./research/nishi-video-reading-final/最终版/P03.md) | [JSON](./research/nishi-video-reading-final/数据/P03.json) |
+| 第 3 集（P05） | [讀筆記](./research/nishi-video-reading-final/最终版/P05.md) | [JSON](./research/nishi-video-reading-final/数据/P05.json) |
+| 第 4 集（P07） | [讀筆記](./research/nishi-video-reading-final/最终版/P07.md) | [JSON](./research/nishi-video-reading-final/数据/P07.json) |
+| 第 5 集（P09） | [讀筆記](./research/nishi-video-reading-final/最终版/P09.md) | [JSON](./research/nishi-video-reading-final/数据/P09.json) |
+| 第 6 集（P11） | [讀筆記](./research/nishi-video-reading-final/最终版/P11.md) | [JSON](./research/nishi-video-reading-final/数据/P11.json) |
+| 第 7 集（P13） | [讀筆記](./research/nishi-video-reading-final/最终版/P13.md) | [JSON](./research/nishi-video-reading-final/数据/P13.json) |
+| 第 8 集（P15） | [讀筆記](./research/nishi-video-reading-final/最终版/P15.md) | [JSON](./research/nishi-video-reading-final/数据/P15.json) |
+| 第 9 集（P17） | [讀筆記](./research/nishi-video-reading-final/最终版/P17.md) | [JSON](./research/nishi-video-reading-final/数据/P17.json) |
+| 第 10 集（P19） | [讀筆記](./research/nishi-video-reading-final/最终版/P19.md) | [JSON](./research/nishi-video-reading-final/数据/P19.json) |
+| 第 11 集（P21） | [讀筆記](./research/nishi-video-reading-final/最终版/P21.md) | [JSON](./research/nishi-video-reading-final/数据/P21.json) |
+| 第 12 集（P23） | [讀筆記](./research/nishi-video-reading-final/最终版/P23.md) | [JSON](./research/nishi-video-reading-final/数据/P23.json) |
+| 第 13 集（P25） | [讀筆記](./research/nishi-video-reading-final/最终版/P25.md) | [JSON](./research/nishi-video-reading-final/数据/P25.json) |
+| 第 14 集（P27） | [讀筆記](./research/nishi-video-reading-final/最终版/P27.md) | [JSON](./research/nishi-video-reading-final/数据/P27.json) |
+| 第 15 集（P29） | [讀筆記](./research/nishi-video-reading-final/最终版/P29.md) | [JSON](./research/nishi-video-reading-final/数据/P29.json) |
+| 第 16 集（P37） | [讀筆記](./research/nishi-video-reading-final/最终版/P37.md) | [JSON](./research/nishi-video-reading-final/数据/P37.json) |
+| 第 17 集（P48） | [讀筆記](./research/nishi-video-reading-final/最终版/P48.md) | [JSON](./research/nishi-video-reading-final/数据/P48.json) |
+
+### 上一輪更新（2026-12-01）· 三家 AI 獨立學習筆記
 
 本輪請三家 AI——GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash——**各自獨立**把倪師《天紀》紫微 17 集學了一遍：23,282 句字幕每句配一幀畫面，切成 613 塊，一塊一塊寫康奈爾筆記，三家互相看不到對方寫的。三家 × 17 集 **51 份康奈爾筆記**、三家自己用程式碼畫的 **3,121 張示意圖**、17 集**三家並排對照**，全部放在 [`research/nishi-video-reading-sanjia/`](./research/nishi-video-reading-sanjia/README.md)（內容為簡體）。下面是 **80 個案例**：同一段課，三家各畫一張，並排看三家理解得一樣不一樣。
 
-這是合併出最終版之前的**三份原始筆記**；下一步是逐條合併，分歧的回課堂畫面重新核對。上一版逐幀精讀（下面「上一輪更新」）原樣保留。帶課堂畫面（已打碼）的網頁版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
+這是合併出最終版之前的**三份原始筆記**。合併時遇到分歧，就回到課堂畫面核對。逐條採用的寫法見[三家合併最終版](./research/nishi-video-reading-final/)。上一版逐幀精讀見[11 月 21 日更新](#更早的更新2026-11-21)。帶課堂畫面（已打碼）的網頁版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
 
 <div align="center">
 
@@ -160,7 +192,7 @@
 
 </div>
 
-### 上一輪更新（2026-11-21）
+### 更早的更新（2026-11-21）
 
 本輪把倪師《天紀》紫微 17 集的**康奈爾筆記全文公開**，並給筆記配上我們**照講課重畫的圖**：黑板示意圖 **193 幅**、命例命盤 **26 張**，圖插在對應問答旁邊，圖文對照著讀。下面是 17 集裡挑出的 **16 個圖文案例**（每集 1 個）。
 
@@ -326,7 +358,7 @@
 
 **1. 規模：一幀不漏** —— 17 集共 1,604,675 幀，每幀有 sha256 清單，不抽幀；逐幀層（DeepSeek，每窗 12 幀）共 133,731 窗，2026-11-13 全部跑滿（試點時只有 P17、P05 兩集 16,876 窗）。指代層 2,805 道題由 Claude 看原幀逐題盲標，全部標完。
 
-**2. 17 集康奈爾筆記出稿** —— 1,734 個提示、6,413 條筆記，每條標依據（口述 / 疊圖 / 板書 / 指代 / 推斷）和幀號。〔口述〕裡引的倪師原話 14,825 段，14,824 段在字幕裡原字找到（剩 1 段只在語音裡，已註明）；拿不準的 2,613 處單列「待核」，不混進正文。筆記正文當時放在私有倉庫，2026-11-20 起全文公開（見本輪更新）。
+**2. 17 集康奈爾筆記出稿** —— 1,734 個提示、6,413 條筆記，每條標依據（口述 / 疊圖 / 板書 / 指代 / 推斷）和幀號。〔口述〕裡引的倪師原話 14,825 段，14,824 段在字幕裡原字找到（剩 1 段只在語音裡，已註明）；拿不準的 2,613 處單列「待核」，不混進正文。筆記正文當時放在私有倉庫，2026-11-20 起全文公開（見[11 月 21 日更新](#更早的更新2026-11-21)）。
 
 **3. 公開摘要 17 集、344 條要點** —— 在 [`research/nishi-video-reading/summaries/`](./research/nishi-video-reading/summaries/README.md)，每集一份，每條附時間碼，點開跳到 B 站原視頻那一秒；倪師原話只引短句，不放截圖。
 

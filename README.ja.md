@@ -34,11 +34,42 @@
 >
 > 紫微斗数には、六親（父母、兄弟、子女など）の読み取りに関して既知の限界があります。倪海厦先生は『天紀』の中で「斗数はもともと六親を見るのがやや弱い」と述べています（[第 2 講 前半 · 00:25:27](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1527)）。伝統的な手法の中では、鉄板神数が六親の確認に独自の強みを持っています（[00:03:15](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=195)）。それでも倪先生が紫微斗数を中核に据えたのは、地理・環境・人事と組み合わせて読むことができ、上は天文を知り、下は地理を知り、その間の人事を知るという完全な体系を形作れるからです（[00:25:43](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1543)）。そのため、六親に関する解釈はあくまで参考情報です。[ouranic.cn](https://ouranic.cn/?from=gh-readme-ja) の父母宮、兄弟宮、子女宮のセクションにも同じ注記があります。
 
-## 最新の更新（2026-12-01）
+## 最新の更新（2026-12-04）
+
+**3 者の学習ノートを統合した最終版**を公開しました。対象は倪海厦先生の『天紀』で紫微斗数を扱った全 17 講、**613 ブロック、26,337 件の記述**です。GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash が同じ内容をどう記したかを並べ、項目ごとに字幕や講義映像と照合しました。各項目には、どの AI の記述を採用したか、その内容をどこまで確かめられたかを示しています。3 者とも正しく記録できていなかった項目は、資料を確かめ直して書き直しました。
+
+- 記録の確かさは、**確定**が 25,731 件、**可能性あり**が 368 件、**判定不能**が 238 件です。
+- 採用した記述の内訳は Astra が 18,763 件、Kimi が 4,214 件、DeepSeek が 1,696 件です。残りの 1,664 件は再確認して書き直したものです。
+
+2026-12-04 現在も再確認を続けており、[集計値](./research/nishi-video-reading-final/数据/统计.json)は今後変わります。最新の数字は[最終版の目次](./research/nishi-video-reading-final/)をご覧ください。
+
+各講には、そのまま読めるノートと構造化データ（JSON）が 1 点ずつあります（中国語）。最終版に講義映像のスクリーンショットは含まれていません。3 者がもともとどう書いていたかは、[前回公開した個別の学習ノート](./research/nishi-video-reading-sanjia/)で読み比べられます。
+
+| 講義 | 最終版ノート | 構造化データ |
+|---|---|---|
+| 第 1 講（P01） | [ノートを読む](./research/nishi-video-reading-final/最终版/P01.md) | [JSON](./research/nishi-video-reading-final/数据/P01.json) |
+| 第 2 講（P03） | [ノートを読む](./research/nishi-video-reading-final/最终版/P03.md) | [JSON](./research/nishi-video-reading-final/数据/P03.json) |
+| 第 3 講（P05） | [ノートを読む](./research/nishi-video-reading-final/最终版/P05.md) | [JSON](./research/nishi-video-reading-final/数据/P05.json) |
+| 第 4 講（P07） | [ノートを読む](./research/nishi-video-reading-final/最终版/P07.md) | [JSON](./research/nishi-video-reading-final/数据/P07.json) |
+| 第 5 講（P09） | [ノートを読む](./research/nishi-video-reading-final/最终版/P09.md) | [JSON](./research/nishi-video-reading-final/数据/P09.json) |
+| 第 6 講（P11） | [ノートを読む](./research/nishi-video-reading-final/最终版/P11.md) | [JSON](./research/nishi-video-reading-final/数据/P11.json) |
+| 第 7 講（P13） | [ノートを読む](./research/nishi-video-reading-final/最终版/P13.md) | [JSON](./research/nishi-video-reading-final/数据/P13.json) |
+| 第 8 講（P15） | [ノートを読む](./research/nishi-video-reading-final/最终版/P15.md) | [JSON](./research/nishi-video-reading-final/数据/P15.json) |
+| 第 9 講（P17） | [ノートを読む](./research/nishi-video-reading-final/最终版/P17.md) | [JSON](./research/nishi-video-reading-final/数据/P17.json) |
+| 第 10 講（P19） | [ノートを読む](./research/nishi-video-reading-final/最终版/P19.md) | [JSON](./research/nishi-video-reading-final/数据/P19.json) |
+| 第 11 講（P21） | [ノートを読む](./research/nishi-video-reading-final/最终版/P21.md) | [JSON](./research/nishi-video-reading-final/数据/P21.json) |
+| 第 12 講（P23） | [ノートを読む](./research/nishi-video-reading-final/最终版/P23.md) | [JSON](./research/nishi-video-reading-final/数据/P23.json) |
+| 第 13 講（P25） | [ノートを読む](./research/nishi-video-reading-final/最终版/P25.md) | [JSON](./research/nishi-video-reading-final/数据/P25.json) |
+| 第 14 講（P27） | [ノートを読む](./research/nishi-video-reading-final/最终版/P27.md) | [JSON](./research/nishi-video-reading-final/数据/P27.json) |
+| 第 15 講（P29） | [ノートを読む](./research/nishi-video-reading-final/最终版/P29.md) | [JSON](./research/nishi-video-reading-final/数据/P29.json) |
+| 第 16 講（P37） | [ノートを読む](./research/nishi-video-reading-final/最终版/P37.md) | [JSON](./research/nishi-video-reading-final/数据/P37.json) |
+| 第 17 講（P48） | [ノートを読む](./research/nishi-video-reading-final/最终版/P48.md) | [JSON](./research/nishi-video-reading-final/数据/P48.json) |
+
+### 前回の更新（2026-12-01）・3 つの AI がそれぞれ書いた学習ノート
 
 今回は 3 つの AI——GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash——が、倪海厦先生の紫微斗数 17 講を**それぞれ独立に**学びました。字幕 23,282 文の一文ごとに 1 フレームの映像を添え、613 ブロックに分けて、ブロックごとにコーネル式ノートを書きます。3 者は互いのノートを一切見ていません。3 者 × 17 講の **51 本のコーネルノート**、AI が自分でコードで描いた **3,121 枚の図**、各講の 3 者並列比較は [`research/nishi-video-reading-sanjia/`](./research/nishi-video-reading-sanjia/README.md)（中国語）にあります。下に **80 の事例**（講義の同じ場面を 3 者がそれぞれ描いた図）を並べています。
 
-これは統合前の **3 つの生ノート**です。次は項目ごとに統合し、食い違いは映像に戻って再確認します。前回のフレーム単位精読（下記）はそのまま残しています。映像（モザイク済み）付きのウェブ版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
+これは統合前の **3 つの生ノート**です。食い違う箇所を映像で確かめ、どの記述を採用したかを[統合最終版](./research/nishi-video-reading-final/)にまとめました。以前のフレーム単位精読は[11 月 21 日の更新](#前々回の更新2026-11-21)にあります。映像（モザイク済み）付きのウェブ版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
 
 <div align="center">
 
@@ -139,7 +170,7 @@
 
 </div>
 
-### 前回の更新（2026-11-21）
+### 前々回の更新（2026-11-21）
 
 『天紀』紫微全 17 回のコーネル式ノートの**全文を公開**し、ノートに**講義をもとに私たちが描き直した図**を添えました：板書の図解 **193 点**、事例の命盤 **26 枚**です。図は対応する問答のすぐそばに置いてあり、文と図を照らし合わせて読めます。下に、各回から 1 件ずつ選んだ **16 件の図解事例**を並べています。
 
@@ -181,14 +212,14 @@
 - **事例の命盤 26 枚を 1 マスずつ描き直し**（2026-11-20）：動画に示された命盤をもとに描き直しました。宮名、宮の干支、主星、補佐星はフレームごとに確認したオーバーレイの書き起こしから取り、どの命盤も Astra と Grok がそれぞれ動画のフレームと照合しています。命盤から逆算した生年月日は公開しません。
 - **研究ディレクトリのトップページを図文版に**：[`research/nishi-video-reading/`](./research/nishi-video-reading/README.md) のトップページは、全 17 回の図文ノートの一覧（回ごとの図と命盤の数）、**16 件の図解事例のギャラリー**（各回 1 件、クリックで開く）、主要な数値、作業の流れ、ソースの限界、現状と今後（中国語）で構成しています。
 
-### 前々回の更新（2026-11-13）
+### それ以前の更新（2026-11-13）
 
 倪海厦『天紀』紫微の講義の 1 フレームずつの精読が完了し、このリポジトリに収録されました：**17 回、1,604,675 フレーム**、**133,731 のフレーム層ウィンドウ**をすべて完了し、全 17 回のコーネル式ノートを作成し、**344 件の公開要約ポイント**を公開しました。以前の姉妹リポジトリ nishi-ziwei-video-reading は、コミット履歴ごと [`research/nishi-video-reading/`](./research/nishi-video-reading/) に統合されました。旧リポジトリはアーカイブ（読み取り専用）となり、今後の更新はすべてこちらで行います。
 
 ![更新の概要](./docs/update-20261113.png)
 
 - **規模、1 フレームも飛ばさない**：17 回で 1,604,675 フレーム。各フレームを sha256 付きで一覧化し、サンプリングはしていません。フレーム層（DeepSeek、1 ウィンドウ 12 フレーム）は 2026-11-13 に 133,731 ウィンドウすべてを完了しました（パイロットは P17 と P05 の 2 回分、16,876 ウィンドウでした）。「ここ / これ」を指す 2,805 件の質問は、Claude が元のフレームを見てすべてブラインドでラベル付けしました。
-- **全 17 回のコーネル式ノート**：1,734 個のキューと 6,413 件のノートがあり、それぞれに根拠（発話 / オーバーレイ / 板書 / 指し示し / 推論）とフレーム番号を付けています。ノートに引用した倪先生の発話 14,825 か所のうち、14,824 か所は字幕の中に一字一句そのまま見つかりました（残りの 1 か所は音声にのみ存在し、その旨を記載しています）。確信が持てない 2,613 か所は、ノートに混ぜずに「要確認」として別に一覧化しています。当時、ノートの全文は非公開リポジトリに保管していましたが、2026-11-20 から全文を公開しています（最新の更新を参照）。
+- **全 17 回のコーネル式ノート**：1,734 個のキューと 6,413 件のノートがあり、それぞれに根拠（発話 / オーバーレイ / 板書 / 指し示し / 推論）とフレーム番号を付けています。ノートに引用した倪先生の発話 14,825 か所のうち、14,824 か所は字幕の中に一字一句そのまま見つかりました（残りの 1 か所は音声にのみ存在し、その旨を記載しています）。確信が持てない 2,613 か所は、ノートに混ぜずに「要確認」として別に一覧化しています。当時、ノートの全文は非公開リポジトリに保管していましたが、2026-11-20 から全文を公開しています（[11 月 21 日の更新](#前々回の更新2026-11-21)を参照）。
 - **公開要約**：17 回分の 344 件の要点を [`research/nishi-video-reading/summaries/`](./research/nishi-video-reading/summaries/README.md)（中国語）に、1 回につき 1 ファイルで収録しています。すべてのポイントに、Bilibili の動画のその秒に飛ぶタイムスタンプが付いています。引用は短いフレーズにとどめ、スクリーンショットは含めていません。
 - **ソースの限界を明示**：動画そのものからは得られないことが 3 つあります。「ここ / これ」の約 5 分の 2 は特定できません（2,805 件の質問のうち 42.5%、全件）。チョークの文字のほぼ 3 分の 2 は判読できません（228 の文字位置のうち 64%、パイロットのサンプルのみ）。最も明瞭なソースである、編集で追加された印刷された命盤のオーバーレイは、再生時間の 29.1% しかカバーしていません（全件）。[160 万フレームを 1 フレームずつ読む](#160-万フレームを-1-フレームずつ読む2026-11-13)をご覧ください。
 - **ディレクトリの内容**：計画と 2 回の独立レビュー、5 つのパイロット実験の設計と結果、すべてのスクリプトとプロンプト、すべての数値の出典を示す日付入りの作業ログ、そして公開要約です。講義の動画映像、フレーム画像、全文の書き起こしは含まれていません。`tsconfig.json` は `research/` を型チェックの対象から除外するようになりました。[ライセンス](#ライセンス)をご覧ください。
