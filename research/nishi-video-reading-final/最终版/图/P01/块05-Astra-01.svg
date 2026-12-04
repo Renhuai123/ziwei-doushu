@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" viewBox="0 0 680 184" width="680" height="184" role="img" aria-labelledby="t d">
+  <title id="t">编者选文与作者落笔</title>
+  <desc id="d">《出师表》引出的两个问题。倪师用忠孝节义解释编者选文的用意，又从时代背景和写作心情追问诸葛亮落笔时的处境。</desc>
+  <rect width="680" height="184" rx="12" fill="#f6f4ed"/>
+  <path d="M340 48V65 M174 84V65H506V84" fill="none" stroke="#58756b" stroke-width="2"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+    <text x="340" y="36" font-size="25" font-weight="bold" fill="#1b3c33">《出师表》</text>
+    <rect x="16" y="84" width="316" height="82" rx="8" fill="#e2ede5"/>
+    <rect x="348" y="84" width="316" height="82" rx="8" fill="#efe8d8"/>
+    <g font-size="20" font-weight="bold" fill="#223e35">
+      <text x="174" y="117">编者为什么选这篇文章？</text>
+      <text x="506" y="117">诸葛亮在什么情形下写它？</text>
+    </g>
+    <g font-size="17" fill="#35463f">
+      <text x="174" y="148">倪师说，要表扬诸葛亮的忠孝节义</text>
+      <text x="506" y="148">当时的时代背景、落笔时的心情</text>
+    </g>
+  </g>
+</svg>

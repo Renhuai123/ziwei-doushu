@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='660' height='184' viewBox='0 0 660 184' role='img' aria-label='卯宫的十年大限与逐岁小限在五十六岁相逢'>
+<title>从卯宫的两栏岁数找出五十六岁</title>
+<rect width='660' height='184' rx='10' fill='#faf8f2'/>
+<g font-family='sans-serif' fill='#202f32'>
+<text x='22' y='33' font-size='21' font-weight='bold'>卯位疾厄宫</text><text x='173' y='32' font-size='16'>廉贞（平）　破军（陷）</text>
+<rect x='22' y='52' width='380' height='44' rx='6' fill='#e5efec'/><text x='36' y='80' font-size='17'>大限走到卯宫　55至64岁</text>
+<rect x='22' y='116' width='380' height='44' rx='6' fill='#e5efec'/><text x='36' y='144' font-size='16'>小限回到卯宫　8、20、32、44、<tspan fill='#942f23' font-weight='bold'>56</tspan>、68岁</text>
+<path d='M402 74 H428 V106 H458 M402 138 H428 V106' fill='none' stroke='#537773' stroke-width='2'/><path d='M458 101 L468 106 L458 111 Z' fill='#537773'/>
+<rect x='470' y='68' width='167' height='77' rx='8' fill='#284c4d'/><g text-anchor='middle' fill='#ffffff'><text x='553' y='99' font-size='22' font-weight='bold'>56岁</text><text x='553' y='127' font-size='17'>大小二限逢</text></g>
+</g></svg>

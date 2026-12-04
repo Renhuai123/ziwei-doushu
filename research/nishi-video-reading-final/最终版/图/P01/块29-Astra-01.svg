@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="196" viewBox="0 0 680 196" role="img" aria-labelledby="hearing-title">
+  <title id="hearing-title">AI领悟｜吕蒙听劝，众人听他背经</title>
+  <rect width="680" height="196" rx="12" fill="#faf8f2"/>
+  <path d="M24 98H656" fill="none" stroke="#cec9ba"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <g fill="#4f625a" font-size="16">
+      <text x="26" y="32">第561至565句</text>
+      <text x="26" y="128">第572至580句</text>
+    </g>
+    <g fill="#202e29" font-size="23">
+      <text x="26" y="70">吕蒙听了劝</text>
+      <text x="286" y="70">拼命念书，念到孙权掌权</text>
+      <text x="26" y="166">众人听吕蒙背经</text>
+      <text x="286" y="166">等他醒来，问他怎么睡中背经</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#526e60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M209 62H260 M252 55L260 62L252 69"/>
+    <path d="M209 158H260 M252 151L260 158L252 165"/>
+  </g>
+</svg>

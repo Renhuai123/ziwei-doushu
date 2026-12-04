@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" role="img" aria-labelledby="board-title">
+  <title id="board-title">圈起的验证和简字下方的35</title>
+  <rect width="760" height="370" rx="5" fill="#304e47"/>
+  <g fill="none" stroke="#e0e8da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 202 L47 199 M38 192 L49 199 L40 208"/>
+    <path d="M66 254 C29 235 29 183 43 150 C58 111 111 100 145 117 C184 136 190 208 166 252"/>
+    <path d="M364 99 L458 92"/>
+    <path d="M454 145 C424 124 424 84 440 55 C460 21 498 11 535 22 C579 35 598 77 585 113 C579 131 567 149 550 163"/>
+    <path d="M563 89 L640 83 M627 78 L642 83 L631 92"/>
+    <path d="M345 159 C393 226 547 229 667 140"/>
+    <path d="M454 184 L559 166 M458 194 L549 180"/>
+  </g>
+  <g fill="#f4f2df" font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-size="39">
+    <text x="113" y="81">形</text>
+    <text x="111" y="210">简</text>
+    <text x="88" y="329">35</text>
+    <text x="321" y="112">假设</text>
+    <text x="508" y="106">验证</text>
+    <text x="682" y="102">果</text>
+    <text x="335" y="270">真理</text>
+  </g>
+</svg>

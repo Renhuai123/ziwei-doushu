@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="254" viewBox="0 0 680 254" role="img" aria-labelledby="p40t p40d">
+  <title id="p40t">小姐对中医和西医的两次回答</title>
+  <desc id="p40d">小姐不信中医，比较相信西医。问到懂不懂，两次都答我不懂。她以科学作比较，倪师便问什么叫做科学。</desc>
+  <rect width="680" height="254" rx="12" fill="#faf9f5"/>
+  <path d="M24 50H656 M24 99H656 M24 150H656" fill="none" stroke="#c6d1cc"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#203430">
+    <g font-size="18" font-weight="600">
+      <text x="28" y="33">小姐的回答</text>
+      <text x="284" y="33" text-anchor="middle">中医</text>
+      <text x="533" y="33" text-anchor="middle">西医</text>
+    </g>
+    <g font-size="17" fill="#405852">
+      <text x="28" y="81">信不信</text>
+      <text x="28" y="132">懂不懂</text>
+      <text x="28" y="190">她给的理由</text>
+      <text x="28" y="228">倪师接着问</text>
+    </g>
+    <g font-size="21" text-anchor="middle">
+      <text x="284" y="82">我不相信中医</text>
+      <text x="533" y="82">我比较相信西医</text>
+      <g fill="#19645b" font-weight="600">
+        <text x="284" y="133">我不懂</text>
+        <text x="533" y="133">我不懂</text>
+      </g>
+    </g>
+    <g font-size="20">
+      <text x="178" y="191">西医比较科学 中医不科学</text>
+      <text x="178" y="229">什么叫做科学</text>
+    </g>
+  </g>
+</svg>

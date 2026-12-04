@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 490" width="700" height="490" role="img" aria-labelledby="board-title">
+  <title id="board-title">第294句黑板右半部。先入指向勇，后出指向义，分均指向仁，右上圈着正名。</title>
+  <defs>
+    <marker id="chalk-arrow" markerWidth="13" markerHeight="13" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 1 L11 6 L2 11" fill="none" stroke="#f8f5e8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="700" height="490" rx="8" fill="#2b514a"/>
+  <g fill="none" stroke="#f8f5e8" stroke-width="3" stroke-linecap="round">
+    <ellipse cx="611" cy="84" rx="47" ry="64"/>
+    <path d="M298 116 Q346 178 379 303" marker-end="url(#chalk-arrow)"/>
+    <path d="M495 181 Q498 284 493 349" marker-end="url(#chalk-arrow)"/>
+    <path d="M609 294 L613 394" marker-end="url(#chalk-arrow)"/>
+  </g>
+  <g fill="#f8f5e8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="33" text-anchor="middle">
+    <text x="91" y="103">孟</text>
+    <text x="277" y="99">先入</text>
+    <text x="495" y="118">后</text><text x="495" y="160">出</text>
+    <text x="611" y="72">正</text><text x="611" y="117">名</text>
+    <text x="609" y="233">分</text><text x="609" y="276">均</text>
+    <text x="82" y="255">圣</text><text x="242" y="298">智</text>
+    <text x="382" y="350">勇</text><text x="493" y="395">义</text><text x="614" y="442">仁</text>
+  </g>
+</svg>

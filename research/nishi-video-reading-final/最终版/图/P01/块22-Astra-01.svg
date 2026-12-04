@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="238" viewBox="0 0 600 238" role="img" aria-labelledby="title desc">
+  <title id="title">君子与小人的两行板书</title>
+  <desc id="desc">按第436、440句的可辨字合绘。上行在君子右边写言简、刚中，刚的上方圈了直。下行的小人二字下面有横线，右边写谗言易入耳。</desc>
+  <rect width="600" height="238" fill="#34584c"/>
+  <g fill="#f5f5eb" font-family="sans-serif" font-size="39" letter-spacing="3">
+    <text x="41" y="117">君子</text>
+    <text x="242" y="117">言简</text>
+    <text x="395" y="117">刚中</text>
+    <ellipse cx="414" cy="47" rx="34" ry="28" fill="none" stroke="#f5f5eb" stroke-width="2.5"/>
+    <text x="414" y="59" text-anchor="middle" font-size="32" letter-spacing="0">直</text>
+    <text x="41" y="197">小人</text>
+    <path d="M39 205 Q82 207 129 211" fill="none" stroke="#f5f5eb" stroke-width="2.5"/>
+    <text x="221" y="198" font-size="36">谗言易入耳</text>
+  </g>
+</svg>

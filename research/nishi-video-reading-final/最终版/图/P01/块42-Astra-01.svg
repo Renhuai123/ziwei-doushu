@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="160" viewBox="0 0 700 160" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">办护照的例子里，什么时候问清照片张数？</title>
+  <desc id="desc">例中人以为一张就够，跑去看才知道要三张。倪师提议先打电话，把询问放在出门前。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52645e"/></marker>
+  </defs>
+  <rect width="700" height="160" rx="12" fill="#fcfaf5"/>
+  <g fill="#f5ebde" stroke="#beaa92">
+    <rect x="127" y="18" width="168" height="49" rx="7"/>
+    <rect x="342" y="18" width="114" height="49" rx="7"/>
+    <rect x="503" y="18" width="174" height="49" rx="7"/>
+  </g>
+  <g fill="#e5f1e9" stroke="#8ba896">
+    <rect x="127" y="93" width="168" height="49" rx="7"/>
+    <rect x="342" y="93" width="335" height="49" rx="7"/>
+  </g>
+  <g fill="none" stroke="#52645e" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M301 43H333"/><path d="M462 43H494"/><path d="M301 118H333"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#23372e" text-anchor="middle">
+    <g font-size="17" font-weight="600"><text x="64" y="49">例中经过</text><text x="64" y="124">倪师的建议</text></g>
+    <g font-size="20"><text x="211" y="50">以为一张就够</text><text x="399" y="50">跑去看</text><text x="590" y="50">才知要三张</text>
+      <text x="211" y="125">先打电话</text><text x="510" y="125">出门前问清要带几张照片</text></g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="168" viewBox="0 0 500 168" role="img" aria-labelledby="p01b16t p01b16d">
+  <title id="p01b16t">尧舜和孔子因何为圣</title>
+  <desc id="p01b16d">按倪师的讲解，尧舜是圣之仁者也，能行仁政，所以禅让天下。孔子是圣之时者也，能把握时机。</desc>
+  <rect width="500" height="168" rx="8" fill="#faf8f2"/>
+  <path d="M70 84 H86 M86 47 V121 M86 47 H105 M86 121 H105" fill="none" stroke="#68746c" stroke-width="2"/>
+  <g font-family="sans-serif" fill="#20362c">
+    <text x="16" y="91" font-size="22">为圣</text>
+    <g font-size="22" font-weight="bold">
+      <text x="116" y="54">尧舜</text><text x="188" y="45">圣之仁者也</text>
+      <text x="116" y="128">孔子</text><text x="188" y="119">圣之时者也</text>
+    </g>
+    <g font-size="18">
+      <text x="188" y="72">能行仁政，所以禅让天下</text>
+      <text x="188" y="146">能把握时机</text>
+    </g>
+  </g>
+</svg>

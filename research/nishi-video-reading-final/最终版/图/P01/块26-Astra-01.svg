@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="130" viewBox="0 0 640 130" role="img" aria-labelledby="study-title study-desc" xml:lang="zh-CN">
+  <title id="study-title">学过以后如何辨是非（AI领悟）</title>
+  <desc id="study-desc">据第509至511句。把智慧用来学习知识，学习以后深思熟虑，然后明辨是非，看清楚什么才是对的。</desc>
+  <rect width="640" height="130" rx="10" fill="#f7f6f0"/>
+  <g font-family="sans-serif">
+    <text x="22" y="29" font-size="15" fill="#455b55">AI领悟 · 第509至511句</text>
+    <g fill="#e5eee9" stroke="#92a79c">
+      <rect x="22" y="49" width="146" height="61" rx="8"/>
+      <rect x="234" y="49" width="146" height="61" rx="8"/>
+      <rect x="446" y="49" width="172" height="61" rx="8"/>
+    </g>
+    <g fill="none" stroke="#4f695f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M178 80 H222 M215 74 L222 80 L215 86"/>
+      <path d="M390 80 H434 M427 74 L434 80 L427 86"/>
+    </g>
+    <g text-anchor="middle" fill="#193d32">
+      <g font-size="21" font-weight="600">
+        <text x="95" y="77">学习知识</text>
+        <text x="307" y="77">深思熟虑</text>
+        <text x="532" y="77">明辨是非</text>
+      </g>
+      <g font-size="15">
+        <text x="95" y="99">把智慧用在学习上</text>
+        <text x="307" y="99">学了以后再想</text>
+        <text x="532" y="99">看清楚什么才是对的</text>
+      </g>
+    </g>
+  </g>
+</svg>

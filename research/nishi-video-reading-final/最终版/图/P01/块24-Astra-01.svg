@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="184" viewBox="0 0 600 184" role="img" aria-labelledby="friends-title friends-desc">
+  <title id="friends-title">三个好朋友里，我想害谁，又找谁说话？</title>
+  <desc id="friends-desc">“我”妒忌“他”，想害“他”。“我”跑到“你”面前说「我告诉你哈」。</desc>
+  <defs>
+    <marker id="friends-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L9 5 L0 10 Z" fill="#365a52"/></marker>
+  </defs>
+  <rect width="600" height="184" rx="10" fill="#faf8f1"/>
+  <g fill="none" stroke="#365a52" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M129 92 H167 V52 H463" marker-end="url(#friends-arrow)"/>
+    <path d="M167 92 V144 H463" marker-end="url(#friends-arrow)"/>
+  </g>
+  <g fill="#eaf0e7" stroke="#365a52" stroke-width="1.5">
+    <rect x="29" y="66" width="100" height="52" rx="8"/>
+    <rect x="473" y="26" width="100" height="52" rx="8"/>
+    <rect x="473" y="118" width="100" height="52" rx="8"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle" fill="#213b35">
+    <g font-size="28"><text x="79" y="102">我</text><text x="523" y="62">他</text><text x="523" y="154">你</text></g>
+    <g font-size="20"><text x="316" y="40">妒忌，想害他</text><text x="316" y="132">跑到你面前说「我告诉你哈」</text></g>
+  </g>
+</svg>

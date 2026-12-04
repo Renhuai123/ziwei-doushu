@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" role="img" aria-labelledby="t d">
+  <title id="t">一堂课的两个小时</title>
+  <desc id="d">前一个小时算命。第二个小时讲《易经》，用图示法教六十四卦。</desc>
+  <rect width="300" height="150" fill="#e6f2ef"/>
+  <rect x="300" width="300" height="150" fill="#ecf0f7"/>
+  <g font-family="sans-serif" text-anchor="middle" fill="#203b42">
+    <text x="150" y="36" font-size="18">前一个小时</text>
+    <text x="450" y="36" font-size="18">第二个小时</text>
+    <text x="150" y="89" font-size="32">算命</text>
+    <text x="450" y="89" font-size="32">《易经》</text>
+    <text x="450" y="123" font-size="18">六十四卦 · 图示法</text>
+  </g>
+</svg>

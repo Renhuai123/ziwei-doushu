@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 165' role='img' aria-labelledby='curve-title'>
+<title id='curve-title'>勾陈取弯弓斜月的轮廓，螣蛇取长曲如行的走势</title>
+<rect width='600' height='165' rx='12' fill='#faf8f2'/><path d='M300 18 V147' stroke='#d8d1c4'/>
+<g fill='#273e39' text-anchor='middle' font-family='sans-serif'><g font-size='20' font-weight='bold'><text x='150' y='34'>勾陈</text><text x='450' y='34'>螣蛇</text></g><g font-size='16'><text x='150' y='142'>弯弓斜月</text><text x='450' y='142'>长曲势如行</text></g></g>
+<g fill='none' stroke='#38695e' stroke-width='4' stroke-linecap='round'><path d='M54 113 Q123 28 247 79'/><path d='M332 104 C355 58 383 61 404 92 S449 123 471 84 S522 56 564 89'/></g></svg>

@@ -57,6 +57,8 @@
 
 本轮请三家 AI——GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash——**各自独立**把倪师《天纪》紫微 17 集学了一遍：23,282 句字幕每句配一帧画面，切成 613 块，一块一块写康奈尔笔记，三家互相看不到对方写的。三家 × 17 集 **51 份康奈尔笔记**、三家自己用代码画的 **3,121 张示意图**、17 集**三家并排对照**，全部放在 [`research/nishi-video-reading-sanjia/`](./research/nishi-video-reading-sanjia/README.md)。下面是 **80 个案例**：同一段课，三家各画一张，并排看三家理解得一样不一样。
 
+**2026-12-04 新增 · 三家合并最终版**：把三家写到的同一件事排在一起逐条核对，定下每条最后采用谁的写法、有多大把握，共 17 集、613 块、26,337 条说法，每集一份可直接阅读的笔记和一份结构化数据，见 [`research/nishi-video-reading-final/`](./research/nishi-video-reading-final/)。回头复核还在进行，这个目录会持续更新。
+
 这是合并出最终版之前的**三份原始笔记**——三家一致的、只有一家读到的、说法打架的，都原样留着；下一步就是逐条合并，分歧的回课堂画面重新核对。上一版逐帧精读（下面「上一轮更新」）原样保留。带课堂画面（已打码）的网页版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
 
 <div align="center">
