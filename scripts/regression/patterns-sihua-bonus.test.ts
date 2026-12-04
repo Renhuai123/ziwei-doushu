@@ -5,32 +5,23 @@
  * 早先府相朝垣「命宫见禄」、阳梁昌禄 / 机月同梁「再会化科」、杀破狼「三方有化禄或化权」
  * 用 hasStar / sanFangAllStars 查「化X」星名，永远查不到，这几条加分项从来不会出现。
  *
- * patterns.ts 带 `server-only`（仓库里没装这个包，Next 构建时才有），这里先把它解析成空模块再 import。
+ * patterns.ts 带 `server-only`；tsx 在 Windows 上把动态 import 转成 CJS require，这里按包约定在 CJS 加载器里返回空模块。
  */
 import assert from 'node:assert/strict';
-import * as nodeModule from 'node:module';
+import Module from 'node:module';
 import { generateChart } from '../../lib/ziwei/algorithm';
 import type { ZiweiChart, SiHua } from '../../lib/ziwei/types';
 
-// module.registerHooks：Node 22.15+ / 23.5+；@types/node 20 还没有它的声明，这里自带最小类型
-type HookResult = { url?: string; format?: string; source?: string; shortCircuit?: boolean };
-const { registerHooks } = nodeModule as unknown as {
-  registerHooks(hooks: {
-    resolve(specifier: string, context: unknown, next: (s: string, c: unknown) => HookResult): HookResult;
-    load(url: string, context: unknown, next: (u: string, c: unknown) => HookResult): HookResult;
-  }): void;
+// tsx 4.x 在 Windows 上把本文件的动态 import 降级为 CJS require，module.registerHooks 拦不到；
+// 按 server-only 包的 react-server 约定，在 CJS 加载器里返回空模块。
+const moduleWithLoad = Module as unknown as {
+  _load(id: string, parent: unknown, isMain: boolean): unknown;
 };
-const SERVER_ONLY_STUB = 'data:text/javascript,';
-registerHooks({
-  resolve(specifier, context, nextResolve) {
-    if (specifier === 'server-only') return { url: SERVER_ONLY_STUB, shortCircuit: true };
-    return nextResolve(specifier, context);
-  },
-  load(url, context, nextLoad) {
-    if (url === SERVER_ONLY_STUB) return { format: 'commonjs', source: '', shortCircuit: true };
-    return nextLoad(url, context);
-  },
-});
+const originalLoad = moduleWithLoad._load;
+moduleWithLoad._load = function (id, parent, isMain) {
+  if (id === 'server-only') return {};
+  return originalLoad.call(this, id, parent, isMain);
+};
 
 function sanFangHasSiHua(chart: ZiweiChart, hua: SiHua): boolean {
   const m = chart.mingGongBranch;
