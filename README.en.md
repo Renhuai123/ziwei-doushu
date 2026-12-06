@@ -32,14 +32,14 @@ This repo is an open snapshot of the engine behind [ouranic.cn](https://ouranic.
 >
 > Zi Wei Dou Shu has known limits when it comes to family relations (parents, siblings, children and so on). In *Tian Ji*, Master Ni Haixia said that "Dou Shu has always been somewhat weaker at reading family relations" ([lecture 2, part 1 · 00:25:27](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1527)). Among traditional methods, Tie Ban Shen Shu has its own strengths in checking family relations ([00:03:15](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=195)); Master Ni still kept Zi Wei Dou Shu at the core because it can be read together with geography, surroundings and human affairs, forming a complete system that knows the heavens above, the earth below and human affairs in between ([00:25:43](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1543)). Readings about family relations are therefore for reference only; the Parents, Siblings and Children sections on [ouranic.cn](https://ouranic.cn/?from=gh-readme-en) carry the same note.
 
-## Latest update (2026-12-04)
+## Latest update (2026-12-06)
 
 **The final merged edition** brings together the notes on all 17 episodes of Ni Haixia's *Tian Ji* lectures on Zi Wei Dou Shu, covering **613 blocks and 26,337 statements**. We lined up what GPT-6.2 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash wrote about the same point and checked each statement against the subtitles or the video. Each entry tells you whose wording we used and how confidently we could establish what was said or shown. Where none of the three got it right, we wrote a new account based on that check.
 
-- We marked 25,731 statements **certain**, 368 **possible** and 238 **undetermined**.
-- We used Astra's wording for 18,763 statements, Kimi's for 4,214 and DeepSeek's for 1,696. The other 1,664 use wording from a fresh check of the source.
+- We marked 26,141 statements **certain**, 84 **possible** and 112 **undetermined**.
+- We used Astra's wording for 18,412 statements, Kimi's for 3,874 and DeepSeek's for 1,426. The other 2,625 use wording from a fresh check of the source.
 
-As of 2026-12-04, we are still rechecking entries and the [counts](./research/nishi-video-reading-final/数据/统计.json) will change. See the [final edition index](./research/nishi-video-reading-final/) for the latest figures.
+The rechecks and the final review finished on 2026-12-06; see the [final edition index](./research/nishi-video-reading-final/) and the [counts](./research/nishi-video-reading-final/数据/统计.json). The 196 statements we still cannot settle are listed one by one in [open questions](./research/nishi-video-reading-final/待解的疑问.md) (in Chinese), with a [web version](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) that circles each unclear spot in red on the classroom frame. If you can read or hear one of them, please use the 回报 (report) link under it.
 
 Each episode has a set of notes to read and a structured JSON file, both in Chinese. The final edition contains no video screenshots. To compare what each AI originally wrote, see the [independent study notes from the previous update](./research/nishi-video-reading-sanjia/).
 

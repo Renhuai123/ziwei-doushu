@@ -1,0 +1,40 @@
+name: 笔记待解回报 / Video-note open question
+description: 三家合并最终版里「待解的疑问」——你看得清、听得出，或有更清楚的录像、现场照片和笔记，欢迎告诉我们。
+title: "[待解] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        从[待解的疑问](https://renhuai123.github.io/nishi-ziwei-biji/daijie/)点「回报这一条」进来的，下面前三项已经填好，写下你的读法和依据即可。
+        我们会对照录像核实；核实后改进最终版，并在这里回复。
+        请勿贴出视频上传者的水印截图，也不要贴手机号等个人信息。
+  - type: input
+    id: item
+    attributes:
+      label: 哪一条（集、块、说法编号，句号和时间）
+      placeholder: 例：P11 块13 说法37（第516句，录像 19:06）
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 待解的问题
+  - type: input
+    id: link
+    attributes:
+      label: 这一条的网页
+  - type: textarea
+    id: answer
+    attributes:
+      label: 你的读法
+      description: 例如「红框里是『厨』字」「老师说的是『外面』」。拿不准也可以写，注明把握有多大。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据
+      description: 看了录像的哪一段（第几分第几秒、哪个版本）、笔顺怎么走、听到了什么；有更清楚的片源、现场照片、课堂笔记也请说明来源。
+    validations:
+      required: true
