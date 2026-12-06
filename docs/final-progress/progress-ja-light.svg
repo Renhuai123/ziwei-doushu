@@ -1,136 +1,154 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="656" viewBox="0 0 900 656" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Hiragino Sans','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif" role="img">
 <title>回 · ① 差分 … まとめ</title>
 <defs><clipPath id="r"><rect x="0.5" y="0.5" width="899" height="655" rx="10"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="900" height="656" fill="#ffffff"/>
+<g clip-path="url(#r)">
+<rect width="900" height="656" fill="#ffffff"/>
 <rect width="900" height="44" fill="#f6f8fa"/>
-<rect x="128" y="44" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="44" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="44" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="44" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="44" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="44" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="80" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="80" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="80" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="80" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="80" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="80" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="116" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="116" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="116" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="116" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="116" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="116" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="152" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="152" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="152" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="152" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="152" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="152" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="188" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="188" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="188" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="188" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="188" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="188" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="224" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="224" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="224" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="224" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="224" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="224" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="260" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="260" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="260" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="260" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="260" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="260" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="296" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="296" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="296" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="296" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="296" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="296" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="332" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="332" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="332" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="332" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="332" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="332" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="368" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="368" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="368" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="368" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="368" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="368" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="404" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="404" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="404" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="404" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="404" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="404" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="440" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="440" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="440" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="440" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="440" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="440" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="476" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="476" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="476" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="476" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="476" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="476" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="512" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="512" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="512" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="512" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="512" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="512" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="548" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="548" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="548" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="548" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="548" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="548" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="584" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="584" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="584" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="584" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="584" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="584" width="100" height="36" fill="#e6f4ea"/>
-<rect x="128" y="620" width="86" height="36" fill="#e6f4ea"/>
-<rect x="214" y="620" width="104" height="36" fill="#e6f4ea"/>
-<rect x="318" y="620" width="134" height="36" fill="#e6f4ea"/>
-<rect x="452" y="620" width="76" height="36" fill="#e6f4ea"/>
-<rect x="648" y="620" width="76" height="36" fill="#e6f4ea"/>
-<rect x="724" y="620" width="100" height="36" fill="#e6f4ea"/>
-<line x1="64" y1="0" x2="64" y2="656" stroke="#eef1f4"/>
-<line x1="128" y1="0" x2="128" y2="656" stroke="#eef1f4"/>
-<line x1="214" y1="0" x2="214" y2="656" stroke="#eef1f4"/>
-<line x1="318" y1="0" x2="318" y2="656" stroke="#eef1f4"/>
-<line x1="452" y1="0" x2="452" y2="656" stroke="#eef1f4"/>
-<line x1="528" y1="0" x2="528" y2="656" stroke="#eef1f4"/>
-<line x1="648" y1="0" x2="648" y2="656" stroke="#eef1f4"/>
-<line x1="724" y1="0" x2="724" y2="656" stroke="#eef1f4"/>
-<line x1="824" y1="0" x2="824" y2="656" stroke="#eef1f4"/>
+<rect x="128" y="44" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="44" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="44" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="44" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="44" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="44" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="44" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="80" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="80" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="80" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="80" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="80" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="80" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="80" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="116" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="116" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="116" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="116" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="116" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="116" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="116" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="152" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="152" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="152" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="152" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="152" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="152" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="152" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="188" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="188" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="188" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="188" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="188" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="188" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="188" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="224" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="224" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="224" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="224" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="224" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="224" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="224" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="260" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="260" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="260" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="260" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="260" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="260" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="260" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="296" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="296" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="296" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="296" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="296" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="296" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="296" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="332" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="332" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="332" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="332" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="332" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="332" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="332" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="368" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="368" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="368" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="368" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="368" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="368" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="368" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="404" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="404" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="404" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="404" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="404" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="404" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="404" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="440" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="440" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="440" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="440" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="440" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="440" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="440" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="476" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="476" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="476" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="476" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="476" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="476" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="476" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="512" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="512" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="512" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="512" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="512" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="512" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="512" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="548" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="548" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="548" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="548" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="548" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="548" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="548" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="584" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="584" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="584" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="584" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="584" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="584" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="584" width="76" height="36" fill="#dafbe1"/>
+<rect x="128" y="620" width="86" height="36" fill="#dafbe1"/>
+<rect x="214" y="620" width="104" height="36" fill="#dafbe1"/>
+<rect x="318" y="620" width="134" height="36" fill="#dafbe1"/>
+<rect x="452" y="620" width="76" height="36" fill="#dafbe1"/>
+<rect x="648" y="620" width="76" height="36" fill="#dafbe1"/>
+<rect x="724" y="620" width="100" height="36" fill="#dafbe1"/>
+<rect x="824" y="620" width="76" height="36" fill="#dafbe1"/>
+<line x1="64" y1="44" x2="64" y2="656" stroke="#eaeef2"/>
+<line x1="128" y1="44" x2="128" y2="656" stroke="#eaeef2"/>
+<line x1="214" y1="44" x2="214" y2="656" stroke="#eaeef2"/>
+<line x1="318" y1="44" x2="318" y2="656" stroke="#eaeef2"/>
+<line x1="452" y1="44" x2="452" y2="656" stroke="#eaeef2"/>
+<line x1="528" y1="44" x2="528" y2="656" stroke="#eaeef2"/>
+<line x1="648" y1="44" x2="648" y2="656" stroke="#eaeef2"/>
+<line x1="724" y1="44" x2="724" y2="656" stroke="#eaeef2"/>
+<line x1="824" y1="44" x2="824" y2="656" stroke="#eaeef2"/>
 <line x1="0" y1="44" x2="900" y2="44" stroke="#d0d7de"/>
-<line x1="0" y1="80" x2="900" y2="80" stroke="#e4e9ee"/>
-<line x1="0" y1="116" x2="900" y2="116" stroke="#e4e9ee"/>
-<line x1="0" y1="152" x2="900" y2="152" stroke="#e4e9ee"/>
-<line x1="0" y1="188" x2="900" y2="188" stroke="#e4e9ee"/>
-<line x1="0" y1="224" x2="900" y2="224" stroke="#e4e9ee"/>
-<line x1="0" y1="260" x2="900" y2="260" stroke="#e4e9ee"/>
-<line x1="0" y1="296" x2="900" y2="296" stroke="#e4e9ee"/>
-<line x1="0" y1="332" x2="900" y2="332" stroke="#e4e9ee"/>
-<line x1="0" y1="368" x2="900" y2="368" stroke="#e4e9ee"/>
-<line x1="0" y1="404" x2="900" y2="404" stroke="#e4e9ee"/>
-<line x1="0" y1="440" x2="900" y2="440" stroke="#e4e9ee"/>
-<line x1="0" y1="476" x2="900" y2="476" stroke="#e4e9ee"/>
-<line x1="0" y1="512" x2="900" y2="512" stroke="#e4e9ee"/>
-<line x1="0" y1="548" x2="900" y2="548" stroke="#e4e9ee"/>
-<line x1="0" y1="584" x2="900" y2="584" stroke="#e4e9ee"/>
-<line x1="0" y1="620" x2="900" y2="620" stroke="#e4e9ee"/>
+<line x1="0" y1="80" x2="900" y2="80" stroke="#d8dee4"/>
+<line x1="0" y1="116" x2="900" y2="116" stroke="#d8dee4"/>
+<line x1="0" y1="152" x2="900" y2="152" stroke="#d8dee4"/>
+<line x1="0" y1="188" x2="900" y2="188" stroke="#d8dee4"/>
+<line x1="0" y1="224" x2="900" y2="224" stroke="#d8dee4"/>
+<line x1="0" y1="260" x2="900" y2="260" stroke="#d8dee4"/>
+<line x1="0" y1="296" x2="900" y2="296" stroke="#d8dee4"/>
+<line x1="0" y1="332" x2="900" y2="332" stroke="#d8dee4"/>
+<line x1="0" y1="368" x2="900" y2="368" stroke="#d8dee4"/>
+<line x1="0" y1="404" x2="900" y2="404" stroke="#d8dee4"/>
+<line x1="0" y1="440" x2="900" y2="440" stroke="#d8dee4"/>
+<line x1="0" y1="476" x2="900" y2="476" stroke="#d8dee4"/>
+<line x1="0" y1="512" x2="900" y2="512" stroke="#d8dee4"/>
+<line x1="0" y1="548" x2="900" y2="548" stroke="#d8dee4"/>
+<line x1="0" y1="584" x2="900" y2="584" stroke="#d8dee4"/>
+<line x1="0" y1="620" x2="900" y2="620" stroke="#d8dee4"/>
 </g>
 <text x="20" y="27.0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="start">回</text>
 <text x="96.0" y="27.0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="middle">ブロック</text>
@@ -143,173 +161,173 @@
 <text x="774.0" y="27.0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="middle">⑥ 確定</text>
 <text x="862.0" y="27.0" fill="#1f2328" font-size="13" font-weight="600" text-anchor="middle">まとめ</text>
 <text x="20" y="67.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P01</text>
-<text x="96.0" y="67.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">43</text>
-<text x="171.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
-<text x="266.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
-<text x="385.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
-<text x="490.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
-<text x="588.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
-<text x="774.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
-<text x="862.0" y="67.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="67.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">43</text>
+<text x="171.0" y="67.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
+<text x="266.0" y="67.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
+<text x="385.0" y="67.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
+<text x="490.0" y="67.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
+<text x="588.0" y="67.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="67.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
+<text x="774.0" y="67.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">43/43</text>
+<text x="862.0" y="67.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="103.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P03</text>
-<text x="96.0" y="103.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42</text>
-<text x="171.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="266.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="385.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="490.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="588.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="774.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="862.0" y="103.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="103.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">42</text>
+<text x="171.0" y="103.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="266.0" y="103.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="385.0" y="103.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="490.0" y="103.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="588.0" y="103.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="103.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="774.0" y="103.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="862.0" y="103.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="139.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P05</text>
-<text x="96.0" y="139.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
-<text x="171.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="266.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="385.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="490.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="588.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="774.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="862.0" y="139.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="139.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
+<text x="171.0" y="139.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="266.0" y="139.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="385.0" y="139.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="490.0" y="139.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="588.0" y="139.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="139.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="774.0" y="139.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="862.0" y="139.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="175.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P07</text>
-<text x="96.0" y="175.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33</text>
-<text x="171.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="266.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="385.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="490.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="588.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="774.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="862.0" y="175.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="175.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">33</text>
+<text x="171.0" y="175.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="266.0" y="175.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="385.0" y="175.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="490.0" y="175.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="588.0" y="175.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="175.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="774.0" y="175.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="862.0" y="175.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="211.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P09</text>
-<text x="96.0" y="211.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41</text>
-<text x="171.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="266.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="385.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="490.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="588.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="774.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="862.0" y="211.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="211.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">41</text>
+<text x="171.0" y="211.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="266.0" y="211.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="385.0" y="211.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="490.0" y="211.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="588.0" y="211.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="211.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="774.0" y="211.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="862.0" y="211.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="247.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P11</text>
-<text x="96.0" y="247.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41</text>
-<text x="171.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="266.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="385.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="490.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="588.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="774.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
-<text x="862.0" y="247.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="247.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">41</text>
+<text x="171.0" y="247.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="266.0" y="247.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="385.0" y="247.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="490.0" y="247.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="588.0" y="247.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="247.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="774.0" y="247.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/41</text>
+<text x="862.0" y="247.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="283.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P13</text>
-<text x="96.0" y="283.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42</text>
-<text x="171.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="266.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="385.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="490.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="588.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="774.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
-<text x="862.0" y="283.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="283.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">42</text>
+<text x="171.0" y="283.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="266.0" y="283.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="385.0" y="283.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="490.0" y="283.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="588.0" y="283.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="283.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="774.0" y="283.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">42/42</text>
+<text x="862.0" y="283.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="319.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P15</text>
-<text x="96.0" y="319.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">39</text>
-<text x="171.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
-<text x="266.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
-<text x="385.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
-<text x="490.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
-<text x="588.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
-<text x="774.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
-<text x="862.0" y="319.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="319.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">39</text>
+<text x="171.0" y="319.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
+<text x="266.0" y="319.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
+<text x="385.0" y="319.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
+<text x="490.0" y="319.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
+<text x="588.0" y="319.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="319.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
+<text x="774.0" y="319.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">39/39</text>
+<text x="862.0" y="319.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="355.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P17</text>
-<text x="96.0" y="355.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
-<text x="171.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="266.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="385.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="490.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="588.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="774.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="862.0" y="355.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="355.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
+<text x="171.0" y="355.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="266.0" y="355.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="385.0" y="355.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="490.0" y="355.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="588.0" y="355.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="355.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="774.0" y="355.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="862.0" y="355.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="391.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P19</text>
-<text x="96.0" y="391.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
-<text x="171.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="266.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="385.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="490.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="588.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
-<text x="686.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="774.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="862.0" y="391.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="391.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
+<text x="171.0" y="391.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="266.0" y="391.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="385.0" y="391.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="490.0" y="391.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="588.0" y="391.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
+<text x="686.0" y="391.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="774.0" y="391.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="862.0" y="391.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="427.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P21</text>
-<text x="96.0" y="427.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
-<text x="171.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="266.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="385.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="490.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="588.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
-<text x="686.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="774.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="862.0" y="427.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="427.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
+<text x="171.0" y="427.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="266.0" y="427.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="385.0" y="427.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="490.0" y="427.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="588.0" y="427.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Astra</text>
+<text x="686.0" y="427.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="774.0" y="427.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="862.0" y="427.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="463.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P23</text>
-<text x="96.0" y="463.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33</text>
-<text x="171.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="266.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="385.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="490.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="588.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
-<text x="686.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="774.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
-<text x="862.0" y="463.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="463.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">33</text>
+<text x="171.0" y="463.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="266.0" y="463.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="385.0" y="463.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="490.0" y="463.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="588.0" y="463.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
+<text x="686.0" y="463.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="774.0" y="463.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">33/33</text>
+<text x="862.0" y="463.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="499.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P25</text>
-<text x="96.0" y="499.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">32</text>
-<text x="171.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
-<text x="266.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
-<text x="385.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
-<text x="490.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
-<text x="588.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
-<text x="686.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
-<text x="774.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
-<text x="862.0" y="499.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="499.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">32</text>
+<text x="171.0" y="499.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
+<text x="266.0" y="499.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
+<text x="385.0" y="499.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
+<text x="490.0" y="499.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
+<text x="588.0" y="499.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
+<text x="686.0" y="499.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
+<text x="774.0" y="499.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/32</text>
+<text x="862.0" y="499.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="535.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P27</text>
-<text x="96.0" y="535.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">31</text>
-<text x="171.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
-<text x="266.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
-<text x="385.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
-<text x="490.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
-<text x="588.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
-<text x="686.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
-<text x="774.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
-<text x="862.0" y="535.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="535.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">31</text>
+<text x="171.0" y="535.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
+<text x="266.0" y="535.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
+<text x="385.0" y="535.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
+<text x="490.0" y="535.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
+<text x="588.0" y="535.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
+<text x="686.0" y="535.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
+<text x="774.0" y="535.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">31/31</text>
+<text x="862.0" y="535.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="571.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P29</text>
-<text x="96.0" y="571.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
-<text x="171.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="266.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="385.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="490.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="588.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
-<text x="686.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="774.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
-<text x="862.0" y="571.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="571.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">36</text>
+<text x="171.0" y="571.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="266.0" y="571.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="385.0" y="571.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="490.0" y="571.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="588.0" y="571.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
+<text x="686.0" y="571.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="774.0" y="571.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">36/36</text>
+<text x="862.0" y="571.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="607.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P37</text>
-<text x="96.0" y="607.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">30</text>
-<text x="171.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
-<text x="266.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
-<text x="385.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
-<text x="490.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
-<text x="588.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
-<text x="686.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
-<text x="774.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
-<text x="862.0" y="607.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="607.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">30</text>
+<text x="171.0" y="607.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
+<text x="266.0" y="607.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
+<text x="385.0" y="607.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
+<text x="490.0" y="607.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
+<text x="588.0" y="607.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
+<text x="686.0" y="607.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
+<text x="774.0" y="607.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">30/30</text>
+<text x="862.0" y="607.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <text x="20" y="643.0" fill="#1f2328" font-size="14" font-weight="600" style="font-variant-numeric:tabular-nums">P48</text>
-<text x="96.0" y="643.0" fill="#59636e" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">26</text>
-<text x="171.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
-<text x="266.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
-<text x="385.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
-<text x="490.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
-<text x="588.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
-<text x="686.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
-<text x="774.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
-<text x="862.0" y="643.0" fill="#1f2328" font-size="14" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
+<text x="96.0" y="643.0" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">26</text>
+<text x="171.0" y="643.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
+<text x="266.0" y="643.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
+<text x="385.0" y="643.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
+<text x="490.0" y="643.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
+<text x="588.0" y="643.0" fill="#1f2328" font-size="14" font-weight="400" text-anchor="middle" style="font-variant-numeric:tabular-nums">Gemini 4 Neon</text>
+<text x="686.0" y="643.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
+<text x="774.0" y="643.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/26</text>
+<text x="862.0" y="643.0" fill="#1a7f37" font-size="14" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums">確定済</text>
 <rect x="0.5" y="0.5" width="899" height="655" rx="10" fill="none" stroke="#d0d7de"/></svg>
