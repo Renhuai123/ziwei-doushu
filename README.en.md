@@ -47,7 +47,7 @@ Each episode has a set of notes to read and a structured JSON file, both in Chin
 <p align="center">
 <a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-en-dark.svg">
-<img src="./docs/final-progress/progress-en-light.svg" width="900" alt="Progress of all 17 episodes: blocks per episode, how many blocks finished steps ① diff, ③ Kimi blind read, ③ DeepSeek reread, ④ match, ⑤ ruling and ⑥ final pick, which model did steps ⑤⑥, and whether the episode recap is finalized">
+<img src="./docs/final-progress/progress-en-light.svg" width="900" alt="Progress of all 17 episodes: blocks per episode, how many blocks finished steps ① diff, ③ Kimi blind read, ③ DeepSeek blind read, ④ match, ⑤ ruling and ⑥ final pick, which model did steps ⑤⑥, and whether the episode recap is finalized">
 </picture></a>
 </p>
 <p align="center"><sub>Click the table to open the final-version index on the website</sub></p>
@@ -330,7 +330,7 @@ Details (in Chinese) are in the directory's [README](./research/nishi-video-read
 | Datasets (Releases: 518,400-chart samples v3.0, 13-topic interpretations v4.0) | [CC BY 4.0](./DATASET-LICENSE): commercial use OK with attribution |
 | Classical texts | Public domain |
 | Ni Haixia quotes (`docs/tianji-ziwei/`) | [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md): **non-commercial only** |
-| Research directory (`research/nishi-video-reading/`) | Code [MIT](./research/nishi-video-reading/LICENSE); docs CC BY 4.0 (as in the original repo). Short quotations of Ni Haixia inside it are **not covered**: copyright stays with the rights holder and they are quoted for study only; bulk reuse of them falls under the [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) terms of the quotes above |
+| Research directories (`research/nishi-video-reading/` frame-by-frame study, [`-sanjia/`](./research/nishi-video-reading-sanjia/) independent study notes, [`-final/`](./research/nishi-video-reading-final/) merged final edition) | Code [MIT](./research/nishi-video-reading/LICENSE); docs CC BY 4.0 (as in the original repo). Short quotations of Ni Haixia inside it are **not covered**: copyright stays with the rights holder and they are quoted for study only; bulk reuse of them falls under the [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) terms of the quotes above |
 
 **In short**: use the code and data freely, commercially too, as long as you credit the source; Master Ni's quotes are for non-commercial study only (quotations inside the dataset readings and the research directory are likewise not covered by those licenses).
 

@@ -1,33 +1,26 @@
 # 倪海厦·天纪紫微斗数 · 三家笔记合并最终版
 
-**更新于 2026-12-06 20:35:45 +08:00**　[更新记录](更新记录.md)
+**更新于 2026-12-07 09:58:41 +08:00**　[更新记录](更新记录.md)
 
-GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 各自学完同一套课。这一版把三家写到的同一件事排在一起，逐条核对，选出最后采用的文字。共 17 集、613 块、26,337 条说法。
+GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 各自学完同一套课。这一版把三家写到的同一件事排在一起，逐条核对，选出最后采用的文字。共 17 集、613 块（每集按讲课顺序切成的小段，一般每块 40 句字幕、一分半钟左右；P01 每块 20 句）、26,337 条说法（一条记老师讲的一件事，或黑板、画面上的一处）。每条用谁的写法，先由 Astra（10 集）或 Gemini 4 Neon（7 集）在三家匿名的情况下敲定；各集的全集总结都由 Astra 敲定。之后补看复核时又改了其中 1,773 处的采用或写法，网页上用灰底小字写明原来是什么（见第四节）。
 
 想看最早的逐帧精读和重画的命盘，可读[第一版](../nishi-video-reading/)。想看同一段课三家各自怎么写、没被采用的读法是什么，可读[三家独立学习笔记](../nishi-video-reading-sanjia/)。本目录收录最终采用的说法、领悟、图和全集总结。
 
 ## 一、从这里开始读
 
-点集号或「页面」看三家并排的网页。
+每集有三种格式，侧重不同：
 
-<!-- 进度图：由 进度图.py 生成，勿手改 -->
-<p align="center">
-<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="../../docs/final-progress/progress-zh-dark.svg">
-<img src="../../docs/final-progress/progress-zh-light.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 复看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定">
-</picture></a>
-</p>
-<p align="center"><sub>点表格进入网站上的最终版目录</sub></p>
-<p align="center"><sub>
-<b>网页版</b>&nbsp;&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html">P01</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P03.html">P03</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P05.html">P05</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P07.html">P07</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P09.html">P09</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P11.html">P11</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P13.html">P13</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P15.html">P15</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P17.html">P17</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P19.html">P19</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P21.html">P21</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P23.html">P23</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P25.html">P25</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P27.html">P27</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P29.html">P29</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P37.html">P37</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P48.html">P48</a><br>
-<b>文字版</b>&nbsp;&nbsp;<a href="./最终版/P01.md">P01</a>&nbsp;·&nbsp;<a href="./最终版/P03.md">P03</a>&nbsp;·&nbsp;<a href="./最终版/P05.md">P05</a>&nbsp;·&nbsp;<a href="./最终版/P07.md">P07</a>&nbsp;·&nbsp;<a href="./最终版/P09.md">P09</a>&nbsp;·&nbsp;<a href="./最终版/P11.md">P11</a>&nbsp;·&nbsp;<a href="./最终版/P13.md">P13</a>&nbsp;·&nbsp;<a href="./最终版/P15.md">P15</a>&nbsp;·&nbsp;<a href="./最终版/P17.md">P17</a>&nbsp;·&nbsp;<a href="./最终版/P19.md">P19</a>&nbsp;·&nbsp;<a href="./最终版/P21.md">P21</a>&nbsp;·&nbsp;<a href="./最终版/P23.md">P23</a>&nbsp;·&nbsp;<a href="./最终版/P25.md">P25</a>&nbsp;·&nbsp;<a href="./最终版/P27.md">P27</a>&nbsp;·&nbsp;<a href="./最终版/P29.md">P29</a>&nbsp;·&nbsp;<a href="./最终版/P37.md">P37</a>&nbsp;·&nbsp;<a href="./最终版/P48.md">P48</a><br>
-<b>数据</b>&nbsp;&nbsp;<a href="./数据/P01.json">P01</a>&nbsp;·&nbsp;<a href="./数据/P03.json">P03</a>&nbsp;·&nbsp;<a href="./数据/P05.json">P05</a>&nbsp;·&nbsp;<a href="./数据/P07.json">P07</a>&nbsp;·&nbsp;<a href="./数据/P09.json">P09</a>&nbsp;·&nbsp;<a href="./数据/P11.json">P11</a>&nbsp;·&nbsp;<a href="./数据/P13.json">P13</a>&nbsp;·&nbsp;<a href="./数据/P15.json">P15</a>&nbsp;·&nbsp;<a href="./数据/P17.json">P17</a>&nbsp;·&nbsp;<a href="./数据/P19.json">P19</a>&nbsp;·&nbsp;<a href="./数据/P21.json">P21</a>&nbsp;·&nbsp;<a href="./数据/P23.json">P23</a>&nbsp;·&nbsp;<a href="./数据/P25.json">P25</a>&nbsp;·&nbsp;<a href="./数据/P27.json">P27</a>&nbsp;·&nbsp;<a href="./数据/P29.json">P29</a>&nbsp;·&nbsp;<a href="./数据/P37.json">P37</a>&nbsp;·&nbsp;<a href="./数据/P48.json">P48</a>
-</sub></p>
-<!-- /进度图 -->
+- **最终版网页**（[网站上的目录](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/index.html)）：一行一件事，三家的写法并排，蓝框是最后采用的那一家，紫框是三家都不用、改用重新核对出来的写法。适合从头读。
+- **文字版**（[最终版/](最终版/) 里每集一份 Markdown）：每条一行，写明最后的写法、采用了谁、定档和补看备注，带句子编号（第几句）和时间；每块表后附采用的领悟和示意图（注明出自哪家），最后是全集总结。文件较大，GitHub 网页上可能只显示源码，适合下载、复制。
+- **数据**（[数据/](数据/) 里每集一份 JSON）：每条说法一条记录，字段见第四节末段。适合写程序、做研究。
+
+文字版和数据只收最后采用的写法和采用的领悟、图；三家各自的原文和没被采用的读法，看网页或[三家独立学习笔记](../nishi-video-reading-sanjia/)。
+
+核到最后仍拿不准的说法，列在[待解的疑问](待解的疑问.md)。各集各步的完成情况见第三节。
 
 ## 二、怎么读
 
-- **句号和时间**指向本集字幕。说法涉及几段时，保留原来的几段句号，时间从最早一句的开头写到最晚一句的结尾。
+- **第几句和时间**指向本集字幕（数据里的字段名叫「句号」，就是字幕的句子编号）。说法涉及几段时，保留原来的几段编号，时间从最早一句的开头写到最晚一句的结尾。
 - **采用**写明最后用谁的文字。三家都没选时，列为「重新核对」，读这一栏就能看到回查后还能确认什么。有几家写得同样好时，程序按 Astra、Kimi、DeepSeek 的顺序取一家。
 - **定档**是这份笔记对课堂记录的把握。「确定」表示现有字幕或画面足以支持这条记录。「可能」表示有依据，仍有字词或细节不能定。「无法确定」表示眼下的材料不足以区分几种读法。表后带作者名的领悟和推演，是各家自己的理解。
 - **补看备注**保留网页上写明的旧写法、引文或旧档位。复核后采用不变、某半句仍有出入，也会照实注明。空白表示本行没有已刊出的补看注。全集总结里的「和前面各集核对」单独说明能否对上，必要时附改法。
@@ -47,6 +40,29 @@ GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 各自学完同一套课。�
 | 7　把关 | 程序查编号、覆盖和采用项，Claude 按集抽查，与盲看所见核对。 |
 | 补看 | 对不稳的地方再翻录像、核画面字幕，找漏掉的分歧和前后矛盾，复查分组与跨集呼应，把结论加回原条目。 |
 
+以上各步都由 AI 模型和程序完成，没有人工逐条核对。各集各步的完成情况：
+
+<!-- 进度图：由 进度图.py 生成，勿手改 -->
+<details><summary><b>各步完成情况（17 集都已做完，点开看）</b></summary>
+
+<p>分数表示已做块数和本集总块数。第 ② 步核字幕，与第 ④ 步一起完成。第 ⑤ 步裁定、第 ⑥ 步敲定用谁的写法，由「⑤⑥ 由谁做」一栏的模型完成：Astra 做了 10 集，Gemini 4 Neon 做了 7 集。每一步具体做什么，见最终版目录说明的第三节「怎么做出来的」。</p>
+
+<p align="center">
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../docs/final-progress/progress-zh-dark.svg">
+<img src="../../docs/final-progress/progress-zh-light.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定">
+</picture></a>
+</p>
+<p align="center"><sub>点表格进入网站上的最终版目录</sub></p>
+<p align="center"><sub>
+<b>最终版网页</b>&nbsp;&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html">P01</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P03.html">P03</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P05.html">P05</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P07.html">P07</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P09.html">P09</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P11.html">P11</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P13.html">P13</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P15.html">P15</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P17.html">P17</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P19.html">P19</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P21.html">P21</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P23.html">P23</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P25.html">P25</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P27.html">P27</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P29.html">P29</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P37.html">P37</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P48.html">P48</a><br>
+<b>文字版</b>&nbsp;&nbsp;<a href="./最终版/P01.md">P01</a>&nbsp;·&nbsp;<a href="./最终版/P03.md">P03</a>&nbsp;·&nbsp;<a href="./最终版/P05.md">P05</a>&nbsp;·&nbsp;<a href="./最终版/P07.md">P07</a>&nbsp;·&nbsp;<a href="./最终版/P09.md">P09</a>&nbsp;·&nbsp;<a href="./最终版/P11.md">P11</a>&nbsp;·&nbsp;<a href="./最终版/P13.md">P13</a>&nbsp;·&nbsp;<a href="./最终版/P15.md">P15</a>&nbsp;·&nbsp;<a href="./最终版/P17.md">P17</a>&nbsp;·&nbsp;<a href="./最终版/P19.md">P19</a>&nbsp;·&nbsp;<a href="./最终版/P21.md">P21</a>&nbsp;·&nbsp;<a href="./最终版/P23.md">P23</a>&nbsp;·&nbsp;<a href="./最终版/P25.md">P25</a>&nbsp;·&nbsp;<a href="./最终版/P27.md">P27</a>&nbsp;·&nbsp;<a href="./最终版/P29.md">P29</a>&nbsp;·&nbsp;<a href="./最终版/P37.md">P37</a>&nbsp;·&nbsp;<a href="./最终版/P48.md">P48</a><br>
+<b>数据 JSON</b>&nbsp;&nbsp;<a href="./数据/P01.json">P01</a>&nbsp;·&nbsp;<a href="./数据/P03.json">P03</a>&nbsp;·&nbsp;<a href="./数据/P05.json">P05</a>&nbsp;·&nbsp;<a href="./数据/P07.json">P07</a>&nbsp;·&nbsp;<a href="./数据/P09.json">P09</a>&nbsp;·&nbsp;<a href="./数据/P11.json">P11</a>&nbsp;·&nbsp;<a href="./数据/P13.json">P13</a>&nbsp;·&nbsp;<a href="./数据/P15.json">P15</a>&nbsp;·&nbsp;<a href="./数据/P17.json">P17</a>&nbsp;·&nbsp;<a href="./数据/P19.json">P19</a>&nbsp;·&nbsp;<a href="./数据/P21.json">P21</a>&nbsp;·&nbsp;<a href="./数据/P23.json">P23</a>&nbsp;·&nbsp;<a href="./数据/P25.json">P25</a>&nbsp;·&nbsp;<a href="./数据/P27.json">P27</a>&nbsp;·&nbsp;<a href="./数据/P29.json">P29</a>&nbsp;·&nbsp;<a href="./数据/P37.json">P37</a>&nbsp;·&nbsp;<a href="./数据/P48.json">P48</a>
+</sub></p>
+
+</details>
+<!-- /进度图 -->
+
 ## 四、数字总览
 
 | 定档 | 说法条数 | 采用 | 说法条数 |
@@ -60,7 +76,7 @@ GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 各自学完同一套课。�
 
 另收录 7,220 条分块领悟、1,463 张分块示意图和 110 张总结图。各集分项见[统计数据](数据/统计.json)。
 
-每集 JSON 的「集、块、说法编号」合起来能定位一行。「敲定所选」和「同样好」是敲定记录里列的各家，「采用」是按平手规则落到网页上的一家。「三家各自有没有记这条」只表示有没有写到。图的「文件」相对于本目录，条目的起止时间采用分:秒。
+每集 JSON 的「集、块、说法编号」合起来能定位一行。每块的「代号对照」说明这一块理由里的 A、B、C 各指哪家（每块重新打乱），全集总结的那一套在每集顶层的「全集总结代号对照」。理由里的「A2」指那一家在本块自己记的第 2 条笔记；甲、乙、丙……是补看时几份独立读法的代号，每题重新打乱，和「复看1」「翻录像者」「挑刺人」等一样，都指参与核对的 AI 模型；「点2」是那一题里要看的第 2 处，「第3张」是本块第 3 句配的画面，「序号321」是本集字幕第 321 句，「采纳读法」是回画面时定下的读法。「敲定所选」「同样好」「采用理由」都取最后一次决定（敲定，或补看时重选）；补看前原来采用的是谁，写在「补看改了什么」里。「采用」是按平手规则落到网页上的一家。「三家各自有没有记这条」只表示有没有写到。图的「文件」相对于本目录，条目的起止时间采用分:秒。
 
 ## 待解的疑问
 
@@ -76,4 +92,4 @@ GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 各自学完同一套课。�
 
 本目录只放学习笔记、核对结果和 AI 自己画的 SVG 示意图，不含视频截图。录像及讲课内容的著作权属于原权利人。
 
-沿用前两版的许可，代码采用 [MIT 许可](LICENSE)，文档采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，转载请注明出处。
+沿用前两版的许可，代码采用 [MIT 许可](LICENSE)，文档采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，转载请注明出处。笔记和数据里引的倪师原话不在这个授权内：著作权归原权利人，只作学习引用；要成批使用这些原话，按仓库第五章倪师原话的 [CC BY-NC-SA 4.0](../../docs/tianji-ziwei/LICENSE.md) 处理，**不许商用**。

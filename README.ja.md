@@ -49,7 +49,7 @@
 <p align="center">
 <a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-ja-dark.svg">
-<img src="./docs/final-progress/progress-ja-light.svg" width="900" alt="全 17 回の進捗：各回のブロック数、① 差分・③ Kimi 初見・③ DeepSeek 再読・④ 照合・⑤ 判定・⑥ 確定の完了ブロック数、⑤⑥ の担当モデル、まとめの確定状況">
+<img src="./docs/final-progress/progress-ja-light.svg" width="900" alt="全 17 回の進捗：各回のブロック数、① 差分・③ Kimi 初見・③ DeepSeek 初見・④ 照合・⑤ 判定・⑥ 確定の完了ブロック数、⑤⑥ の担当モデル、まとめの確定状況">
 </picture></a>
 </p>
 <p align="center"><sub>表をクリックするとサイト上の最終版目次が開きます</sub></p>
@@ -330,7 +330,7 @@ npm test             # charting regression tests
 | データセット（Releases：518,400 件の命盤のサンプル v3.0、13 テーマの解釈 v4.0） | [CC BY 4.0](./DATASET-LICENSE)：クレジットを表記すれば商用利用も可能 |
 | 古典の原文 | パブリックドメイン |
 | 倪海厦の言葉（`docs/tianji-ziwei/`） | [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md)：**非商用のみ** |
-| 研究ディレクトリ（`research/nishi-video-reading/`） | コードは [MIT](./research/nishi-video-reading/LICENSE)、ドキュメントは CC BY 4.0（元のリポジトリと同じ）。その中に含まれる倪海厦の短い引用は**対象外**です：著作権は権利者に帰属し、学習目的でのみ引用しています。これらを大量に再利用する場合は、上記の引用と同じく [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) の条件が適用されます |
+| 研究ディレクトリ（`research/nishi-video-reading/` 160 万フレーム精読、[`-sanjia/`](./research/nishi-video-reading-sanjia/) 三者の独立学習ノート、[`-final/`](./research/nishi-video-reading-final/) 統合最終版） | コードは [MIT](./research/nishi-video-reading/LICENSE)、ドキュメントは CC BY 4.0（元のリポジトリと同じ）。その中に含まれる倪海厦の短い引用は**対象外**です：著作権は権利者に帰属し、学習目的でのみ引用しています。これらを大量に再利用する場合は、上記の引用と同じく [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) の条件が適用されます |
 
 **要するに**：コードとデータは、出典を明記すれば商用も含めて自由に使えます。倪先生の言葉は非商用の学習目的に限ります（データセットの解釈や研究ディレクトリに含まれる引用も、同様にそれらのライセンスの対象外です）。
 
