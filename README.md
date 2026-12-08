@@ -67,11 +67,11 @@
 
 | 想看什么 | 在哪儿 | 是什么 |
 |---|---|---|
-| **最终版网页**（推荐先看） | [网站 · 最终版目录](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) | 一行一件事，三家的写法并排；蓝框是最后采用的那家，紫框是三家都不用、改用重新核对出来的写法；每行带定档 |
+| **最终版网页**（推荐先看） | [网站 · 最终版目录](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) | 一行一件事，三家的写法并排；蓝框是最后采用的那家，紫框是三家都不用、改用重新核对出来的写法；每行带定档。目录页一页看全：每集一行，右边就是三家各自的康奈尔笔记 |
 | 文字版（Markdown） | [GitHub · 最终版/](./research/nishi-video-reading-final/最终版/) | 每集一份，每条一行：最后的写法、采用了谁、定档、补看备注。文件较大，GitHub 网页上可能只显示源码，适合下载、复制、搜索 |
 | 数据（JSON） | [GitHub · 数据/](./research/nishi-video-reading-final/数据/) | 每集一份，每条说法一条记录：最终写法、采用了谁、定档、三家各自有没有记、采用的理由，适合写程序、做研究。笔记文字 CC BY 4.0，注明出处可商用；其中引的倪师原话只限非商用，见[协议](#九协议) |
 | 待解的疑问 | [网站（带红框画面）](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) · [GitHub](./research/nishi-video-reading-final/待解的疑问.md) | 核到最后仍拿不准的 196 条，欢迎回报 |
-| 三家各自的康奈尔笔记 | [网站首页](https://renhuai123.github.io/nishi-ziwei-biji/) · [GitHub](./research/nishi-video-reading-sanjia/) | 合并之前三家各写的笔记，笔记旁配当时的课堂画面（网站上；GitHub 上是文字加〔看画面〕链接）；还有三家并排对照 |
+| 三家各自的康奈尔笔记 | [网站（同一页，每集右边）](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) · [GitHub](./research/nishi-video-reading-sanjia/) | 合并之前三家各写的笔记，笔记旁配当时的课堂画面（网站上；GitHub 上是文字加〔看画面〕链接）；还有三家并排对照 |
 
 #### 看图了解这项工程
 
