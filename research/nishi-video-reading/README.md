@@ -27,7 +27,7 @@
 
 **17 集公开摘要已发布（344 条要点，每条带时间码）**：见 [`summaries/`](summaries/README.md)。**17 集康奈尔笔记全文**（图文合一）：见 [`康奈尔笔记/`](康奈尔笔记/)，每条标依据，可指回时间码和帧号。
 
-姊妹库：[nihai-diji-corpus](https://github.com/Renhuai123/nihai-diji-corpus)（地纪堪舆四讲，同一套方法）· [nihai-tianji-corpus](https://github.com/Renhuai123/nihai-tianji-corpus)（天纪十一册 4886 条判语）· [nihai-renji-corpus](https://github.com/Renhuai123/nihai-renji-corpus)（人纪六部 19,294 条判语）。排盘引擎在本仓根目录（[ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu)）。
+排盘引擎在本仓根目录（[ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu)）。
 
 > 本目录原为独立仓库 nishi-ziwei-video-reading，2026-11-13 连同提交历史并入 [ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) 的 `research/nishi-video-reading/`；原仓库已归档只读，后续更新都在这里。
 
@@ -67,7 +67,7 @@
 
 倪师说过，他的课和视频里怎么断、怎么算都讲够了。可视频里大量信息不在字幕里：他在黑板上写什么、指着哪一宫说「这里」、后期贴上去的电子命盘标了什么。只看字幕，常常不知道他在说哪一颗星、哪一宫——所以要逐帧看，把口述、板书、叠图和手指的位置对在一起。
 
-我们在 [Ouranic](https://ouranic.cn/?from=gh-ziwei-research) 做紫微斗数排盘与解读，排盘引擎开源在本仓。这 17 集是倪师紫微斗数的核心内容，先把它逐帧读完，再用同一套方法做了地纪堪舆四讲（[nihai-diji-corpus](https://github.com/Renhuai123/nihai-diji-corpus)）。
+我们在 [Ouranic](https://ouranic.cn/?from=gh-ziwei-research) 做紫微斗数排盘与解读，排盘引擎开源在本仓。这 17 集是倪师紫微斗数的核心内容，先把它逐帧读完，再用同一套方法做了地纪堪舆四讲。
 
 ## 三、图文笔记（从这里开始读）
 

@@ -294,7 +294,7 @@ npm test             # charting regression tests
 
 ## 倪海厦の原文（『天紀』紫微の部）
 
-[`docs/tianji-ziwei/`](./docs/tianji-ziwei/) には、『天紀』の紫微の講義（14 講と補足 2 回）から **1,848 件の言葉**を収録しており、それぞれが動画内で語られた秒数にリンクしています。姉妹リポジトリ [nihai-tianji-corpus](https://github.com/Renhuai123/nihai-tianji-corpus) から取り込んでいます。
+[`docs/tianji-ziwei/`](./docs/tianji-ziwei/) には、『天紀』の紫微の講義（14 講と補足 2 回）から **1,848 件の言葉**を収録しており、それぞれが動画内で語られた秒数にリンクしています。私たちが整理した『天紀』コーパス（非公開）のうち、紫微の部分を収めています。
 
 ## 160 万フレームを 1 フレームずつ読む（2026-11-13）
 

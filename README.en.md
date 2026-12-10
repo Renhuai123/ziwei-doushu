@@ -294,7 +294,7 @@ Download from [Releases](https://github.com/Renhuai123/ziwei-doushu/releases/tag
 
 ## Ni Haixia's original words (*Tian Ji*, Zi Wei part)
 
-[`docs/tianji-ziwei/`](./docs/tianji-ziwei/) holds **1,848 quotes** from the Zi Wei lectures of *Tian Ji* (14 lectures plus 2 supplements), each linked to the second it was said in the video. Taken from the sister repo [nihai-tianji-corpus](https://github.com/Renhuai123/nihai-tianji-corpus).
+[`docs/tianji-ziwei/`](./docs/tianji-ziwei/) holds **1,848 quotes** from the Zi Wei lectures of *Tian Ji* (14 lectures plus 2 supplements), each linked to the second it was said in the video. Taken from our *Tian Ji* corpus, which is not public; this folder holds its Zi Wei part.
 
 ## 1.6 million frames, read frame by frame (2026-11-13)
 
