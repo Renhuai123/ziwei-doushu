@@ -16,15 +16,15 @@
 
 We open-source the charting algorithm and the knowledge base because we believe **algorithms are openly shared traditional wisdom and shouldn’t be locked behind walls**. The real value lies in the depth of interpretation, a carefully polished user experience, and what we build up by running the service day after day.
 
-**2. About the project:** A Zi Wei Dou Shu (紫微斗数, "Purple Star Astrology") charting engine following the teaching system of **Ni Haixia's *Tian Ji* (倪海厦《天纪》)**. It includes the full charting algorithm, the Four Transformations (四化), a pattern knowledge base, public-domain classical texts, and a **518,400-chart sample dataset**, plus a **674,976-chart × 13-topic interpretation dataset (v4.0, 2026-10-15): 8.77 million readings, about 20.4 billion characters of text, 56.6 GB uncompressed** — up from 518,400 charts and 33.1 GB in v3.0.
+**2. About the project:** A Zi Wei Dou Shu (紫微斗数, "Purple Star Astrology") charting engine following the teaching system of **Ni Haixia's *Tian Ji* (倪海厦《天纪》)**. It includes the full charting algorithm, the Four Transformations (四化), a pattern knowledge base, public-domain classical texts, and a full-century open interpretation dataset: **v5.0 (2026-12-12) — 885,360 charts (1950–2050) × 13 natal topics = 11.51 million readings, ~25.1 billion characters, 68.5 GB uncompressed** (332 MB compressed).
 
-| Dataset | Charts | Readings | Uncompressed | Years | Characters per chart |
+| Dataset | Charts | Readings | Uncompressed | Years | Brightness & Content |
 |---|---|---|---|---|---|
-| **v4.0 interpretations** (2026-10-15) | **674,976** | **8,774,688** | **56.6 GB** | **1950–2026** (real dates only) | **~30,000** |
-| v3.0 samples | 518,400 | 6,739,200 | 33.1 GB | 1924–1983 | ~21,000 |
-| Change | +30% | +30% | **+71%** | +17 years | +44% |
+| **v5.0 full-century interpretations** (2026-12-12) | **885,360** | **11,509,680** | **68.5 GB** | **1950–2050** (101 yrs, real dates) | ***Complete Book* default brightness · v3.1 colloquial + 395 Si Hua fusions + bold highlights** |
+| v4.0 interpretations (2026-10-15) | 674,976 | 8,774,688 | 56.6 GB | 1950–2026 (77 yrs, real dates) | Legacy XD2 brightness · citation-verified |
+| v3.0 samples | 518,400 | 6,739,200 | 33.1 GB | 1924–1983 | v3 sample release |
 
-<sub>v3.0 characters per chart estimated from a 2,160-chart sample; all other figures are full counts. Both versions have 13 topics per chart.</sub>
+<sub>All three versions include 13 topics per chart. v5.0 averages ~28,400 characters per chart (~25.1 billion characters total) and compresses to 332 MB with `zstd -12 --long=27` (206× compression ratio).</sub>
 
 This repo is an open snapshot of the engine behind [ouranic.cn](https://ouranic.cn/?from=gh-readme-en), synced from production periodically.
 
@@ -32,7 +32,12 @@ This repo is an open snapshot of the engine behind [ouranic.cn](https://ouranic.
 >
 > Zi Wei Dou Shu has known limits when it comes to family relations (parents, siblings, children and so on). In *Tian Ji*, Master Ni Haixia said that "Dou Shu has always been somewhat weaker at reading family relations" ([lecture 2, part 1 · 00:25:27](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1527)). Among traditional methods, Tie Ban Shen Shu has its own strengths in checking family relations ([00:03:15](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=195)); Master Ni still kept Zi Wei Dou Shu at the core because it can be read together with geography, surroundings and human affairs, forming a complete system that knows the heavens above, the earth below and human affairs in between ([00:25:43](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1543)). Readings about family relations are therefore for reference only; the Parents, Siblings and Children sections on [ouranic.cn](https://ouranic.cn/?from=gh-readme-en) carry the same note.
 
-## Latest update (2026-12-06)
+## Latest update (2026-12-12)
+
+- **Full-century interpretation dataset v5.0 released**: **885,360 charts** (every real Gregorian date **1950–2050**, 101 years × 12 double-hours × male/female) × 13 natal topics = **11,509,680 readings** (~25.1 billion characters; **68.52 GB uncompressed**, **332.0 MB compressed** with `zstd -12 --long=27`), 101 per-year files plus an all-in-one bundle `ziwei-interp-v5-1950-2050-all.tar`. See [Release v5.0-1950-2050](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050).
+- **Engine & content upgrade (content version `fc5585a1e513`)**: regenerated deterministically (zero AI) under the *Complete Book of Zi Wei Dou Shu* (《斗数全书》) default brightness table (with minor stars filled in), v3.1 colloquial 13-dimension synthesis, **395 natal Four Transformations (四化) fusions** eliminating same-page contradictions, curated Markdown bold highlights (`**...**`), and full *Tian Ji* timestamped citations. 100% schema-compatible with `v4.0-13d` and completely timeless (no hardcoded current year/age).
+
+### Previous update (2026-12-06)
 
 **The final merged edition** brings together the notes on all 17 episodes of Ni Haixia's *Tian Ji* lectures on Zi Wei Dou Shu, covering **613 blocks and 26,337 statements**. We lined up what GPT-6.2 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash wrote about the same point and checked each statement against the subtitles or the video. Each entry tells you whose wording we used and how confidently we could establish what was said or shown. Where none of the three got it right, we wrote a new account based on that check.
 
@@ -269,18 +274,18 @@ npm test             # charting regression tests
 
 The interpretation database (`lib/ziwei/db-analysis.ts` is a placeholder), AI prompts, all `/api/*` backend routes, user accounts, payments, deployment configuration, and — for the 1.6-million-frame reading — any video frames (the full Cornell notes have been public since 2026-11-20).
 
-## Interpretation dataset v4.0 (674,976 charts × 13 topics, 2026-10-15)
+## Interpretation dataset v5.0 (885,360 charts × 13 topics, 1950–2050, 2026-12-12)
 
-Download from [Releases → v4.0-13d](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v4.0-13d): 77 per-year files `year-YYYY.jsonl.zst` (161 MB compressed, 56.6 GB uncompressed (v3.0: 33.1 GB)), plus `SHA256SUMS.txt` and `MANIFEST.json`.
+Download from [Releases → v5.0-1950-2050](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050): 101 per-year files `year-YYYY.jsonl.zst` (332.0 MB compressed, 68.52 GB uncompressed), plus `ziwei-interp-v5-1950-2050-all.tar`, `SHA256SUMS.txt`, `SHA256SUMS-all.txt`, and `MANIFEST.json` (previous v4.0 1950–2026 remains available at [v4.0-13d](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v4.0-13d)).
 
-- Every solar date from 1950 to 2026 (only dates that actually exist) × 12 double-hours × male/female; one chart per line (JSON Lines).
+- Every real solar date from **1950 to 2050** (101 years) × 12 double-hours × male/female; one chart per line (JSON Lines, 100% schema-compatible with `v4.0-13d`).
 - Fields: `k` key, `y`/`m`/`d` solar date, `h` double-hour index 0–11 (not clock hours), `g` gender, `ms` first major star of the Life Palace (`null` if empty), `t` character counts, `c` the 13 topic readings in Markdown.
-- Generated deterministically by the charting engine and the 2026-10-15 judgment library (content version `ca268829f7a9`), no AI involved. The 13 topics were revised sentence by sentence against the verbatim transcripts of Ni Haixia's *Tian Ji* and the original *Complete Book of Zi Wei Dou Shu*.
-- Natal-chart view only: age-based rewording, the appended Master Ni rule sections and AI readings shown on the website are not included. Charts use the double-hour index directly, without true-solar-time correction.
+- Generated deterministically by the 2026-12-12 charting engine (*Complete Book* default brightness table) and v3.1 natal judgment library (content version `fc5585a1e513`), no AI involved: colloquial summaries with curated `**bold**` key highlights, 395 natal Four Transformations fusions + per-chart reconciliation notes, and full *Tian Ji* episode/timestamp citations.
+- Timeless natal-chart view only: age-based dynamic period lines, compatibility (合盘), 3D spatial layout, and AI chat shown on the website are not included. Charts use the double-hour index directly, without true-solar-time correction.
 - Decompress with `zstd -d --long=27 year-1990.jsonl.zst` (`--long=27` is required).
-- Quotations from Ni Haixia's *Tian Ji* inside the readings are **not covered by the dataset license**: they are short citations with episode and timestamp, and copyright in the original lectures remains with the rights holder; bulk reuse of those quotations falls under the [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) terms of chapter 5. The *Complete Book* is in the public domain.
-- License: same as v3.0 — [CC BY 4.0](./DATASET-LICENSE), commercial use OK with attribution (except the quotations above).
-- A single all-years bundle `ziwei-interp-v4-all.tar` is also provided.
+- Quotations from Ni Haixia's *Tian Ji* inside the readings are **not covered by the dataset license**: they are short citations with episode and timestamp, and copyright in the original lectures remains with the rights holder; bulk reuse of those quotations falls under the [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) terms. The *Complete Book* is in the public domain.
+- License: same as v3.0 / v4.0 — [CC BY 4.0](./DATASET-LICENSE), commercial use OK with attribution (except the quotations above).
+- A single all-years bundle `ziwei-interp-v5-1950-2050-all.tar` (332.2 MB) is also provided.
 
 ## Sample dataset (518,400 charts)
 
@@ -327,7 +332,7 @@ Details (in Chinese) are in the directory's [README](./research/nishi-video-read
 | Part | License |
 |---|---|
 | Code (`lib/`, `app/`, `components/`) | [MIT](./LICENSE) |
-| Datasets (Releases: 518,400-chart samples v3.0, 13-topic interpretations v4.0) | [CC BY 4.0](./DATASET-LICENSE): commercial use OK with attribution |
+| Datasets (Releases: 518,400-chart samples v3.0, 13-topic interpretations v4.0 & full-century v5.0) | [CC BY 4.0](./DATASET-LICENSE): commercial use OK with attribution |
 | Classical texts | Public domain |
 | Ni Haixia quotes (`docs/tianji-ziwei/`) | [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md): **non-commercial only** |
 | Research directories (`research/nishi-video-reading/` frame-by-frame study, [`-sanjia/`](./research/nishi-video-reading-sanjia/) independent study notes, [`-final/`](./research/nishi-video-reading-final/) merged final edition) | Code [MIT](./research/nishi-video-reading/LICENSE); docs CC BY 4.0 (as in the original repo). Short quotations of Ni Haixia inside it are **not covered**: copyright stays with the rights holder and they are quoted for study only; bulk reuse of them falls under the [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) terms of the quotes above |
