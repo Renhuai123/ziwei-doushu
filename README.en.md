@@ -16,25 +16,31 @@
 
 We open-source the charting algorithm and the knowledge base because we believe **algorithms are openly shared traditional wisdom and shouldn’t be locked behind walls**. The real value lies in the depth of interpretation, a carefully polished user experience, and what we build up by running the service day after day.
 
-**2. About the project:** A Zi Wei Dou Shu (紫微斗数, "Purple Star Astrology") charting engine following the teaching system of **Ni Haixia's *Tian Ji* (倪海厦《天纪》)**. It includes the full charting algorithm, the Four Transformations (四化), a pattern knowledge base, public-domain classical texts, and a full-century open interpretation dataset: **v5.0 (2026-12-12) — 885,360 charts (1950–2050) × 13 natal topics = 11.51 million readings, ~25.1 billion characters, 68.5 GB uncompressed** (332 MB compressed).
+**2. About the project:** A Zi Wei Dou Shu (紫微斗数, "Purple Star Astrology") charting engine following the teaching system of **Ni Haixia's *Tian Ji* (倪海厦《天纪》)**. It includes the full charting algorithm, the Four Transformations (四化), a pattern knowledge base, public-domain classical texts, and our open-source interpretation datasets: the flagship **[`v6.0-all-humanity`](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity) full-lifecycle dataset (2026-12-13) — 516,984 universal closed-loop charts covering 1900–2099 (200 years, 73,049 real solar days), 678,799,992 (678.8M) full 13-dimension readings + 6,203,808 (6.2M) flow-month/day/hour 12-palace shift entries, 1.790 TB raw uncompressed JSONL → 30.16 GB compressed**, alongside the lightweight quick-start edition **[`v5.0-1950-2050`](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050)** (885,360 natal-only charts, 332 MB compressed).
 
-| Dataset | Charts | Readings | Uncompressed | Years | Brightness & Content |
+| Dataset | Charts | Readings | Size (Raw / Compressed) | Years | Scope & Content |
 |---|---|---|---|---|---|
-| **v5.0 full-century interpretations** (2026-12-12) | **885,360** | **11,509,680** | **68.5 GB** | **1950–2050** (101 yrs, real dates) | ***Complete Book* default brightness · v3.1 colloquial + 395 Si Hua fusions + bold highlights** |
-| v4.0 interpretations (2026-10-15) | 674,976 | 8,774,688 | 56.6 GB | 1950–2026 (77 yrs, real dates) | Legacy XD2 brightness · citation-verified |
-| v3.0 samples | 518,400 | 6,739,200 | 33.1 GB | 1924–1983 | v3 sample release |
+| **[`v6.0-all-humanity`](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity)** (2026-12-13 · Flagship) | **516,984** (universal closed-loop) | **678,799,992** (678.8M × 13-dim) + **6,203,808** flow-month/day/hour shifts | **1.790 TB** / **30.16 GB** (`59.3×`, 63 assets) | **1900–2099** (200 yrs, 73,049 real solar days) | **Natal + all DaXian steps + ages 1–90 true DaXian × LiuNian (13-dim) + 12-palace flow shifts · *Complete Book* brightness · v3.1 + 395 Si Hua fusions** |
+| **[`v5.0-1950-2050`](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050)** (2026-12-12 · Lightweight quick-start) | 885,360 | 11,509,680 (natal-only 13-dim) | 68.5 GB / **332 MB** (`206×`) | 1950–2050 (101 yrs, real dates) | Lightweight quick-start · Natal-only 13-dim · *Complete Book* brightness · v3.1 colloquial + 395 Si Hua fusions + bold highlights |
+| `v4.0` interpretations (2026-10-15) | 674,976 | 8,774,688 | 56.6 GB / 161 MB | 1950–2026 (77 yrs, real dates) | Legacy XD2 brightness · citation-verified |
+| `v3.0` samples | 518,400 | 6,739,200 | 33.1 GB / 5.5 GB | 1924–1983 | v3 sample release |
 
-<sub>All three versions include 13 topics per chart. v5.0 averages ~28,400 characters per chart (~25.1 billion characters total) and compresses to 332 MB with `zstd -12 --long=27` (206× compression ratio).</sub>
+<sub>`v6.0-all-humanity` spans `1,790,243,888,169` bytes (1.790 TB) of raw JSONL compressed to 30.16 GB with `zstd -12 --long=27` (`59.3×` ratio; 63 assets including 60 Jiazi shards + `solar-to-universal-1900-2099.jsonl.zst` [384.5 KB] + `MANIFEST.json` + `SHA256SUMS.txt`; requires `zstd -dc --long=27`). For a lightweight natal-only quick start, download the 332 MB `v5.0-1950-2050` release. Both are released under CC BY 4.0 (free for research, AI training, open-source & commercial use with attribution to Ouranic).</sub>
 
-This repo is an open snapshot of the engine behind [ouranic.cn](https://ouranic.cn/?from=gh-readme-en), synced from production periodically.
+This repo is an open snapshot of the engine behind [ouranic.cn](https://ouranic.cn/?from=gh-readme-en) and [ouranic.ai](https://ouranic.ai/?from=gh-readme-en), synced from production periodically.
 
 > **Note: on readings of family relations**
 >
 > Zi Wei Dou Shu has known limits when it comes to family relations (parents, siblings, children and so on). In *Tian Ji*, Master Ni Haixia said that "Dou Shu has always been somewhat weaker at reading family relations" ([lecture 2, part 1 · 00:25:27](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1527)). Among traditional methods, Tie Ban Shen Shu has its own strengths in checking family relations ([00:03:15](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=195)); Master Ni still kept Zi Wei Dou Shu at the core because it can be read together with geography, surroundings and human affairs, forming a complete system that knows the heavens above, the earth below and human affairs in between ([00:25:43](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1543)). Readings about family relations are therefore for reference only; the Parents, Siblings and Children sections on [ouranic.cn](https://ouranic.cn/?from=gh-readme-en) carry the same note.
 
-## Latest update (2026-12-12)
+## Latest update (2026-12-13)
 
-- **Full-century interpretation dataset v5.0 released**: **885,360 charts** (every real Gregorian date **1950–2050**, 101 years × 12 double-hours × male/female) × 13 natal topics = **11,509,680 readings** (~25.1 billion characters; **68.52 GB uncompressed**, **332.0 MB compressed** with `zstd -12 --long=27`), 101 per-year files plus an all-in-one bundle `ziwei-interp-v5-1950-2050-all.tar`. See [Release v5.0-1950-2050](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050).
+- **All-Humanity Full-Lifecycle Dataset [`v6.0-all-humanity`](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity) released**: covers **1900–2099 (200 years, 73,049 real solar days)** mapped to **516,984 universal closed-loop charts** across **63 assets** (60 Jiazi shards `jiazi-00-jiazi.jsonl.zst`..`jiazi-59-guihai.jsonl.zst` + `solar-to-universal-1900-2099.jsonl.zst` [384.5 KB] + `MANIFEST.json` + `SHA256SUMS.txt`).
+- **678,799,992 (678.8M) full 13-dimension readings + 6,203,808 (6.2M) flow-month/day/hour 12-palace shift entries**: `6,720,792` natal + `67,207,920` all DaXian steps + `604,871,280` ages 1–90 true DaXian × LiuNian readings, totaling **1.790 TB** raw uncompressed JSONL (`1,790,243,888,169` bytes) → **30.16 GB** compressed (`zstd -12 --long=27`, `59.3×` ratio; decompress with `zstd -dc --long=27`). Licensed under **CC BY 4.0** (free for research, AI training, open-source & commercial use with attribution to Ouranic: [ouranic.cn](https://ouranic.cn) / [ouranic.ai](https://ouranic.ai)).
+
+### Previous update (2026-12-12)
+
+- **Lightweight quick-start dataset v5.0 released**: **885,360 charts** (every real Gregorian date **1950–2050**, 101 years × 12 double-hours × male/female) × 13 natal topics = **11,509,680 readings** (~25.1 billion characters; **68.52 GB uncompressed**, **332.0 MB compressed** with `zstd -12 --long=27`), 101 per-year files plus an all-in-one bundle `ziwei-interp-v5-1950-2050-all.tar`. See [Release v5.0-1950-2050](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050).
 - **Engine & content upgrade (content version `fc5585a1e513`)**: regenerated deterministically (zero AI) under the *Complete Book of Zi Wei Dou Shu* (《斗数全书》) default brightness table (with minor stars filled in), v3.1 colloquial 13-dimension synthesis, **395 natal Four Transformations (四化) fusions** eliminating same-page contradictions, curated Markdown bold highlights (`**...**`), and full *Tian Ji* timestamped citations. 100% schema-compatible with `v4.0-13d` and completely timeless (no hardcoded current year/age).
 
 ### Previous update (2026-12-06)
@@ -274,9 +280,24 @@ npm test             # charting regression tests
 
 The interpretation database (`lib/ziwei/db-analysis.ts` is a placeholder), AI prompts, all `/api/*` backend routes, user accounts, payments, deployment configuration, and — for the 1.6-million-frame reading — any video frames (the full Cornell notes have been public since 2026-11-20).
 
-## Interpretation dataset v5.0 (885,360 charts × 13 topics, 1950–2050, 2026-12-12)
+## All-Humanity Full-Lifecycle Dataset v6.0 (516,984 universal charts · 678.8M readings, 1900–2099, 2026-12-13)
 
-Download from [Releases → v5.0-1950-2050](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050): 101 per-year files `year-YYYY.jsonl.zst` (332.0 MB compressed, 68.52 GB uncompressed), plus `ziwei-interp-v5-1950-2050-all.tar`, `SHA256SUMS.txt`, `SHA256SUMS-all.txt`, and `MANIFEST.json` (previous v4.0 1950–2026 remains available at [v4.0-13d](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v4.0-13d)).
+Download from [Releases → v6.0-all-humanity](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity): **63 assets** — 60 Jiazi shards (`jiazi-00-jiazi.jsonl.zst`..`jiazi-59-guihai.jsonl.zst`), `solar-to-universal-1900-2099.jsonl.zst` (**384.5 KB** mapping index), `MANIFEST.json`, and `SHA256SUMS.txt`.
+
+- **Time span**: **1900–2099 (200 years, 73,049 real solar days)** mapped via `solar-to-universal-1900-2099.jsonl.zst` to **516,984** universal closed-loop charts.
+- **Full-lifecycle readings**: **678,799,992** (**678.8M**) full 13-dimension readings (`6,720,792` natal + `67,207,920` all DaXian steps + `604,871,280` ages 1–90 true DaXian × LiuNian) + **6,203,808** (**6.2M**) flow-month/day/hour 12-palace shift entries.
+- **Size & compression**: **1.790 TB** raw uncompressed JSONL (`1,790,243,888,169` bytes) → **30.16 GB** compressed with `zstd -12 --long=27` (`59.3×` ratio).
+- **Streaming decompression** (`--long=27` is required):
+  ```bash
+  gh release download v6.0-all-humanity --repo Renhuai123/ziwei-doushu -p "solar-to-universal-1900-2099.jsonl.zst" -p "jiazi-00-jiazi.jsonl.zst" -p "MANIFEST.json" -p "SHA256SUMS.txt"
+  shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+  zstd -dc --long=27 jiazi-00-jiazi.jsonl.zst | head -n 1 | jq '{k, jzName, wxj, mingBranch, natalKeys: (.natal|keys), daxianSteps: (.daxian|length), liunianAges: (.liunian|length), flow12: (.flow12|length)}'
+  ```
+- **License**: **CC BY 4.0** ([DATASET-LICENSE](./DATASET-LICENSE)) — free for research, AI training, open-source & commercial use with attribution to **Ouranic** ([ouranic.cn](https://ouranic.cn) / [ouranic.ai](https://ouranic.ai)). Short quotations from Ni Haixia's *Tian Ji* inside the readings remain outside the CC BY 4.0 grant (bulk reuse falls under [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md)); *Complete Book* classical texts are public domain.
+
+## Lightweight Quick-Start Edition: Interpretation dataset v5.0 (885,360 charts × 13 topics, 1950–2050, 2026-12-12)
+
+Need a lightweight natal-only corpus to get started quickly? Download from [Releases → v5.0-1950-2050](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050): 101 per-year files `year-YYYY.jsonl.zst` (**332.0 MB** compressed, **68.52 GB** uncompressed), plus `ziwei-interp-v5-1950-2050-all.tar`, `SHA256SUMS.txt`, `SHA256SUMS-all.txt`, and `MANIFEST.json` (previous v4.0 1950–2026 remains available at [v4.0-13d](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v4.0-13d)).
 
 - Every real solar date from **1950 to 2050** (101 years) × 12 double-hours × male/female; one chart per line (JSON Lines, 100% schema-compatible with `v4.0-13d`).
 - Fields: `k` key, `y`/`m`/`d` solar date, `h` double-hour index 0–11 (not clock hours), `g` gender, `ms` first major star of the Life Palace (`null` if empty), `t` character counts, `c` the 13 topic readings in Markdown.
@@ -332,7 +353,7 @@ Details (in Chinese) are in the directory's [README](./research/nishi-video-read
 | Part | License |
 |---|---|
 | Code (`lib/`, `app/`, `components/`) | [MIT](./LICENSE) |
-| Datasets (Releases: 518,400-chart samples v3.0, 13-topic interpretations v4.0 & full-century v5.0) | [CC BY 4.0](./DATASET-LICENSE): commercial use OK with attribution |
+| Datasets (Releases: 518,400-chart samples v3.0, 13-topic interpretations v4.0, lightweight natal v5.0 & all-humanity full-lifecycle v6.0) | [CC BY 4.0](./DATASET-LICENSE): free for research, AI training, open-source & commercial use with attribution to Ouranic ([ouranic.cn](https://ouranic.cn) / [ouranic.ai](https://ouranic.ai)) |
 | Classical texts | Public domain |
 | Ni Haixia quotes (`docs/tianji-ziwei/`) | [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md): **non-commercial only** |
 | Research directories (`research/nishi-video-reading/` frame-by-frame study, [`-sanjia/`](./research/nishi-video-reading-sanjia/) independent study notes, [`-final/`](./research/nishi-video-reading-final/) merged final edition) | Code [MIT](./research/nishi-video-reading/LICENSE); docs CC BY 4.0 (as in the original repo). Short quotations of Ni Haixia inside it are **not covered**: copyright stays with the rights holder and they are quoted for study only; bulk reuse of them falls under the [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) terms of the quotes above |

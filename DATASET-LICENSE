@@ -1,18 +1,23 @@
-紫微斗数开源样本数据集 v3.0（518,400 条）、开源解读数据集 v4.0（674,976 张命盘 × 13 维）与百年解读数据集 v5.0（885,360 张命盘 × 13 维）· 使用条款
-Ziwei Doushu Open Sample Dataset v3.0 & Open Interpretation Datasets v4.0 / v5.0 — License
+紫微斗数开源数据集 v3.0（518,400 条）、v4.0（674,976 张命盘）、v5.0（885,360 张本命盘）与 v6.0 全人类全生命周期数据集（516,984 张闭环命盘 / 678,799,992 段解读）· 使用条款
+Ziwei Doushu Open Datasets v3.0 / v4.0 / v5.0 / v6.0-all-humanity — License
 
 ================================================================
-简版：可自由使用，含商业用途；唯一要求是保留来源标注。
-Short version: free to use, including commercially. Attribution required.
+简版：可自由使用，含科研、AI 训练、开源与商业用途；唯一要求是保留来源标注。
+Short version: free to use for research, AI training, open-source & commercial use. Attribution required.
 ================================================================
 
 适用范围
   本文件适用于 GitHub Releases 页面下列 tag 发布的数据集：
-    · `v3.0-samples`：样本数据集 v3.0（ziwei-samples-v3-part1/2/3 及其校验文件）；
+    · `v6.0-all-humanity`：全人类全生命周期数据集 v6.0（60 甲子分片
+      jiazi-00-jiazi.jsonl.zst … jiazi-59-guihai.jsonl.zst、
+      solar-to-universal-1900-2099.jsonl.zst、MANIFEST.json 及 SHA256SUMS.txt，
+      共 63 个资产；1900–2099 两百年、516,984 张闭环唯一命盘、678,799,992 段
+      13 维解读 + 6,203,808 条流月/流日/流时移宫表，原始 1.790 TB / 压缩 30.16 GB）；
+    · `v5.0-1950-2050`：百年本命解读数据集 v5.0（轻量快速入门版，year-1950 … year-2050.jsonl.zst、
+      ziwei-interp-v5-1950-2050-all.tar、MANIFEST.json 及校验文件）；
     · `v4.0-13d`：解读数据集 v4.0（year-1950 … year-2026.jsonl.zst、
       ziwei-interp-v4-all.tar、MANIFEST.json 及校验文件）；
-    · `v5.0-1950-2050`：百年解读数据集 v5.0（year-1950 … year-2050.jsonl.zst、
-      ziwei-interp-v5-1950-2050-all.tar、MANIFEST.json 及校验文件）。
+    · `v3.0-samples`：样本数据集 v3.0（ziwei-samples-v3-part1/2/3 及其校验文件）。
   仓库内的**代码**另行适用根目录 LICENSE（MIT）；
   仓库内的**古籍原文**（骨髓赋、紫微斗数全集 / 全书）属公有领域。
 
@@ -30,12 +35,14 @@ Short version: free to use, including commercially. Attribution required.
 唯一要求：保留来源标注
   在合理的位置注明（按你用的版本写）：
 
+    本项目使用了 紫微斗数全人类全生命周期开源数据集 v6.0（v6.0-all-humanity，516,984 张闭环命盘 / 678,799,992 段 13 维解读，1900–2099）
+    —— 或 ——
     本项目使用了 紫微斗数开源解读数据集 v5.0（885,360 张命盘 × 13 维，1950–2050）
     —— 或 ——
     本项目使用了 紫微斗数开源解读数据集 v4.0（674,976 张命盘 × 13 维）
     —— 或 ——
     本项目使用了 紫微斗数开源样本数据集 v3.0（518,400 条）
-    来源：https://github.com/Renhuai123/ziwei-doushu
+    来源：Ouranic（https://ouranic.cn / https://ouranic.ai）· https://github.com/Renhuai123/ziwei-doushu
     作者：王多鱼AI
 
   放在哪里都可以：网页的关于 / 数据来源 / 页脚；模型卡或数据集卡的
@@ -56,7 +63,10 @@ Short version: free to use, including commercially. Attribution required.
 版本说明
   v3.0 数据由 v3 版排盘引擎与当期断语库生成；v4.0 由 2026-10-15 版断语库
   （内容版本 ca268829f7a9）生成；v5.0 由 2026-12-12 版引擎（《斗数全书》
-  默认亮度口径）与 v3.1 本命 13 维断语库（内容版本 fc5585a1e513）生成。
+  默认亮度口径）与 v3.1 本命 13 维断语库（内容版本 fc5585a1e513）生成；
+  v6.0（v6.0-all-humanity）由 2026-12-13 版引擎与同期全生命周期断语库
+  确定性生成，覆盖 1900–2099 两百年全人类 516,984 张闭环唯一命盘（本命 +
+  全大限 + 1–90 岁真实大限×流年 × 13 维 + 流月/流日/流时 12 宫移宫表）。
   仓库内的引擎会持续更新，因此新版引擎的输出与本数据集可能存在差异；需要与
   数据集完全对应时，请以数据集自带的版本说明为准。
 
