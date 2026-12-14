@@ -47,10 +47,10 @@ This repo is an open snapshot of the engine behind [ouranic.cn](https://ouranic.
 
 **The final merged edition** brings together the notes on all 17 episodes of Ni Haixia's *Tian Ji* lectures on Zi Wei Dou Shu, covering **613 blocks and 26,337 statements**. We lined up what GPT-6.2 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash wrote about the same point and checked each statement against the subtitles or the video. Each entry tells you whose wording we used and how confidently we could establish what was said or shown. Where none of the three got it right, we wrote a new account based on that check.
 
-- We marked 26,141 statements **certain**, 84 **possible** and 112 **undetermined**.
-- We used Astra's wording for 18,412 statements, Kimi's for 3,874 and DeepSeek's for 1,426. The other 2,625 use wording from a fresh check of the source.
+- We marked 26,263 statements **certain**, 29 **possible** and 45 **undetermined**.
+- We used Astra's wording for 18,388 statements, Kimi's for 3,867 and DeepSeek's for 1,422. The other 2,660 use wording from a fresh check of the source.
 
-The rechecks and the final review finished on 2026-12-06; see the [final edition index](./research/nishi-video-reading-final/) and the [counts](./research/nishi-video-reading-final/数据/统计.json). The 196 statements we still cannot settle are listed one by one in [open questions](./research/nishi-video-reading-final/待解的疑问.md) (in Chinese), with a [web version](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) that circles each unclear spot in red on the classroom frame. If you can read or hear one of them, please use the 回报 (report) link under it.
+The rechecks and the final review finished on 2026-12-06. On 2026-12-14 GPT-6.3 Astra watched the original recordings (continuous video and sound) and went through the 196 statements that were still unsettled; 122 of them are now settled and written into the final edition. See the [final edition index](./research/nishi-video-reading-final/) and the [counts](./research/nishi-video-reading-final/数据/统计.json). The 74 statements we still cannot settle are listed one by one in [open questions](./research/nishi-video-reading-final/待解的疑问.md) (in Chinese), with a [web version](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) that circles each unclear spot in red on the classroom frame. If you can read or hear one of them, please use the 回报 (report) link under it.
 
 Each episode has a set of notes to read and a structured JSON file, both in Chinese. The final edition contains no video screenshots. To compare what each AI originally wrote, see the [independent study notes from the previous update](./research/nishi-video-reading-sanjia/).
 
