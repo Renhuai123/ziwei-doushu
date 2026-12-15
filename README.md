@@ -33,12 +33,12 @@
 
 <table>
   <thead>
-    <tr><th width="94">公开成果</th><th>可以用来做什么</th></tr>
+    <tr><th width="116">公开成果</th><th>可以用来做什么</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">课堂笔记</a></td><td>按时间查阅《天纪》的 26,337 条课堂记录，对照口述、板书和手势。</td></tr>
-    <tr><td><a href="#engine">排盘引擎</a></td><td>用开源代码在本地排盘，核对十二宫的星曜分布和四化。</td></tr>
-    <tr><td><a href="#datasets">命盘数据集</a></td><td>按出生时间检索 518,400 张命盘，查本命、大限与流年。</td></tr>
+    <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">课堂笔记</a></td><td>按时间查阅 26,337 条记录，对照口述、板书和手势。</td></tr>
+    <tr><td><a href="#engine">排盘引擎</a></td><td>在本地排盘，核对十二宫的星曜分布和四化。</td></tr>
+    <tr><td><a href="#datasets">命盘数据集</a></td><td>从 518,400 张命盘中查本命、大限和流年。</td></tr>
   </tbody>
 </table>
 
@@ -52,7 +52,7 @@
 
 **《天纪》课堂笔记校订**　这次复查了 418 条记录，包括上次留下的 74 处疑问和 344 条相关记录。其中 272 条改了正文，146 条只补了校记。原有疑问核清了 29 条，余下 45 条。另有 3 条从「确定」改为「可能」。
 
-> **确定 26,289 条 · 可能 47 条 · 无法确定 1 条**
+> **确定 26,289 · 可能 47 · 无法确定 1**
 >
 > 分级只表示我们对原话和画面有多大把握。笔记由 AI 与程序整理，尚未逐条人工核对。
 

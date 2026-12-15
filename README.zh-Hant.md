@@ -33,12 +33,12 @@
 
 <table>
   <thead>
-    <tr><th width="94">公開成果</th><th>可以用來做什麼</th></tr>
+    <tr><th width="116">公開成果</th><th>可以用來做什麼</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">課堂筆記</a></td><td>按時間查閱《天紀》的 26,337 條課堂紀錄，對照口述、板書和手勢。</td></tr>
-    <tr><td><a href="#engine">排盤引擎</a></td><td>用開源程式碼在本機排盤，核對十二宮的星曜分佈和四化。</td></tr>
-    <tr><td><a href="#datasets">命盤資料集</a></td><td>按出生時間檢索 518,400 張命盤，查本命、大限與流年。</td></tr>
+    <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">課堂筆記</a></td><td>按時間查閱 26,337 條紀錄，對照口述、板書和手勢。</td></tr>
+    <tr><td><a href="#engine">排盤引擎</a></td><td>在本機排盤，核對十二宮的星曜分佈和四化。</td></tr>
+    <tr><td><a href="#datasets">命盤資料集</a></td><td>從 518,400 張命盤中查本命、大限和流年。</td></tr>
   </tbody>
 </table>
 
@@ -52,7 +52,7 @@
 
 **《天紀》課堂筆記校訂**　這次複查了 418 條紀錄，包括上次留下的 74 處疑問和 344 條相關紀錄。其中 272 條改了正文，146 條只補了校記。原有疑問釐清了 29 條，餘下 45 條。另有 3 條從「確定」改為「可能」。
 
-> **確定 26,289 條 · 可能 47 條 · 無法確定 1 條**
+> **確定 26,289 · 可能 47 · 無法確定 1**
 >
 > 分級只表示我們對原話和畫面有多大把握。筆記由 AI 與程式整理，尚未逐條人工核對。
 

@@ -33,7 +33,7 @@ A finished chart leaves questions of its own. Did the calculation account for lo
 
 <table>
   <thead>
-    <tr><th width="110">Resource</th><th>What you can do</th></tr>
+    <tr><th width="156">Resource</th><th>What you can do</th></tr>
   </thead>
   <tbody>
     <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">Lecture notes</a></td><td>Browse 26,337 entries by time, including speech, diagrams and gestures.</td></tr>

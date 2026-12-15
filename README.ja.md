@@ -33,7 +33,7 @@
 
 <table>
   <thead>
-    <tr><th width="94">資料</th><th>できること</th></tr>
+    <tr><th width="116">資料</th><th>できること</th></tr>
   </thead>
   <tbody>
     <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">講義ノート</a></td><td>発言、板書、手の動きなど 26,337 件を講義の順に読めます。</td></tr>
