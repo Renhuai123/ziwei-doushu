@@ -12,25 +12,53 @@
 
 </div>
 
-倪海厦先生の『天紀』を読みながら、命盤のどこを指しているのかを確かめたい方へ。講義のノートと板書を見比べたり、公開している TypeScript のコードで自分の命盤を作ったりできます。
+## 1. プロジェクトの背景と目的
 
-[講義ノート](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) · [オンラインで試す](https://ouranic.ai/?from=gh-readme-ja) · [ローカルで実行](#start) · [データの入手](#datasets)
+紫微斗数では、生年月日と生まれた時刻をもとに十二宮に星を配置します。このプロジェクトでは、倪海厦先生の『天紀』の講義ノートと、命盤を作るためのソースコードを公開しています。
 
-## 最新の更新（2026-12-15）
+『天紀』で倪海厦先生が三方四正を説明するとき、「命宮はここ」と言って黒板に字を書きます。[P03 の板書](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P03.html#块14-说法26)を見ると、先生が手を離したところで初めて、「巳」の隣に「命」と書いたことが分かります。字幕だけでは「ここ」がどの宮か分かりません。
 
-### 『天紀』の講義ノートを校訂しました
+命盤を作るときも、真太陽時に補正するか、子の刻に日付をどう扱うかで結果が変わります。講義の言葉を映像で確かめ、計算の違いを自分でたどれるようにするのが私たちの目的です。
 
-全 17 回、26,337 件のうち、前回の保留分 74 件と関連する 344 件を見直しました。本文を直したのは 272 件、注記だけを加えたのは 146 件です。
+[講義ノート](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) · [オンラインで試す](https://ouranic.ai/?from=gh-readme-ja) · [データの入手](#datasets) · [ローカルで実行](#start)
 
-> **確定 26,289 件　·　可能性あり 47 件　·　判定不能 1 件**
+## 2. 研究方法と実装
 
-保留分のうち 29 件が確定し、別の 3 件を再び保留にしました。この区分は、講義の言葉や板書をどの程度読み取れたかを示します。[P25 の例](https://renhuai123.github.io/nishi-ziwei-biji/daijie/#P25-块17-说法5)では、先生が口にした「速喜」と黒板に残る字の形を分けて記録しています。
+1. **講義の整理。** 全 17 回を 613 区間に分け、Astra、Kimi、DeepSeek がそれぞれ作成した[同じ場面のノート](https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html)を並べました。
+2. **映像との照合。** 発言は字幕と音声で、板書と指先の位置は前後の映像で確認しました。[採用する記述を選ぶ際](./research/nishi-video-reading-final/README.md#三怎么做出来的)には作成者名を伏せ、判断がつかない箇所には複数の読み方を残しました。
+3. **計算の検証。** 暦の変換、時辰の境目、星の配置を[テスト](./scripts/regression/)で確かめます。例えば [2000 年 1 月 31 日の 23 時 30 分](./scripts/regression/form-true-solar-day.test.ts)を真太陽時に直すと、標準設定では東経 120 度で翌日の子の刻、東経 100 度で当日の亥の刻になります。
+4. **索引の作成。** Ouranic v3.2 で解釈を生成し、日付と命盤の番号を対応させる[索引](#datasets)を作りました。日付から必要なファイルが分かります。
 
-[未確定の 48 件](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) · [中国語のノート](./research/nishi-video-reading-final/最终版/) · [JSON](./research/nishi-video-reading-final/数据/)
+## 3. 公開した成果
 
-### データセット最終版
+<table>
+  <thead>
+    <tr><th width="94">資料</th><th>できること</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">講義ノート</a></td><td>発言、板書、手の動きなど 26,337 件を講義の順に読めます。</td></tr>
+    <tr><td><a href="./lib/ziwei/">エンジン</a></td><td>手元で命盤を作り、星の配置や四化の計算をたどれます。</td></tr>
+    <tr><td><a href="#datasets">データ</a></td><td>518,400 枚の命盤から、本命・大限・流年の解釈を検索できます。</td></tr>
+  </tbody>
+</table>
 
-[最終版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)には 518,400 枚の命盤を収録しました。本命、大限 12 期、1 歳から 120 歳までの流年を調べられます。圧縮後の合計は約 38.58 GB です。[日付を指定して必要なファイルだけを取得](#datasets)できます。
+<a name="latest"></a>
+
+### 最新の更新（2026-12-15）
+
+<a name="天紀の講義ノートを校訂しました"></a>
+
+**『天紀』の講義ノート**　前回保留した 74 件と関連する 344 件を見直し、272 件の本文を直し、146 件に注記を加えました。保留分のうち 29 件が確定し、別の 3 件を再び保留にしました。
+
+> **確定 26,289 件 · 可能性あり 47 件 · 判定不能 1 件**
+>
+> この区分は、講義の言葉や板書をどの程度読み取れたかを示します。整理と校訂には AI とプログラムを用いており、人の手による全件の照合は済んでいません。
+
+[未確定の 48 件](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) · [P25 の発言と板書](https://renhuai123.github.io/nishi-ziwei-biji/daijie/#P25-块17-说法5) · [中国語のノート](./research/nishi-video-reading-final/最终版/) · [JSON](./research/nishi-video-reading-final/数据/)
+
+<a name="データセット最終版"></a>
+
+**データセット最終版**　[最終版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)には本命、大限 12 期、1 歳から 120 歳までの流年の解釈を収録しました。圧縮後の合計は約 38.58 GB です。[日付を指定して必要なファイルだけを取得](#datasets)できます。
 
 <details>
 <summary>講義ノートの作成方法と各回へのリンク</summary>

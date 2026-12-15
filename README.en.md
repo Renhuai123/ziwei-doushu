@@ -12,25 +12,53 @@
 
 </div>
 
-Ni Haixia often drew on the board while explaining a chart. The lecture notes pair his words with the images they refer to. You can also follow the [TypeScript code](./lib/ziwei/) to see how a birth date and time become a Zi Wei Dou Shu chart.
+## 1. Background and purpose
 
-[Read the notes](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) · [Try Ouranic](https://ouranic.ai/?from=gh-readme-en) · [Run locally](#start) · [Download data](#datasets)
+Zi Wei Dou Shu uses a person’s birth date and time to place stars in twelve palaces. This project pairs an open-source charting engine with annotated notes from Ni Haixia’s *Tian Ji* lectures.
 
-## Latest update (2026-12-15)
+In one lecture, Ni points to a chart and says the Life Palace is “here.” Only when he moves his hand [in episode P03](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P03.html#块14-说法26) can you see where he wrote it, next to the branch Si. A transcript alone loses that detail.
 
-### Revised notes for all 17 episodes of *Tian Ji*
+A finished chart leaves questions of its own. Did the calculation account for longitude? When did the charting day begin? We want readers to be able to check a passage against the recording and reproduce the calculation for themselves.
 
-We revisited 74 open questions and checked 344 related entries. We revised the wording of 272 entries and added annotations to 146 others. In [this example from P25](https://renhuai123.github.io/nishi-ziwei-biji/daijie/#P25-块17-说法5), you can compare the name Ni says aloud with the character he rewrites on the board.
+[Read the notes](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) · [Try Ouranic](https://ouranic.ai/?from=gh-readme-en) · [Download data](#datasets) · [Run locally](#start)
 
-> **26,337 entries** · 26,289 confirmed · 47 tentative · 1 unresolved
+## 2. Methods and implementation
 
-We resolved 29 of the original questions and moved three previously confirmed entries back to tentative. The labels describe how clearly the recording supports each transcription.
+1. **Align the notes.** We divided 17 episodes into 613 sections. Astra, Kimi and DeepSeek took notes independently. Readers can [compare all three accounts of a single passage](https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html).
+2. **Check the recording.** We used subtitles and audio for speech, and consecutive frames for gestures and writing. The [review process](./research/nishi-video-reading-final/README.md#三怎么做出来的) hid the authors’ names during selection and preserved alternative readings where the evidence was inconclusive.
+3. **Test the calculations.** The [regression suite](./scripts/regression/) checks calendar conversion, time boundaries and star placement. In [one test](./scripts/regression/form-true-solar-day.test.ts), the same clock reading on January 31, 2000 at 23:30 falls in the next day’s Zi hour at 120° E and in the same day’s Hai hour at 100° E after solar time correction.
+4. **Index the dataset.** We used Ouranic v3.2 to generate readings and built a [calendar index](#datasets) that maps dates to chart identifiers. It tells you which file to download.
 
-[Review the 48 open questions](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) · [Chinese notes](./research/nishi-video-reading-final/最终版/) · [JSON files](./research/nishi-video-reading-final/数据/)
+## 3. Results
 
-### Final edition of the chart dataset
+<table>
+  <thead>
+    <tr><th width="110">Resource</th><th>What you can do</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">Lecture notes</a></td><td>Browse 26,337 entries by time, including speech, diagrams and gestures.</td></tr>
+    <tr><td><a href="./lib/ziwei/">Charting engine</a></td><td>Generate a chart locally and check the calculations behind each placement.</td></tr>
+    <tr><td><a href="#datasets">Chart dataset</a></td><td>Look up natal, ten-year and annual readings for 518,400 charts.</td></tr>
+  </tbody>
+</table>
 
-[Download the release](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) for 518,400 charts, each with a natal reading, 12 ten-year periods and annual readings for ages 1 through 120. The full download is 38.58 GB. To look up a single chart, [find the file for your date](#datasets).
+<a name="latest"></a>
+
+### Latest update (2026-12-15)
+
+<a name="revised-notes-for-all-17-episodes-of-tian-ji"></a>
+
+**Lecture notes.** We revisited 74 open questions and checked 344 related entries. We revised the text of 272 entries and annotated 146 others. We resolved 29 questions and reclassified three previously confirmed entries as tentative.
+
+> **26,289 confirmed · 47 tentative · 1 unresolved**
+>
+> These labels describe how well the recording supports each entry. The review was automated. A full human review is still pending.
+
+[48 open questions](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) · [Speech and handwriting in P25](https://renhuai123.github.io/nishi-ziwei-biji/daijie/#P25-块17-说法5) · [Chinese notes](./research/nishi-video-reading-final/最终版/) · [JSON files](./research/nishi-video-reading-final/数据/)
+
+<a name="final-edition-of-the-chart-dataset"></a>
+
+**Chart dataset.** The [final edition](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) includes natal readings, 12 ten-year periods and annual readings for ages 1 through 120. The full download is 38.58 GB. To look up one chart, [download the index and the relevant file](#datasets).
 
 <details>
 <summary>How we compared three sets of notes, with links to each episode</summary>

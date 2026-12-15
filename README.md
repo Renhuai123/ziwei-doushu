@@ -12,27 +12,62 @@
 
 </div>
 
-倪海厦老师讲《天纪》时，常常一边说一边画。听到「这个宫」，要看他指的是哪一格。这里可以对照笔记和课堂画面，也可以用公开的代码排一张盘，跟着老师一起看。
+## 一、项目背景与现状
+
+紫微斗数根据出生年月日和时辰，把星曜排入十二宫。本项目以倪海厦的《天纪》课程为线索，整理课堂上的图文资料，并公开排盘规则和代码，方便读者**对照原课学习，按相同的条件复算**。
+
+整理课程时，我们发现有些话离开板书就很难读懂。倪老师讲三方四正，边画命盘边说「命宫在这里」。等他移开手，才看清[黑板上的「命」字](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P03.html#块14-说法26)写在「巳」旁边。只看字幕，就漏掉了这个「巳」字。
+
+排盘也有类似的问题。即使输入同一个出生时刻，是否校正真太阳时、晚子时算哪一天，都可能改变结果。把这些选择写明白，读者才能看出两张盘从哪一步开始不同。
 
 **[课堂笔记](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)** · [在线排盘](https://ouranic.cn/?from=gh-readme) · [下载数据](#datasets) · [本地运行](#start)
 
-## 一、本轮更新（2026-12-15）
+## 二、研究方法与工程实现
 
-### 《天纪》课堂笔记校订
+1. **分段记录。** 按授课顺序把 17 集录像分成 613 段。Astra、Kimi 和 DeepSeek 各自做笔记，再将[同一段的三份记录](https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html)并排对读。
+2. **核对原课。** 口述有疑问，就查字幕、听原声。要辨认手势和板书，就连看前后几帧。[选用笔记时](./research/nishi-video-reading-final/README.md#三怎么做出来的)隐去记录者的名字，难以辨认的地方保留不同读法。
+3. **验证排盘。** 把历法换算、时辰划分和安星规则写成代码，用[同一组样例](./scripts/regression/)复算。以 [2000 年 1 月 31 日 23:30](./scripts/regression/form-true-solar-day.test.ts) 为例，按默认设置校正真太阳时后，东经 120° 已到次日子时，东经 100° 还在当日亥时。
+4. **编制索引。** 用 Ouranic v3.2 生成解读，再把公历日期与命盘编号对应起来。查一张盘时，[日期索引](#offline)会给出对应的文件名。
 
-全套 [17 集笔记](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)共 26,337 条。我们重看了上次留下的 74 处疑问，又核对了 344 条相关记录。这次**改了 272 条正文，另给 146 条补了校记**。
+## 三、项目成果
 
-比如 [P25 的掌诀图](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P25.html#块17-说法5)，老师口中说的是「速喜」，黑板上重写的白字却像「連」。这次把听见的和看见的分开记，也保留了[当时的画面](https://renhuai123.github.io/nishi-ziwei-biji/daijie/#P25-块17-说法5)。
+<table>
+  <thead>
+    <tr><th width="94">公开成果</th><th>可以用来做什么</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/">课堂笔记</a></td><td>按时间查阅《天纪》的 26,337 条课堂记录，对照口述、板书和手势。</td></tr>
+    <tr><td><a href="#engine">排盘引擎</a></td><td>用开源代码在本地排盘，核对十二宫的星曜分布和四化。</td></tr>
+    <tr><td><a href="#datasets">命盘数据集</a></td><td>按出生时间检索 518,400 张命盘，查本命、大限与流年。</td></tr>
+  </tbody>
+</table>
+
+<a name="一本轮更新2026-12-15"></a>
+
+<a name="latest"></a>
+
+### 本轮更新（2026-12-15）
+
+<a name="天纪课堂笔记校订"></a>
+
+**《天纪》课堂笔记校订**　这次复查了 418 条记录，包括上次留下的 74 处疑问和 344 条相关记录。其中 272 条改了正文，146 条只补了校记。原有疑问核清了 29 条，余下 45 条。另有 3 条从「确定」改为「可能」。
 
 > **确定 26,289 条 · 可能 47 条 · 无法确定 1 条**
 >
-> 上次的疑问有 29 条已核清，45 条仍存疑。另有 3 条从「确定」改为「可能」。分级只表示对课堂记录的把握。
+> 分级只表示我们对原话和画面有多大把握。笔记由 AI 与程序整理，尚未逐条人工核对。
 
 [48 条待核记录](https://renhuai123.github.io/nishi-ziwei-biji/daijie/) · [P15 未辨出的字](https://renhuai123.github.io/nishi-ziwei-biji/daijie/#P15-块16-说法20) · [校订记录](./research/nishi-video-reading-final/更新记录.md)
 
-### 紫微斗数数据集最终版
+<details>
+<summary>校订举例 · P25「速喜」在黑板上怎么写？</summary>
 
-[`final-edition`](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) 收录了 **518,400 张命盘**，每张都附有本命、十二步大限和 1 至 120 岁的流年解读。整套压缩后约 38.58 GB。只查一张盘，先用日期查出文件名，再下载对应的那一份即可。
+[这段课](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P25.html#块17-说法5)里，老师口中说的是「速喜」，黑板上重写的白字却像「連」。这次把听见的和看见的分开记，也保留了[当时的画面](https://renhuai123.github.io/nishi-ziwei-biji/daijie/#P25-块17-说法5)。
+
+</details>
+
+<a name="紫微斗数数据集最终版"></a>
+
+**紫微斗数数据集最终版**　每张盘都有本命、十二步大限和 1 至 120 岁的流年解读，由 Ouranic v3.2 生成。整套压缩后约 38.58 GB。只查一张盘，可以先下载索引，再取对应的甲子文件。
 
 [查一张盘](#offline) · [下载最终版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) · [下载轻量版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050)
 
@@ -48,7 +83,7 @@
 
 ### 跟着课堂读
 
-**命宫在巳，三方四正要看哪几宫？** 在 [P03 的这段课](https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html)里，先看巳、酉、丑连成的三角形，再沿箭头看对宫亥。点图可以并排看三份笔记，比较各自怎么画这几条线。
+**命宫在巳，三方四正要看哪几宫？** 在 [P03 的这段课](https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html)里，先看巳、酉、丑连成的三角形，再沿斜线看对宫亥。点图可以并排看三份笔记，比较各自怎么画这几条线。
 
 <p align="center">
   <a href="https://renhuai123.github.io/nishi-ziwei-biji/duizhao/P03-14.html"><img src="./research/nishi-video-reading-sanjia/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0/%E5%9B%BE/P03-Astra/%E5%9D%9714-1.svg" alt="三方四正示意图。巳、酉、丑连成三角，巳的对宫是亥。" width="440"></a><br>
@@ -119,7 +154,9 @@ GPT-6.2 Astra、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 各自整理了 17 集课�
 <a name="datasets"></a>
 <a name="二新最终版开源数据集-final-edition2026-12-15"></a>
 
-## 二、数据集与离线查询
+<a name="二数据集与离线查询"></a>
+
+## 数据集与离线查询
 
 选版本时，先看需不需要大限和流年。只读本命可以按公历年份下载，查运限则按出生日期找对应的甲子文件。
 
@@ -247,7 +284,9 @@ unzip combined.zip
 
 <a name="start"></a>
 
-## 三、快速开始
+<a name="三快速开始"></a>
+
+## 快速开始
 
 只在本地排盘，可以直接运行仓库里的示例，无需下载数据集或配置密钥。建议使用与[持续集成](./.github/workflows/ci.yml)相同的 Node.js 22。
 
@@ -276,9 +315,11 @@ npm test
 
 <a name="engine"></a>
 
-## 四、排盘引擎
+<a name="四排盘引擎"></a>
 
-从 [`chart-entry.ts`](./lib/ziwei/chart-entry.ts) 看出生資訊怎样传给排盘引擎，再读 [`algorithm.ts`](./lib/ziwei/algorithm.ts) 里的安星过程。如果同一时刻排出了两张不同的盘，可以先核对地点、闰月和晚子时设置。
+## 排盘引擎
+
+从 [`chart-entry.ts`](./lib/ziwei/chart-entry.ts) 看出生信息怎样传给排盘引擎，再读 [`algorithm.ts`](./lib/ziwei/algorithm.ts) 里的安星过程。如果同一时刻排出了两张不同的盘，可以先核对地点、闰月和晚子时设置。
 
 | 要核对的地方 | 相关代码 |
 | --- | --- |
@@ -298,7 +339,9 @@ npm test
 
 <a name="quotes"></a>
 
-## 五、倪师《天纪·紫微斗数》原话
+<a name="五倪师天纪紫微斗数原话"></a>
+
+## 倪师《天纪·紫微斗数》原话
 
 [按讲次查原话](./docs/tianji-ziwei/)收了 14 讲和 2 段补充，共 1,848 条短引文。想找「紫微在子」，可以看[第 5 讲上](./docs/tianji-ziwei/5上.md)。想查「杀破狼」，可以看[第 13 讲上](./docs/tianji-ziwei/13上.md)。点条目旁的时间，能回到原视频的相应位置。
 
@@ -326,14 +369,18 @@ npm test
 
 <a name="六界面是一份-demo"></a>
 
-## 六、示例界面
+<a name="六示例界面"></a>
 
-[页面](./app/)和[组件](./components/)展示了怎样输入出生資訊、绘制命盘和查看各宫。也可以打开[古籍阅读器](./app/library/)检索原文。若只想在浏览器里使用，可以直接访问 [Ouranic](https://ouranic.cn/?from=gh-readme)。
+## 示例界面
+
+[页面](./app/)和[组件](./components/)展示了怎样输入出生信息、绘制命盘和查看各宫。也可以打开[古籍阅读器](./app/library/)检索原文。若只想在浏览器里使用，可以直接访问 [Ouranic](https://ouranic.cn/?from=gh-readme)。
 
 <a name="scope"></a>
 <a name="七开源边界什么不在里面"></a>
 
-## 七、开源范围
+<a name="七开源范围"></a>
+
+## 开源范围
 
 仓库提供排盘引擎、示例界面、古籍资料和课堂笔记。[发布页](https://github.com/Renhuai123/ziwei-doushu/releases)另有生成好的解读数据，可在本地查询。
 
@@ -342,15 +389,19 @@ npm test
 <a name="contribute"></a>
 <a name="八维护节奏与贡献"></a>
 
-## 八、参与校订与开发
+<a name="八参与校订与开发"></a>
+
+## 参与校订与开发
 
 - **笔记有误**　请在[待核清单](https://renhuai123.github.io/nishi-ziwei-biji/daijie/)点「补充线索」，写明听到了什么，或哪一笔看得更清楚。其他条目也可以[直接反馈](https://github.com/Renhuai123/ziwei-doushu/issues/new/choose)，附上集数和时间即可。
-- **排盘有差异**　请附能复现问题的示例、所选设置和预期结果。公开讨论时请隐去个人資訊。
+- **排盘有差异**　请附能复现问题的示例、所选设置和预期结果。公开讨论时请隐去个人信息。
 - **提交修正**　欢迎补充测试、文档或排盘依据。修改排盘规则时，请一并附上可核对的出处，详见[贡献指南](./CONTRIBUTING.md)。
 
 <a name="license"></a>
 
-## 九、协议
+<a name="九协议"></a>
+
+## 协议
 
 | 内容 | 使用说明 |
 | --- | --- |
@@ -363,7 +414,9 @@ npm test
 引用时请写明作者、版本、来源链接和相应许可。修改过内容时请注明改动。最终版的地点坐标来自 GeoNames，发布清单单列了其署名要求。
 
 
-## 十、关于与联系
+<a name="十关于与联系"></a>
+
+## 关于与联系
 
 Ouranic 的排盘示例使用 TypeScript、Next.js、Tailwind CSS 和 Framer Motion，排盘与历法计算用到了 [iztro](https://github.com/SylarLong/iztro) 和 lunar-javascript。依赖版本见 [package.json](./package.json)。
 
@@ -382,7 +435,7 @@ Ouranic 的排盘示例使用 TypeScript、Next.js、Tailwind CSS 和 Framer Mot
 <a name="上一轮更新2026-12-12"></a>
 <a name="上一轮更新2026-12-01-三家-ai-独立学习笔记"></a>
 
-- **12 月 14 日**　复核当时的 196 条疑问，确认 122 条。余下 74 条的校订见[本轮更新](#一本轮更新2026-12-15)。
+- **12 月 14 日**　复核当时的 196 条疑问，确认 122 条。余下 74 条的校订见[本轮更新](#latest)。
 - **12 月 13 日**　发布 [v6.0](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity)，收录 1900–2099 年的 516,984 张盘。
 - **12 月 12 日**　发布 [v5.0](https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050)，可按年份下载本命数据。
 - **12 月 6 日**　合并 [17 集课堂笔记](./research/nishi-video-reading-final/)，按时间并排展示三份写法。
