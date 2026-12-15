@@ -14,13 +14,15 @@
 
 ## 一、計畫背景與現狀
 
-倪海廈在《天紀》裡說「命宮在這裡」。字幕記下了這句話，那個「這裡」卻留在了黑板上。我們把原話、手勢和板書放在一起，讓讀者能跟著老師看懂這一筆，換一張盤也能自己推一遍。
+倪海廈先生在《天紀》中為後人留下了一部珍貴的紫微斗數教學實錄。他以一張張命盤闡釋古籍中言簡意深的星訣，講清星曜如何相會、宮位如何呼應，以及同樣的格局為何會有不同的判斷。
 
-《天紀》中講紫微斗數的 17 集錄影，共有 [1,604,675 幀畫面](./research/nishi-video-reading/README.md#五数字总览)。完成逐幀整理後，我們用 GPT-6.2 Astra、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 分別做筆記，再對照三份原稿，回看有分歧的片段，整理出 [26,337 條可以按時間查閱的課堂筆記](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)。
+我們希望讓更多人有機會系統地學習這門傳統學問。為此，我們將**古籍原文、課堂筆記、排盤程式碼和命盤資料**一同公開，讀者既能回到原課考證，也能親手重算。
 
-我們還公開了排盤程式碼和 [**2.362 TB 的命盤資料**](#open-data)。v3.2 引擎為 **518,400 張命盤**生成了約 **8.96 億段解讀**，涵蓋本命、十二步大限和 1 至 120 歲的流年。整套資料壓縮後約 38.58 GB，可以按六十甲子分開下載。
+我們逐格整理了 [17 集課堂錄影，共 1,604,675 幀](./research/nishi-video-reading/README.md#五数字总览)，再由 GPT-6.2 Astra、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 分別做筆記。三份原稿逐條比對，有疑問的地方回看原課，最後編成 [26,337 條附時間標記的課堂筆記](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)。
 
-紫微斗數是我們在 [Ouranic](https://ouranic.cn/?from=gh-readme-hant) 做的第一個工程。我們希望將來在網站上查「三方四正」時，既可以翻到古籍原文，也可以看倪老師在黑板上怎麼畫，再到自己的命盤上找出這四個宮位。
+按六十甲子逐一推排，v3.2 引擎為 **518,400 張命盤** 產生了約 **8.96 億段解讀**，涵蓋本命、十二步大限和 1 至 120 歲的流年。[原始資料共 **2.362 TB**](#open-data)，壓縮後約 38.58 GB，可依需要下載。
+
+紫微斗數是我們在 [Ouranic](https://ouranic.cn/?from=gh-readme-hant) 做的第一個工程。我們希望把古籍、講學與實作連在一起。譬如將來讀到「三方四正」，可以從古籍原文直接找到倪先生講解的那段錄影，再打開一張命盤，自己找出這四個宮位。
 
 **[課堂筆記](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)** · [圖集](#gallery) · [下載資料](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) · [本地運行](#start) · [本輪更新](#latest)
 
@@ -62,6 +64,8 @@
 <p align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块"><img src="./docs/final-showcase/final-rows.png" alt="P01 第 17 段，三份筆記逐行比較。藍框為選用的原稿，紫框為重新核寫的條目。" width="720"></a></p>
 
 上圖是 [P01 第 17 段](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块)的校訂示例。**藍框**是選用的原稿，**紫框**是複核後的新寫法。在 [JSON](./research/nishi-video-reading-final/数据/) 裡，按「集、塊、說法編號」就能查到對應條目。[查看校訂步驟](./research/nishi-video-reading-final/README.md#三怎么做出来的)
+
+同一格局，換了宮位，為什麼判斷會不同？[P11 第 6 段](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P11.html#块6-说法18)裡，倪先生把命宮和遷移宮對調，重新講了一遍該怎樣看本地與外地。讀這段課時，可以先看前一條記錄裡的手勢，再讀後面的解釋。
 
 <a name="chart-example"></a>
 

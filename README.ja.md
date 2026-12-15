@@ -14,13 +14,13 @@
 
 ## 1. プロジェクトの背景と目的
 
-倪海厦先生は『天紀』の講義で「命宮はここ」と言います。言葉は字幕に残りますが、「ここ」が指す場所は黒板にあります。その場所を確かめたあと、別の命盤でも自分でたどれるようにしたいと考えました。
+倪海厦先生の『天紀』は、中国の伝統的な命理学がどのように教えられたかを伝える貴重な映像記録です。紫微斗数の古典に数語で記された教えを、先生は何枚もの命盤を並べて解き明かしました。同じ格局でも、宮が変わると判断が変わる。その理由を実例からたどれます。**古典を読み、推論の道筋を自分でたどり、先人の研究をさらに発展させられるように、私たちはこのプロジェクトを公開しました。**
 
-[全17回、1,604,675フレーム](./research/nishi-video-reading/README.md#五数字总览)を整理し、**GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash** がそれぞれ独立してノートを作成しました。3種類のノートを映像と照合し、[時刻から検索できる26,337件の記録](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)にまとめました。
+[全17回、1,604,675フレーム](./research/nishi-video-reading/README.md#五数字总览)の映像を整理しました。GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash がそれぞれ独立して作成したノートを照合し、映像に戻って確かめながら、[時刻から検索できる26,337件の記録](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)にまとめました。
 
-命盤を作るコードと [**圧縮前2.362 TBのデータ**](#open-data)も公開しています。**518,400通りの命盤**について、本命から120歳まで合計 **896,313,600件の解説**を収録しました。全体を圧縮すると約38.58 GBになり、必要なファイルだけを入手できます。
+命盤を作るコードと [**圧縮前2.362 TBのデータ**](#open-data)も公開しています。**518,400通りの命盤**について、v3.2 が生成した本命、12期の大限、1歳から120歳までの流年の解説を計 **896,313,600件**収録しました。全体を圧縮すると約38.58 GBになり、必要なファイルだけを入手できます。
 
-紫微斗数は [Ouranic](https://ouranic.ai/?from=gh-readme-ja) で取り組む最初のプロジェクトです。今後は古典、講義、実際に使える道具を結びつけたいと考えています。例えば「三方四正」を古典で読み、先生が黒板に線を引く様子を見て、自分の命盤でも四つの宮を探せるようにすることです。
+紫微斗数は [Ouranic](https://ouranic.ai/?from=gh-readme-ja) で取り組む最初のプロジェクトです。古典と講義、そして実践をつなぐことを目指しています。例えば「三方四正」を古典で読んだら、先生が黒板に線を引く場面を開き、別の命盤でも四つの宮を探せるようにしたいと考えています。
 
 [講義ノート](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) · [図集](#gallery) · [データの入手](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) · [ローカルで実行](#start) · [今回の更新](#latest)
 
@@ -62,6 +62,8 @@
 <p align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块"><img src="./docs/final-showcase/final-rows.png" alt="P01の比較表。青枠が採用した記述、紫枠が書き直した箇所。" width="720"></a></p>
 
 [P01 の第17区間](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块)の例です。**青枠**は採用した記述、**紫枠**は再確認後に書き直した記述です。回、区間、項目の番号で [JSON](./research/nishi-video-reading-final/数据/) も検索できます。[校訂の手順](./research/nishi-video-reading-final/README.md#三怎么做出来的)
+
+同じ格局なのに、宮が入れ替わると読み方が変わるのはなぜでしょうか。[P11の第6区間](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P11.html#块6-说法18)では、命宮と遷移宮を入れ替え、地元と他郷の見方を説明します。直前の記録から指先の動きも追えます。
 
 <a name="chart-example"></a>
 

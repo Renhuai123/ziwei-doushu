@@ -14,13 +14,15 @@
 
 ## 一、项目背景与现状
 
-倪海厦在《天纪》里说「命宫在这里」。字幕记下了这句话，那个「这里」却留在了黑板上。我们把原话、手势和板书放在一起，让读者能跟着老师看懂这一笔，换一张盘也能自己推一遍。
+倪海厦先生在《天纪》中为后人留下了一部珍贵的紫微斗数教学实录。他以一张张命盘阐释古籍中言简意深的星诀，讲清星曜如何相会、宫位如何呼应，以及同样的格局为何会有不同的判断。
 
-《天纪》中讲紫微斗数的 17 集录像，共有 [1,604,675 帧画面](./research/nishi-video-reading/README.md#五数字总览)。完成逐帧整理后，我们用 GPT-6.2 Astra、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 分别做笔记，再对照三份原稿，回看有分歧的片段，整理出 [26,337 条可以按时间查阅的课堂笔记](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)。
+我们希望让更多人有机会系统地学习这门传统学问。为此，我们将**古籍原文、课堂笔记、排盘代码和命盘数据**一同公开，读者既能回到原课考证，也能亲手复算。
 
-我们还公开了排盘代码和 [**2.362 TB 的命盘数据**](#open-data)。v3.2 引擎为 **518,400 张命盘**生成了约 **8.96 亿段解读**，涵盖本命、十二步大限和 1 至 120 岁的流年。整套数据压缩后约 38.58 GB，可以按六十甲子分开下载。
+我们逐帧整理了 [17 集课堂录像，共 1,604,675 帧](./research/nishi-video-reading/README.md#五数字总览)，再由 GPT-6.2 Astra、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 分别做笔记。三份原稿逐条比对，有疑问的地方回看原课，最终编成 [26,337 条带时间标记的课堂笔记](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)。
 
-紫微斗数是我们在 [Ouranic](https://ouranic.cn/?from=gh-readme) 做的第一个工程。我们希望将来在网站上查「三方四正」时，既可以翻到古籍原文，也可以看倪老师在黑板上怎么画，再到自己的命盘上找出这四个宫位。
+按六十甲子逐一推排，v3.2 引擎为 **518,400 张命盘** 生成了约 **8.96 亿段解读**，涵盖本命、十二步大限和 1 至 120 岁的流年。[原始数据共 **2.362 TB**](#open-data)，压缩后约 38.58 GB，可按需下载。
+
+紫微斗数是我们在 [Ouranic](https://ouranic.cn/?from=gh-readme) 做的第一个工程。我们希望把古籍、讲学与实践连在一起。比如将来读到「三方四正」，可以从古籍原文直接找到倪先生讲解的那段录像，再打开一张命盘，自己找出这四个宫位。
 
 **[课堂笔记](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/)** · [图集](#gallery) · [下载数据](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) · [本地运行](#start) · [本轮更新](#latest)
 
@@ -62,6 +64,8 @@
 <p align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块"><img src="./docs/final-showcase/final-rows.png" alt="P01 第 17 段，三份笔记逐行比较。蓝框为选用的原稿，紫框为重新核写的条目。" width="720"></a></p>
 
 上图是 [P01 第 17 段](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块)的校订示例。**蓝框**是选用的原稿，**紫框**是复核后的新写法。在 [JSON](./research/nishi-video-reading-final/数据/) 里，按「集、块、说法编号」就能查到对应条目。[查看校订步骤](./research/nishi-video-reading-final/README.md#三怎么做出来的)
+
+同一格局，换了宫位，为什么判断会不同？[P11 第 6 段](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P11.html#块6-说法18)里，倪先生把命宫和迁移宫对调，重新讲了一遍该怎样看本地与外地。读这段课时，可以先看前一条记录里的手势，再读后面的解释。
 
 <a name="chart-example"></a>
 

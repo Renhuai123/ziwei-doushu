@@ -14,13 +14,13 @@
 
 ## 1. Background and purpose
 
-In his *Tian Ji* lectures, Ni Haixia points to the board and says, “The Life Palace is here.” The transcript captures his words. The board tells us where “here” is. We want readers to see what he meant and try the same step on a different chart.
+Ni Haixia’s *Tian Ji* lectures preserve a valuable record of how traditional Chinese astrology was taught. Classical texts often express a rule in a few words. By placing charts side by side, Ni shows how a change in the palaces can lead to a different reading of the same pattern. **We started this open-source project so that readers can study the texts, follow the reasoning and build on the work.**
 
-We processed [1,604,675 frames from 17 episodes](./research/nishi-video-reading/README.md#五数字总览). **GPT-6.2 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash** each took notes independently. Comparing the three drafts with the recordings gave us [26,337 entries indexed by time](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/).
+We processed [1,604,675 frames across 17 episodes](./research/nishi-video-reading/README.md#五数字总览). GPT-6.2 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash took notes independently. We compared the drafts and revisited the recordings to compile [26,337 time-coded entries](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/).
 
-We also published the charting engine and [**2.362 TB of raw data**](#open-data). The dataset covers **518,400 chart combinations** and **896,313,600 generated readings**, from natal charts through age 120. The full download is 38.58 GB compressed, with individual files available separately.
+We also published the charting engine and [**2.362 TB of raw data**](#open-data). Across **518,400 charts**, the v3.2 engine generated **896,313,600 passages** covering natal charts, twelve ten-year periods and annual readings through age 120. The full download is 38.58 GB compressed. Individual files are available separately.
 
-Zi Wei Dou Shu is our first project at [Ouranic](https://ouranic.ai/?from=gh-readme-en). We want to bring classical texts, lectures and practical tools together. A reader studying the four related palaces could open a passage in a classic, watch Ni draw the connections and trace them on a personal chart.
+Zi Wei Dou Shu is our first project at [Ouranic](https://ouranic.ai/?from=gh-readme-en). We want to bring classical texts, lectures and practical tools together. A reader studying the four related palaces could go from a passage in a book to the moment Ni draws the connections, then trace them on another chart.
 
 [Lecture notes](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/) · [Gallery](#gallery) · [Download data](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition) · [Run locally](#start) · [Latest update](#latest)
 
@@ -62,6 +62,8 @@ All three sketches connect the same palaces. The [recording leaves one detail op
 <p align="center"><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块"><img src="./docs/final-showcase/final-rows.png" alt="A comparison of three notes in P01. Blue marks a selected draft and purple marks a rewrite." width="720"></a></p>
 
 In this [P01 example](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html#第17块), **blue** marks a selected draft and **purple** marks a rewrite. You can find each entry in the [JSON files](./research/nishi-video-reading-final/数据/) by episode, section and entry number. [Review method](./research/nishi-video-reading-final/README.md#三怎么做出来的)
+
+How can the same pattern lead to a different reading? In [P11, section 6](https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P11.html#块6-说法18), Ni swaps the Life and Travel palaces to compare staying at home with moving away. The preceding entry describes where he points.
 
 <a name="chart-example"></a>
 
