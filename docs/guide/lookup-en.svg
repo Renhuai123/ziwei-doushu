@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="455" viewBox="0 0 780 455" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<title id="title">Finding one chart by date</title>
+<desc id="description">An indexed lookup for Shanghai, including the exact chart identifier and file.</desc>
+<rect x="0" y="0" width="780" height="455" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
+<text x="32" y="49" fill="#172e39" font-size="31" font-weight="700" text-anchor="start">Finding one chart by date</text>
+<text x="32" y="89" fill="#526773" font-size="23" font-weight="550" text-anchor="start">Shanghai  ·  4 Jul 1985  ·  20:10  ·  Male</text>
+<path d="M32 114 L748 114" fill="none" stroke="#b9ccc9" stroke-width="1"/>
+<text x="145" y="154" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Solar time</text>
+<text x="145" y="196" fill="#006d62" font-size="31" font-weight="700" text-anchor="middle">20:11:57</text>
+<path d="M249 177 L282 177" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M274 170l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="390" y="154" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Hour</text>
+<text x="390" y="196" fill="#006d62" font-size="31" font-weight="700" text-anchor="middle">Xu</text>
+<path d="M494 177 L527 177" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M519 170l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="635" y="154" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Day key</text>
+<text x="635" y="196" fill="#006d62" font-size="31" font-weight="700" text-anchor="middle">01-05-17</text>
+<rect x="28" y="231" width="724" height="125" rx="10" fill="#172e39" stroke="none" stroke-width="1"/>
+<text x="106" y="270" fill="#cbdddb" font-size="22" font-weight="500" text-anchor="middle">Cycle</text>
+<text x="106" y="326" fill="#f3b66c" font-size="39" font-weight="680" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">01</text>
+<text x="174" y="321" fill="#9bb7b2" font-size="24" font-weight="500" text-anchor="middle">–</text>
+<text x="242" y="270" fill="#cbdddb" font-size="22" font-weight="500" text-anchor="middle">Month</text>
+<text x="242" y="326" fill="#ffffff" font-size="39" font-weight="680" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">05</text>
+<text x="312" y="321" fill="#9bb7b2" font-size="24" font-weight="500" text-anchor="middle">–</text>
+<text x="382" y="270" fill="#cbdddb" font-size="22" font-weight="500" text-anchor="middle">Day</text>
+<text x="382" y="326" fill="#ffffff" font-size="39" font-weight="680" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">17</text>
+<text x="453" y="321" fill="#9bb7b2" font-size="24" font-weight="500" text-anchor="middle">–</text>
+<text x="525" y="270" fill="#cbdddb" font-size="22" font-weight="500" text-anchor="middle">Hour</text>
+<text x="525" y="326" fill="#ffffff" font-size="39" font-weight="680" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">10</text>
+<text x="597" y="321" fill="#9bb7b2" font-size="24" font-weight="500" text-anchor="middle">–</text>
+<text x="670" y="270" fill="#cbdddb" font-size="22" font-weight="500" text-anchor="middle">Sex</text>
+<text x="670" y="326" fill="#ffffff" font-size="39" font-weight="680" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">male</text>
+<path d="M106 356 L106 394" fill="none" stroke="#a44724" stroke-width="2.4"/>
+<path d="M99 386l7 8 7-8" stroke="#a44724" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="136" y="420" fill="#a44724" font-size="30" font-weight="650" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">jiazi-01-yichou.jsonl.zst</text>
+</svg>

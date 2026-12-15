@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="433" viewBox="0 0 780 433" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<title id="title">同一个钟点，两种排盘结果</title>
+<desc id="description">校正真太阳时后，比较两个地点与 23 时换日界线的关系。</desc>
+<rect x="0" y="0" width="780" height="433" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
+<text x="32" y="50" fill="#172e39" font-size="31" font-weight="700" text-anchor="start">同一个钟点，两种排盘结果</text>
+<text x="32" y="90" fill="#526773" font-size="23" font-weight="550" text-anchor="start">2000 年 1 月 31 日　23:30　·　东八区　·　男</text>
+<rect x="51" y="157" width="452" height="43" rx="5" fill="#cce7dc" stroke="none" stroke-width="1"/>
+<rect x="503.0" y="157" width="226" height="43" rx="5" fill="#f3d6c1" stroke="none" stroke-width="1"/>
+<text x="364" y="187" fill="#006d62" font-size="23" font-weight="650" text-anchor="middle">亥时</text>
+<text x="652" y="187" fill="#a44724" font-size="23" font-weight="650" text-anchor="middle">子时</text>
+<path d="M51 148 L51 207" fill="none" stroke="#b9ccc9" stroke-width="2"/>
+<text x="51" y="138" fill="#526773" font-size="21" font-weight="450" text-anchor="middle">21:00</text>
+<path d="M277 148 L277 207" fill="none" stroke="#b9ccc9" stroke-width="2"/>
+<text x="277" y="138" fill="#526773" font-size="21" font-weight="450" text-anchor="middle">22:00</text>
+<path d="M503 148 L503 207" fill="none" stroke="#172e39" stroke-width="2"/>
+<text x="503" y="138" fill="#172e39" font-size="21" font-weight="700" text-anchor="middle">23:00</text>
+<path d="M729 148 L729 207" fill="none" stroke="#b9ccc9" stroke-width="2"/>
+<text x="729" y="138" fill="#526773" font-size="21" font-weight="450" text-anchor="middle">00:00</text>
+<circle cx="265.4" cy="178" r="11" fill="#ffffff"/>
+<circle cx="265.4" cy="178" r="8" fill="#006d62"/>
+<path d="M265.4 190 L265.4 227" fill="none" stroke="#006d62" stroke-width="2.5"/>
+<text x="222" y="262" fill="#006d62" font-size="22" font-weight="650" text-anchor="middle">东经 100°</text>
+<text x="222" y="312" fill="#006d62" font-size="40" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">21:56:56</text>
+<text x="222" y="358" fill="#172e39" font-size="28" font-weight="650" text-anchor="middle">1 月 31 日 · 亥时</text>
+<text x="222" y="397" fill="#526773" font-size="23" font-weight="500" text-anchor="middle">命宫在寅</text>
+<circle cx="566.8" cy="178" r="11" fill="#ffffff"/>
+<circle cx="566.8" cy="178" r="8" fill="#a44724"/>
+<path d="M566.8 190 L566.8 227" fill="none" stroke="#a44724" stroke-width="2.5"/>
+<text x="563" y="262" fill="#a44724" font-size="22" font-weight="650" text-anchor="middle">东经 120°</text>
+<text x="563" y="312" fill="#a44724" font-size="40" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">23:16:56</text>
+<text x="563" y="358" fill="#172e39" font-size="28" font-weight="650" text-anchor="middle">2 月 1 日 · 子时</text>
+<text x="563" y="397" fill="#526773" font-size="23" font-weight="500" text-anchor="middle">命宫在丑</text>
+<path d="M390 252 L390 396" fill="none" stroke="#b9ccc9" stroke-width="1"/>
+</svg>

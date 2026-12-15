@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="831" viewBox="0 0 780 831" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<title id="title">紫微斗數 · 開源工程</title>
+<desc id="description">《天紀》課堂筆記、排盤和公開數據集。</desc>
+<rect x="0" y="0" width="780" height="831" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="780" height="173" rx="12" fill="#172e39" stroke="none" stroke-width="1"/>
+<rect x="0" y="145" width="780" height="28" rx="0" fill="#172e39" stroke="none" stroke-width="1"/>
+<text x="34" y="47" fill="#bce2db" font-size="22" font-weight="550" text-anchor="start">倪海廈《天紀》</text>
+<text x="34" y="107" fill="#ffffff" font-size="43" font-weight="710" text-anchor="start">紫微斗數 · 開源工程</text>
+<text x="34" y="148" fill="#dcefed" font-size="22" font-weight="480" text-anchor="start">課堂筆記　 /　 排盤引擎　 /　 解讀數據集</text>
+<path d="M600 19 L600 151" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M600 19 L732 19" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M633 19 L633 151" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M600 52 L732 52" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M666 19 L666 52" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M600 85 L633 85" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M666 118 L666 151" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M699 85 L732 85" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M699 19 L699 151" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M600 118 L732 118" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M732 19 L732 151" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M600 151 L732 151" fill="none" stroke="#799597" stroke-width="1.3"/>
+<path d="M616.5 35.5 L715.5 68.5" fill="none" stroke="#7ae3c9" stroke-width="2.5"/>
+<path d="M715.5 68.5 L649.5 134.5" fill="none" stroke="#7ae3c9" stroke-width="2.5"/>
+<path d="M649.5 134.5 L616.5 35.5" fill="none" stroke="#7ae3c9" stroke-width="2.5"/>
+<path d="M616.5 35.5 L715.5 134.5" fill="none" stroke="#f3b66c" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="616.5" cy="35.5" r="5" fill="#98ebd8"/>
+<circle cx="715.5" cy="68.5" r="5" fill="#98ebd8"/>
+<circle cx="649.5" cy="134.5" r="5" fill="#98ebd8"/>
+<circle cx="715.5" cy="134.5" r="5" fill="#f3b66c"/>
+<text x="36" y="221" fill="#006d62" font-size="27" font-weight="700" text-anchor="start">課堂校讀</text>
+<text x="744" y="219" fill="#526773" font-size="22" font-weight="490" text-anchor="end">17 集　·　613 段</text>
+<text x="139" y="291" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">1,604,675</text>
+<text x="139" y="334" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">錄像幀數</text>
+<path d="M261 263 L261 337" fill="none" stroke="#c9d6d4" stroke-width="1"/>
+<text x="383" y="291" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">23,282</text>
+<text x="383" y="334" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">字幕句數</text>
+<path d="M505 263 L505 337" fill="none" stroke="#c9d6d4" stroke-width="1"/>
+<text x="629" y="291" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">26,337</text>
+<text x="629" y="334" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">課堂記錄</text>
+<text x="139" y="561" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">518,400</text>
+<text x="139" y="604" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">命盤</text>
+<path d="M261 533 L261 607" fill="none" stroke="#c9d6d4" stroke-width="1"/>
+<text x="383" y="561" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">1,729</text>
+<text x="383" y="604" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">每張解讀段數</text>
+<path d="M505 533 L505 607" fill="none" stroke="#c9d6d4" stroke-width="1"/>
+<text x="629" y="561" fill="#172e39" font-size="34" font-weight="730" text-anchor="middle">896,313,600</text>
+<text x="629" y="604" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">解讀總段數</text>
+<path d="M35 361 L745 361" fill="none" stroke="#b9ccc9" stroke-width="1"/>
+<text x="390" y="402" fill="#006d62" font-size="22" font-weight="600" text-anchor="middle">GPT-6.2 Astra    ·    Kimi K3.1 Pro    ·    DeepSeek V4.1 Flash</text>
+<text x="390" y="438" fill="#526773" font-size="21" font-weight="500" text-anchor="middle">三家獨立記錄　·　51 份筆記　·　3,121 張重繪圖</text>
+<path d="M35 463 L745 463" fill="none" stroke="#b9ccc9" stroke-width="1"/>
+<text x="36" y="507" fill="#006d62" font-size="27" font-weight="700" text-anchor="start">命盤數據集</text>
+<text x="744" y="505" fill="#526773" font-size="22" font-weight="550" text-anchor="end">Ouranic v3.2</text>
+<rect x="34" y="638" width="712" height="110" rx="10" fill="#e2f1eb" stroke="none" stroke-width="1"/>
+<text x="212" y="688" fill="#006d62" font-size="37" font-weight="720" text-anchor="middle">2.362 TB</text>
+<text x="565" y="688" fill="#006d62" font-size="37" font-weight="720" text-anchor="middle">38.58 GB</text>
+<text x="212" y="724" fill="#172e39" font-size="21" font-weight="500" text-anchor="middle">原始數據</text>
+<text x="565" y="724" fill="#172e39" font-size="21" font-weight="500" text-anchor="middle">壓縮後</text>
+<path d="M358 687 L422 687" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M414 680l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="35" y="799" fill="#172e39" font-size="24" font-weight="650" text-anchor="start">ouranic.cn</text>
+<text x="745" y="799" fill="#526773" font-size="20" font-weight="520" text-anchor="end">github.com/Renhuai123/ziwei-doushu</text>
+</svg>

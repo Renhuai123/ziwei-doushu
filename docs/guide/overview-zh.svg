@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="346" viewBox="0 0 780 346" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<title id="title">从哪里开始，能查到什么</title>
+<desc id="description">从录像查原话，按出生时间排盘，用索引查解读。</desc>
+<rect x="0" y="0" width="780" height="346" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="780" height="58" rx="12" fill="#172e39" stroke="none" stroke-width="1"/>
+<rect x="0" y="37" width="780" height="21" rx="0" fill="#172e39" stroke="none" stroke-width="1"/>
+<text x="89" y="38" fill="#e8f6f2" font-size="23" font-weight="650" text-anchor="start">材料</text>
+<text x="333" y="38" fill="#e8f6f2" font-size="23" font-weight="650" text-anchor="start">方法</text>
+<text x="571" y="38" fill="#e8f6f2" font-size="23" font-weight="650" text-anchor="start">成果</text>
+<rect x="22" y="90" width="46" height="32" rx="5" fill="#ffffff" stroke="#006d62" stroke-width="2.5"/>
+<path d="M40 99l13 7-13 7z" stroke="#006d62" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="#006d62"/>
+<path d="M28 129 L62 129" fill="none" stroke="#006d62" stroke-width="2.5"/>
+<text x="89" y="102" fill="#172e39" font-size="26" font-weight="700" text-anchor="start">课堂录像</text>
+<text x="89" y="132" fill="#526773" font-size="21" font-weight="450" text-anchor="start">17 集</text>
+<text x="333" y="102" fill="#172e39" font-size="26" font-weight="700" text-anchor="start">分段对读</text>
+<text x="333" y="132" fill="#526773" font-size="21" font-weight="450" text-anchor="start">613 段</text>
+<text x="571" y="102" fill="#006d62" font-size="26" font-weight="700" text-anchor="start">校订笔记</text>
+<text x="571" y="132" fill="#526773" font-size="21" font-weight="450" text-anchor="start">26,337 条</text>
+<path d="M274 107 L304 107" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M296 100l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M518 107 L548 107" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M540 100l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M23 153 L755 153" fill="none" stroke="#b9ccc9" stroke-width="1"/>
+<rect x="24" y="180" width="42" height="42" rx="1" fill="#e2f1eb" stroke="#006d62" stroke-width="2"/>
+<path d="M34 180 L34 222" fill="none" stroke="#006d62" stroke-width="2"/>
+<path d="M24 190 L66 190" fill="none" stroke="#006d62" stroke-width="2"/>
+<path d="M56 180 L56 222" fill="none" stroke="#006d62" stroke-width="2"/>
+<path d="M24 212 L66 212" fill="none" stroke="#006d62" stroke-width="2"/>
+<path d="M45 180 L45 190" fill="none" stroke="#006d62" stroke-width="2"/>
+<path d="M24 201 L34 201" fill="none" stroke="#006d62" stroke-width="2"/>
+<path d="M45 212 L45 222" fill="none" stroke="#006d62" stroke-width="2"/>
+<path d="M56 201 L66 201" fill="none" stroke="#006d62" stroke-width="2"/>
+<rect x="25" y="213" width="8" height="8" rx="0" fill="#a44724" stroke="none" stroke-width="1"/>
+<text x="89" y="196" fill="#172e39" font-size="26" font-weight="700" text-anchor="start">出生信息</text>
+<text x="89" y="226" fill="#526773" font-size="21" font-weight="450" text-anchor="start">日期、时间、地点</text>
+<text x="333" y="196" fill="#172e39" font-size="26" font-weight="700" text-anchor="start">校时与安星</text>
+<text x="333" y="226" fill="#526773" font-size="21" font-weight="450" text-anchor="start">真太阳时与历法</text>
+<text x="571" y="196" fill="#006d62" font-size="26" font-weight="700" text-anchor="start">十二宫命盘</text>
+<text x="571" y="226" fill="#526773" font-size="21" font-weight="450" text-anchor="start">星曜与四化</text>
+<path d="M274 201 L304 201" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M296 194l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M518 201 L548 201" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M540 194l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M23 247 L755 247" fill="none" stroke="#b9ccc9" stroke-width="1"/>
+<rect x="24" y="276" width="42" height="37" rx="3" fill="#ffffff" stroke="#006d62" stroke-width="2"/>
+<circle cx="32" cy="285" r="2.1" fill="#006d62"/>
+<path d="M39 285 L59 285" fill="none" stroke="#006d62" stroke-width="2"/>
+<circle cx="32" cy="295" r="2.1" fill="#006d62"/>
+<path d="M39 295 L59 295" fill="none" stroke="#006d62" stroke-width="2"/>
+<circle cx="32" cy="305" r="2.1" fill="#006d62"/>
+<path d="M39 305 L59 305" fill="none" stroke="#006d62" stroke-width="2"/>
+<text x="89" y="290" fill="#172e39" font-size="26" font-weight="700" text-anchor="start">公历日期</text>
+<text x="89" y="320" fill="#526773" font-size="21" font-weight="450" text-anchor="start">2,488,070 日</text>
+<text x="333" y="290" fill="#172e39" font-size="26" font-weight="700" text-anchor="start">按编号检索</text>
+<text x="333" y="320" fill="#526773" font-size="21" font-weight="450" text-anchor="start">60 个甲子文件</text>
+<text x="571" y="290" fill="#006d62" font-size="26" font-weight="700" text-anchor="start">命盘解读</text>
+<text x="571" y="320" fill="#526773" font-size="21" font-weight="450" text-anchor="start">518,400 张盘</text>
+<path d="M274 295 L304 295" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M296 288l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M518 295 L548 295" fill="none" stroke="#006d62" stroke-width="2.4"/>
+<path d="M540 288l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</svg>
