@@ -79,7 +79,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-zh-Hant-dark.svg"><img src="./docs/guide/solar-zh-Hant.svg" alt="東經 100° 為 21:56:56，仍為當日亥時。東經 120° 為 23:16:56，按次日子時排盤。" width="600"></picture></p>
 
-**再看東經 120° 的這張盤。** [排盤入口](./lib/ziwei/chart-entry.ts)把校正後的日期和時辰交給[排盤引擎](./lib/ziwei/algorithm.ts)。下圖只列十四主星。先看底排深綠色的丑宮，命宮主星是天機。沿三角形看過去，巳宮有巨門，酉宮有天同。再看對面的未宮，主星是天梁。
+**再看東經 120° 的這張盤。** [排盤入口](./lib/ziwei/chart-entry.ts)把校正後的日期和時辰交給[排盤引擎](./lib/ziwei/algorithm.ts)。下圖只列十四主星。先看底排綠色的丑宮，命宮主星是天機。沿三角形看過去，巳宮有巨門，酉宮有天同。再看對面的未宮，主星是天梁。
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-zh-Hant-dark.svg"><img src="./docs/guide/chart-zh-Hant.svg" alt="命宮在丑，主星天機。巳為官祿宮，酉為財帛宮，未為遷移宮。" width="600"></picture></p>
 

@@ -77,7 +77,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-ja-dark.svg"><img src="./docs/guide/solar-ja.svg" alt="東経100度では21:56:56で当日の亥の刻、120度では23:16:56で翌日の子の刻。" width="600"></picture></p>
 
-**東経120度の命盤をたどります。** [入力処理](./lib/ziwei/chart-entry.ts)で補正した日付と時支を[命盤の計算部分](./lib/ziwei/algorithm.ts)に渡します。図には十四主星だけを載せました。下の濃い緑色が命宮の丑で、天機が入ります。次に巳の巨門、酉の天同、最後に向かいの未の天梁を確認します。
+**東経120度の命盤をたどります。** [入力処理](./lib/ziwei/chart-entry.ts)で補正した日付と時支を[命盤の計算部分](./lib/ziwei/algorithm.ts)に渡します。図には十四主星だけを載せました。下の緑色が命宮の丑で、天機が入ります。次に巳の巨門、酉の天同、最後に向かいの未の天梁を確認します。
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-ja-dark.svg"><img src="./docs/guide/chart-ja.svg" alt="命宮は丑で主星は天機。官禄宮は巳、財帛宮は酉、遷移宮は未。" width="600"></picture></p>
 

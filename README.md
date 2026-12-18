@@ -79,7 +79,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-zh-dark.svg"><img src="./docs/guide/solar-zh.svg" alt="东经 100° 为 21:56:56，仍为当日亥时。东经 120° 为 23:16:56，按次日子时排盘。" width="600"></picture></p>
 
-**再看东经 120° 的这张盘。** [排盘入口](./lib/ziwei/chart-entry.ts)把校正后的日期和时辰交给[排盘引擎](./lib/ziwei/algorithm.ts)。下图只列十四主星。先看底排深绿色的丑宫，命宫主星是天机。沿三角形看过去，巳宫有巨门，酉宫有天同。再看对面的未宫，主星是天梁。
+**再看东经 120° 的这张盘。** [排盘入口](./lib/ziwei/chart-entry.ts)把校正后的日期和时辰交给[排盘引擎](./lib/ziwei/algorithm.ts)。下图只列十四主星。先看底排绿色的丑宫，命宫主星是天机。沿三角形看过去，巳宫有巨门，酉宫有天同。再看对面的未宫，主星是天梁。
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-zh-dark.svg"><img src="./docs/guide/chart-zh.svg" alt="命宫在丑，主星天机。巳为官禄宫，酉为财帛宫，未为迁移宫。" width="600"></picture></p>
 

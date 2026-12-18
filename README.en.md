@@ -77,7 +77,7 @@ Those 20 degrees of longitude account for 80 minutes. The equation of time adds 
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-en-dark.svg"><img src="./docs/guide/solar-en.svg" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="600"></picture></p>
 
-**Follow the 120° E example.** The [chart entry point](./lib/ziwei/chart-entry.ts) passes the adjusted date and hour branch to the [engine](./lib/ziwei/algorithm.ts). The diagram shows only the 14 major stars. Start at Chou, the dark green Life Palace with Tianji. Find Jumen in Si, Tiantong in You and Tianliang opposite in Wei.
+**Follow the 120° E example.** The [chart entry point](./lib/ziwei/chart-entry.ts) passes the adjusted date and hour branch to the [engine](./lib/ziwei/algorithm.ts). The diagram shows only the 14 major stars. Start at Chou, the green Life Palace with Tianji. Find Jumen in Si, Tiantong in You and Tianliang opposite in Wei.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-en-dark.svg"><img src="./docs/guide/chart-en.svg" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="600"></picture></p>
 
