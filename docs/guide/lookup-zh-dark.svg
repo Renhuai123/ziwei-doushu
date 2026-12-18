@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="194" viewBox="0 0 600 194" role="img" lang="zh-Hans" xml:lang="zh-Hans" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">
+<title>从一个日期找到一张盘</title>
+<desc>上海示例的日期索引、命盘编号和文件名。</desc>
+<text x="0" y="14" font-size="12.5" fill="#9198a1">上海 · 1985 年 7 月 4 日 20:10 · 男</text>
+<text x="0" y="40" font-size="12" fill="#9198a1">真太阳时</text>
+<text x="0" y="61" font-size="17" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">20:11:57</text>
+<path d="M92.4 55h26m-5 -4l5 4l-5 4" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134.4" y="40" font-size="12" fill="#9198a1">时辰</text>
+<text x="134.4" y="61" font-size="17" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">戌时</text>
+<path d="M186.1 55h26m-5 -4l5 4l-5 4" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="228.1" y="40" font-size="12" fill="#9198a1">日期编号</text>
+<text x="228.1" y="61" font-size="17" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">01-05-17</text>
+<path d="M0 82.5h600" stroke="#3d444d"/>
+<text x="60" y="108" font-size="12" fill="#9198a1" text-anchor="middle">甲子序号</text>
+<text x="60" y="142" font-size="27" font-weight="700" fill="#4cc2ae" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">01</text>
+<text x="180" y="108" font-size="12" fill="#9198a1" text-anchor="middle">月</text>
+<text x="180" y="142" font-size="27" font-weight="700" fill="#f0f6fc" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">05</text>
+<text x="120" y="140" font-size="20" fill="#9198a1" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">-</text>
+<text x="300" y="108" font-size="12" fill="#9198a1" text-anchor="middle">日</text>
+<text x="300" y="142" font-size="27" font-weight="700" fill="#f0f6fc" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">17</text>
+<text x="240" y="140" font-size="20" fill="#9198a1" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">-</text>
+<text x="420" y="108" font-size="12" fill="#9198a1" text-anchor="middle">时辰</text>
+<text x="420" y="142" font-size="27" font-weight="700" fill="#f0f6fc" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">10</text>
+<text x="360" y="140" font-size="20" fill="#9198a1" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">-</text>
+<text x="540" y="108" font-size="12" fill="#9198a1" text-anchor="middle">性别</text>
+<text x="540" y="142" font-size="27" font-weight="700" fill="#f0f6fc" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">male</text>
+<text x="480" y="140" font-size="20" fill="#9198a1" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">-</text>
+<path d="M42 153h36" stroke="#4cc2ae" stroke-width="2"/>
+<path d="M60 154v21.5h12" fill="none" stroke="#4cc2ae"/>
+<text font-size="13.5" x="78" y="180" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"><tspan fill="#9198a1">jiazi-</tspan><tspan font-weight="700" fill="#4cc2ae">01</tspan><tspan fill="#9198a1">-yichou.jsonl.zst</tspan></text>
+</svg>

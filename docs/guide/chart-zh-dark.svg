@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="339" viewBox="0 0 600 339" role="img" lang="zh-Hans" xml:lang="zh-Hans" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">
+<title>十二宫与十四主星</title>
+<desc>以命宫丑为起点，标出三合的巳、酉和对宫未。</desc>
+<rect x="0.5" y="1.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="150.25" y="1.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="300" y="1.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="449.75" y="1.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="0.5" y="85.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="449.75" y="85.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="0.5" y="169.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="449.75" y="169.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="0.5" y="253.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="150.25" y="253.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="300" y="253.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<rect x="449.75" y="253.5" width="149.75" height="84" fill="none" stroke="#3d444d"/>
+<path d="M225.12 253.5L150.25 85.5L449.75 127.5Z" fill="#4cc2ae" fill-opacity="0.06" stroke="#4cc2ae" stroke-linejoin="round"/>
+<path d="M225.12 253.5L374.88 85.5" stroke="#e59a6f" stroke-dasharray="4 4"/>
+<rect x="0.5" y="1.5" width="149.75" height="84" fill="#4cc2ae" fill-opacity="0.05" stroke="#4cc2ae" stroke-width="1"/>
+<text x="12.5" y="26.5" font-size="12.5" fill="#4cc2ae">巳 · 官禄</text>
+<text x="12.5" y="50.5" font-size="17" font-weight="600" fill="#4cc2ae">巨门</text>
+<text x="12.5" y="72.5" font-size="12" font-weight="600" fill="#4cc2ae">三合</text>
+<text x="162.25" y="26.5" font-size="12.5" fill="#9198a1">午 · 仆役</text>
+<text x="162.25" y="50.5" font-size="17" fill="#f0f6fc">廉贞</text>
+<text x="162.25" y="72.5" font-size="17" fill="#f0f6fc">天相</text>
+<rect x="300" y="1.5" width="149.75" height="84" fill="#e59a6f" fill-opacity="0.05" stroke="#e59a6f" stroke-width="1"/>
+<text x="312" y="26.5" font-size="12.5" fill="#e59a6f">未 · 迁移</text>
+<text x="312" y="50.5" font-size="17" font-weight="600" fill="#e59a6f">天梁</text>
+<text x="312" y="72.5" font-size="12" font-weight="600" fill="#e59a6f">对宫</text>
+<text x="461.75" y="26.5" font-size="12.5" fill="#9198a1">申 · 疾厄</text>
+<text x="461.75" y="50.5" font-size="17" fill="#f0f6fc">七杀</text>
+<text x="12.5" y="110.5" font-size="12.5" fill="#9198a1">辰 · 田宅</text>
+<text x="12.5" y="134.5" font-size="17" fill="#f0f6fc">贪狼</text>
+<rect x="449.75" y="85.5" width="149.75" height="84" fill="#4cc2ae" fill-opacity="0.05" stroke="#4cc2ae" stroke-width="1"/>
+<text x="461.75" y="110.5" font-size="12.5" fill="#4cc2ae">酉 · 财帛</text>
+<text x="461.75" y="134.5" font-size="17" font-weight="600" fill="#4cc2ae">天同</text>
+<text x="461.75" y="156.5" font-size="12" font-weight="600" fill="#4cc2ae">三合</text>
+<text x="12.5" y="194.5" font-size="12.5" fill="#9198a1">卯 · 福德</text>
+<text x="12.5" y="218.5" font-size="17" fill="#f0f6fc">太阴</text>
+<text x="461.75" y="194.5" font-size="12.5" fill="#9198a1">戌 · 子女</text>
+<text x="461.75" y="218.5" font-size="17" fill="#f0f6fc">武曲</text>
+<text x="12.5" y="278.5" font-size="12.5" fill="#9198a1">寅 · 父母</text>
+<text x="12.5" y="302.5" font-size="17" fill="#f0f6fc">紫微</text>
+<text x="12.5" y="324.5" font-size="17" fill="#f0f6fc">天府</text>
+<rect x="150.25" y="253.5" width="149.75" height="84" fill="#4cc2ae" fill-opacity="0.13" stroke="#4cc2ae" stroke-width="1.5"/>
+<text x="162.25" y="278.5" font-size="12.5" font-weight="600" fill="#4cc2ae">丑 · 命宫</text>
+<text x="162.25" y="302.5" font-size="17" font-weight="600" fill="#4cc2ae">天机</text>
+<text x="312" y="278.5" font-size="12.5" fill="#9198a1">子 · 兄弟</text>
+<text x="312" y="302.5" font-size="17" fill="#f0f6fc">破军</text>
+<text x="461.75" y="278.5" font-size="12.5" fill="#9198a1">亥 · 夫妻</text>
+<text x="461.75" y="302.5" font-size="17" fill="#f0f6fc">太阳</text>
+<circle cx="225.12" cy="253.5" r="3.5" fill="#4cc2ae"/>
+<circle cx="150.25" cy="85.5" r="3.5" fill="#4cc2ae"/>
+<circle cx="449.75" cy="127.5" r="3.5" fill="#4cc2ae"/>
+<circle cx="374.88" cy="85.5" r="3.5" fill="#e59a6f"/>
+</svg>

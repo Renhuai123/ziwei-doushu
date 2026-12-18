@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="204" viewBox="0 0 600 204" role="img" lang="ja" xml:lang="ja" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<title>同じ時刻でも、命盤の日付が変わる</title>
+<desc>真太陽時と23時の日付変更を比較。</desc>
+<text x="0" y="14" font-size="12.5" fill="#9198a1">2000年1月31日 23:30 · UTC+8 · 男性</text>
+<rect x="30" y="73" width="270" height="6" fill="#e59a6f" fill-opacity="0.35"/>
+<rect x="300" y="73" width="270" height="6" fill="#4cc2ae" fill-opacity="0.35"/>
+<text x="165" y="42" font-size="13" font-weight="600" fill="#e59a6f" text-anchor="middle">亥の刻</text>
+<text x="435" y="42" font-size="13" font-weight="600" fill="#4cc2ae" text-anchor="middle">子の刻</text>
+<text x="30" y="62" font-size="12" fill="#9198a1" text-anchor="middle" style="font-variant-numeric:tabular-nums">21:00</text>
+<path d="M30 70v12" stroke="#9198a1" stroke-width="1"/>
+<text x="165" y="62" font-size="12" fill="#9198a1" text-anchor="middle" style="font-variant-numeric:tabular-nums">22:00</text>
+<path d="M165 70v12" stroke="#9198a1" stroke-width="1"/>
+<text x="300" y="62" font-size="12" font-weight="600" fill="#f0f6fc" text-anchor="middle" style="font-variant-numeric:tabular-nums">23:00</text>
+<path d="M300 67v18" stroke="#f0f6fc" stroke-width="1.5"/>
+<text x="435" y="62" font-size="12" fill="#9198a1" text-anchor="middle" style="font-variant-numeric:tabular-nums">00:00</text>
+<path d="M435 70v12" stroke="#9198a1" stroke-width="1"/>
+<text x="570" y="62" font-size="12" fill="#9198a1" text-anchor="middle" style="font-variant-numeric:tabular-nums">01:00</text>
+<path d="M570 70v12" stroke="#9198a1" stroke-width="1"/>
+<circle cx="158.1" cy="76" r="5" fill="#e59a6f"/>
+<path d="M158.1 85v15" stroke="#e59a6f"/>
+<text x="158.1" y="118" font-size="12.5" fill="#9198a1" text-anchor="middle">東経 100°</text>
+<text x="158.1" y="148" font-size="26" font-weight="700" fill="#e59a6f" text-anchor="middle" style="font-variant-numeric:tabular-nums">21:56:56</text>
+<text x="158.1" y="170" font-size="13.5" fill="#f0f6fc" text-anchor="middle">1月31日・亥の刻</text>
+<text x="158.1" y="191" font-size="13.5" font-weight="600" fill="#e59a6f" text-anchor="middle">命宮は寅</text>
+<circle cx="338.1" cy="76" r="5" fill="#4cc2ae"/>
+<path d="M338.1 85v15" stroke="#4cc2ae"/>
+<text x="338.1" y="118" font-size="12.5" fill="#9198a1" text-anchor="middle">東経 120°</text>
+<text x="338.1" y="148" font-size="26" font-weight="700" fill="#4cc2ae" text-anchor="middle" style="font-variant-numeric:tabular-nums">23:16:56</text>
+<text x="338.1" y="170" font-size="13.5" fill="#f0f6fc" text-anchor="middle">2月1日・子の刻</text>
+<text x="338.1" y="191" font-size="13.5" font-weight="600" fill="#4cc2ae" text-anchor="middle">命宮は丑</text>
+</svg>

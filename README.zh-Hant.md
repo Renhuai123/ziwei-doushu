@@ -12,6 +12,8 @@
 
 </div>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/report-zh-Hant-dark.svg"><img src="./docs/guide/report-zh-Hant.svg" alt="17 集《天紀》課堂筆記、排盤引擎和 v3.2 資料集的公開成果。" width="600"></picture></p>
+
 ## 一、計畫背景與現狀
 
 倪海廈先生在《天紀》中為後人留下了一部珍貴的紫微斗數教學實錄。他以一張張命盤闡釋古籍中言簡意深的星訣，講清星曜如何相會、宮位如何呼應，以及同樣的格局為何會有不同的判斷。
@@ -28,7 +30,7 @@
 
 ## 二、研究方法與工程實作
 
-<p align="center"><img src="./docs/guide/overview-zh-Hant.svg" alt="17 集課程整理為 26,337 條筆記。排盤引擎根據出生資訊排出十二宮。日期索引指向 518,400 張命盤的解讀。" width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-zh-Hant-dark.svg"><img src="./docs/guide/overview-zh-Hant.svg" alt="17 集課程整理為 26,337 條筆記。排盤引擎根據出生資訊排出十二宮。日期索引指向 518,400 張命盤的解讀。" width="600"></picture></p>
 
 <p align="center"><a href="#reading-example">課堂校讀</a> · <a href="#chart-example">排盤範例</a> · <a href="#index-example">離線檢索</a> · <a href="#results">看成果</a></p>
 
@@ -75,11 +77,11 @@
 
 經度相差 20°，地方時就差了 80 分鐘。再計入當天約 −13 分鐘的均時差，兩個地點的[真太陽時](./lib/ziwei/true-solar-time.ts)恰好分在 23 點兩側。按預設的晚子時換日規則，一張盤用 2 月 1 日，另一張仍用 1 月 31 日。
 
-<p align="center"><img src="./docs/guide/solar-zh-Hant.svg" alt="東經 100° 為 21:56:56，仍為當日亥時。東經 120° 為 23:16:56，按次日子時排盤。" width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-zh-Hant-dark.svg"><img src="./docs/guide/solar-zh-Hant.svg" alt="東經 100° 為 21:56:56，仍為當日亥時。東經 120° 為 23:16:56，按次日子時排盤。" width="600"></picture></p>
 
 **再看東經 120° 的這張盤。** [排盤入口](./lib/ziwei/chart-entry.ts)把校正後的日期和時辰交給[排盤引擎](./lib/ziwei/algorithm.ts)。下圖只列十四主星。先看底排深綠色的丑宮，命宮主星是天機。沿三角形看過去，巳宮有巨門，酉宮有天同。再看對面的未宮，主星是天梁。
 
-<p align="center"><img src="./docs/guide/chart-zh-Hant.svg" alt="命宮在丑，主星天機。巳為官祿宮，酉為財帛宮，未為遷移宮。" width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-zh-Hant-dark.svg"><img src="./docs/guide/chart-zh-Hant.svg" alt="命宮在丑，主星天機。巳為官祿宮，酉為財帛宮，未為遷移宮。" width="600"></picture></p>
 
 課堂示例從巳出發，這裡從丑出發。三角形的三個角沒有變，**對宮卻從亥換到了未**。可以回到[剛才的三張圖](#reading-example)對照。
 
@@ -100,15 +102,13 @@
 
 以 1985 年 7 月 4 日 20:10 在上海出生的男性為例。離線查詢工具把鐘錶時間換成真太陽時，再查到乙丑年五月十七日。加上戌時和性別，就得到命盤編號 `01-05-17-10-male`。
 
-<p align="center"><img src="./docs/guide/lookup-zh-Hant.svg" alt="上海樣例的命盤編號為 01-05-17-10-male，對應檔案 jiazi-01-yichou.jsonl.zst。" width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-zh-Hant-dark.svg"><img src="./docs/guide/lookup-zh-Hant.svg" alt="上海樣例的命盤編號為 01-05-17-10-male，對應檔案 jiazi-01-yichou.jsonl.zst。" width="600"></picture></p>
 
 編號開頭的 `01` 對應乙丑。這份檔案約 652 MB，加上索引和工具，合計約 **666 MB**。用[下面的查詢命令](#offline)讀取這張盤，可以分別查看本命、十二步大限和 1 至 120 歲的流年解讀。
 
 <a name="results"></a>
 
 ## 三、計畫成果
-
-<p align="center"><img src="./docs/guide/report-zh-Hant.svg" alt="17 集《天紀》課堂筆記、排盤引擎和 v3.2 資料集的公開成果。" width="780"></p>
 
 <table>
   <thead>
@@ -127,7 +127,7 @@
 
 每張命盤按 13 個主題展開。本命有 13 段解讀，十二步大限有 156 段，120 個流年有 1,560 段，合計 **1,729 段**。
 
-<p align="center"><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><img src="./docs/guide/dataset-zh-Hant.svg" alt="紫微斗數資料集，原始 2.362 TB，壓縮後 38.58 GB。518,400 張命盤，每張 1,729 段，共 896,313,600 段解讀。" width="780"></a></p>
+<p align="center"><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-zh-Hant-dark.svg"><img src="./docs/guide/dataset-zh-Hant.svg" alt="紫微斗數資料集，原始 2.362 TB，壓縮後 38.58 GB。518,400 張命盤，每張 1,729 段，共 896,313,600 段解讀。" width="600"></picture></a></p>
 
 **[下載最終版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [按日期查一張盤](#offline) · [檔案清單](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 校驗表](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 

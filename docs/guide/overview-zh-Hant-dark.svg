@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="178" viewBox="0 0 600 178" role="img" lang="zh-Hant" xml:lang="zh-Hant" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Hiragino Sans CNS','Microsoft JhengHei','Noto Sans CJK TC','Noto Sans TC',sans-serif">
+<title>從哪裡開始，能查到什麼</title>
+<desc>從錄像查原話，按出生時間排盤，用索引查解讀。</desc>
+<text x="0" y="35" font-size="12" fill="#9198a1">材料</text>
+<text x="0" y="83" font-size="12" fill="#9198a1">方法</text>
+<text x="0" y="146" font-size="12" fill="#9198a1">成果</text>
+<rect x="36.5" y="1.5" width="180.33" height="175" rx="8" fill="none" stroke="#3d444d"/>
+<path d="M44.5 1.5h164.33" stroke="#4cc2ae" stroke-width="3" stroke-linecap="round"/>
+<text x="52" y="35" font-size="15" font-weight="600" fill="#f0f6fc">課堂錄像</text>
+<text x="52" y="53" font-size="12.5" fill="#9198a1">17 集</text>
+<text x="52" y="83" font-size="15" font-weight="600" fill="#f0f6fc">分段對讀</text>
+<text x="52" y="101" font-size="12.5" fill="#9198a1">613 段</text>
+<path d="M52 117.5h149.33" stroke="#3d444d"/>
+<text x="52" y="148" ><tspan font-size="24" font-weight="700" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">26,337</tspan><tspan dx="5" font-size="12.5" fill="#9198a1">條</tspan></text>
+<text x="52" y="166" font-size="12.5" font-weight="600" fill="#4cc2ae">校訂筆記</text>
+<rect x="227.83" y="1.5" width="180.33" height="175" rx="8" fill="none" stroke="#3d444d"/>
+<path d="M235.83 1.5h164.33" stroke="#4cc2ae" stroke-width="3" stroke-linecap="round"/>
+<text x="243.33" y="35" font-size="15" font-weight="600" fill="#f0f6fc">出生資料</text>
+<text x="243.33" y="53" font-size="12.5" fill="#9198a1">日期、時間、地點</text>
+<text x="243.33" y="83" font-size="15" font-weight="600" fill="#f0f6fc">校時與安星</text>
+<text x="243.33" y="101" font-size="12.5" fill="#9198a1">真太陽時與曆法</text>
+<path d="M243.33 117.5h149.33" stroke="#3d444d"/>
+<text x="243.33" y="147" font-size="21" font-weight="700" fill="#f0f6fc">十二宮命盤</text>
+<text x="243.33" y="166" font-size="12.5" font-weight="600" fill="#4cc2ae">星曜與四化</text>
+<rect x="419.17" y="1.5" width="180.33" height="175" rx="8" fill="none" stroke="#3d444d"/>
+<path d="M427.17 1.5h164.33" stroke="#4cc2ae" stroke-width="3" stroke-linecap="round"/>
+<text x="434.67" y="35" font-size="15" font-weight="600" fill="#f0f6fc">公曆日期</text>
+<text x="434.67" y="53" font-size="12.5" fill="#9198a1">2,488,070 日</text>
+<text x="434.67" y="83" font-size="15" font-weight="600" fill="#f0f6fc">按編號檢索</text>
+<text x="434.67" y="101" font-size="12.5" fill="#9198a1">60 個甲子檔案</text>
+<path d="M434.67 117.5h149.33" stroke="#3d444d"/>
+<text x="434.67" y="148" ><tspan font-size="24" font-weight="700" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">518,400</tspan><tspan dx="5" font-size="12.5" fill="#9198a1">張盤</tspan></text>
+<text x="434.67" y="166" font-size="12.5" font-weight="600" fill="#4cc2ae">命盤解讀</text>
+</svg>

@@ -12,6 +12,8 @@
 
 </div>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/report-en-dark.svg"><img src="./docs/guide/report-en.svg" alt="The Tian Ji notes, open charting engine and v3.2 dataset." width="600"></picture></p>
+
 ## 1. Background and purpose
 
 Ni Haixia’s *Tian Ji* lectures preserve a valuable record of how traditional Chinese astrology was taught. Classical texts often express a rule in a few words. By placing charts side by side, Ni shows how a change in the palaces can lead to a different reading of the same pattern. **We started this open-source project so that readers can study the texts, follow the reasoning and build on the work.**
@@ -26,7 +28,7 @@ Zi Wei Dou Shu is our first project at [Ouranic](https://ouranic.ai/?from=gh-rea
 
 ## 2. Methods and implementation
 
-<p align="center"><img src="./docs/guide/overview-en.svg" alt="17 lectures lead to 26,337 entries. Birth data determine a chart. A calendar index locates readings for 518,400 charts." width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-en-dark.svg"><img src="./docs/guide/overview-en.svg" alt="17 lectures lead to 26,337 entries. Birth data determine a chart. A calendar index locates readings for 518,400 charts." width="600"></picture></p>
 
 <p align="center"><a href="#reading-example">Read a passage</a> · <a href="#chart-example">Trace a chart</a> · <a href="#index-example">Look up a file</a> · <a href="#results">Results</a></p>
 
@@ -73,11 +75,11 @@ Take a [regression test](./scripts/regression/form-true-solar-day.test.ts) for 2
 
 Those 20 degrees of longitude account for 80 minutes. The equation of time adds a correction of about −13 minutes on that date. The two [solar times](./lib/ziwei/true-solar-time.ts) now fall on opposite sides of 23:00. Under the default late Zi rule one chart uses 1 February and the other uses 31 January.
 
-<p align="center"><img src="./docs/guide/solar-en.svg" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-en-dark.svg"><img src="./docs/guide/solar-en.svg" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="600"></picture></p>
 
 **Follow the 120° E example.** The [chart entry point](./lib/ziwei/chart-entry.ts) passes the adjusted date and hour branch to the [engine](./lib/ziwei/algorithm.ts). The diagram shows only the 14 major stars. Start at Chou, the dark green Life Palace with Tianji. Find Jumen in Si, Tiantong in You and Tianliang opposite in Wei.
 
-<p align="center"><img src="./docs/guide/chart-en.svg" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-en-dark.svg"><img src="./docs/guide/chart-en.svg" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="600"></picture></p>
 
 The lecture starts at Si. This example starts at Chou. The triangle stays the same, but **the opposite palace moves from Hai to Wei**. [Compare the lecture drawings](#reading-example).
 
@@ -98,15 +100,13 @@ The [final dataset](https://github.com/Renhuai123/ziwei-doushu/releases/tag/fina
 
 For a male born in Shanghai at 20:10 on 4 July 1985, the offline tool converts the clock reading to solar time. The calendar index gives month 5, day 17 of the Yichou year. Adding the Xu hour and sex gives the chart key `01-05-17-10-male`.
 
-<p align="center"><img src="./docs/guide/lookup-en.svg" alt="Chart 01-05-17-10-male is stored in jiazi-01-yichou.jsonl.zst." width="780"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-en-dark.svg"><img src="./docs/guide/lookup-en.svg" alt="Chart 01-05-17-10-male is stored in jiazi-01-yichou.jsonl.zst." width="600"></picture></p>
 
 The initial `01` selects the Yichou file. This example needs about **666 MB** including the indexes and tools. Run the [lookup commands](#datasets) to retrieve natal readings, 12 ten-year periods and yearly readings for ages 1 to 120.
 
 <a name="results"></a>
 
 ## 3. Results
-
-<p align="center"><img src="./docs/guide/report-en.svg" alt="The Tian Ji notes, open charting engine and v3.2 dataset." width="780"></p>
 
 <table>
   <thead>
@@ -125,7 +125,7 @@ The initial `01` selects the Yichou file. This example needs about **666 MB** in
 
 Each chart covers 13 topics at three scales. There is one natal reading per topic, one for each of 12 ten-year periods and one for every age from 1 to 120. That gives **1,729 passages per chart**.
 
-<p align="center"><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><img src="./docs/guide/dataset-en.svg" alt="2.362 TB of JSONL compresses to 38.58 GB. Each of 518,400 charts has 1,729 passages, for 896,313,600 in total." width="780"></a></p>
+<p align="center"><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-en-dark.svg"><img src="./docs/guide/dataset-en.svg" alt="2.362 TB of JSONL compresses to 38.58 GB. Each of 518,400 charts has 1,729 passages, for 896,313,600 in total." width="600"></picture></a></p>
 
 **[Download the dataset](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [Look up a chart](#datasets) · [Manifest](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 checksums](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 

@@ -1,40 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="673" viewBox="0 0 780 673" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
-<title id="title">Zi Wei Dou Shu  /  Open dataset</title>
-<desc id="description">2.362 TB raw, 38.58 GB compressed. 518,400 charts with 1,729 passages each, or 896,313,600 v3.2 readings.</desc>
-<rect x="0" y="0" width="780" height="673" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
-<rect x="0" y="0" width="780" height="222" rx="15" fill="#172e39" stroke="none" stroke-width="1"/>
-<rect x="0" y="205" width="780" height="18" rx="0" fill="#172e39" stroke="none" stroke-width="1"/>
-<text x="34" y="53" fill="#ffffff" font-size="29" font-weight="700" text-anchor="start">Zi Wei Dou Shu  /  Open dataset</text>
-<text x="744" y="50" fill="#a1dacf" font-size="18" font-weight="650" text-anchor="end">OURANIC    /    v3.2</text>
-<path d="M35 77 L745 77" fill="none" stroke="#47616a" stroke-width="1"/>
-<text x="35" y="148" fill="#ffffff" font-size="56" font-weight="700" text-anchor="start">2.362 TB</text>
-<path d="M355 132 L425 132" fill="none" stroke="#99dbcd" stroke-width="2.4"/>
-<path d="M417 125l8 7-8 7" stroke="#99dbcd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<text x="745" y="148" fill="#a2efdd" font-size="56" font-weight="700" text-anchor="end">38.58 GB</text>
-<text x="37" y="193" fill="#d6e4e6" font-size="22" font-weight="450" text-anchor="start">Raw JSONL</text>
-<text x="745" y="193" fill="#d6e4e6" font-size="22" font-weight="450" text-anchor="end">Full download · zstd</text>
-<text x="36" y="297" fill="#172e39" font-size="24" font-weight="650" text-anchor="start">Natal</text>
-<text x="206" y="297" fill="#526773" font-size="23" font-weight="480" text-anchor="start">1 chart × 13 topics</text>
-<text x="743" y="297" fill="#006d62" font-size="27" font-weight="700" text-anchor="end">13</text>
-<path d="M36 317 L744 317" fill="none" stroke="#d7e3e0" stroke-width="1"/>
-<text x="36" y="358" fill="#172e39" font-size="24" font-weight="650" text-anchor="start">Decades</text>
-<text x="206" y="358" fill="#526773" font-size="23" font-weight="480" text-anchor="start">12 periods × 13 topics</text>
-<text x="743" y="358" fill="#006d62" font-size="27" font-weight="700" text-anchor="end">156</text>
-<path d="M36 378 L744 378" fill="none" stroke="#d7e3e0" stroke-width="1"/>
-<text x="36" y="419" fill="#172e39" font-size="24" font-weight="650" text-anchor="start">Years</text>
-<text x="206" y="419" fill="#526773" font-size="23" font-weight="480" text-anchor="start">120 years × 13 topics</text>
-<text x="743" y="419" fill="#006d62" font-size="27" font-weight="700" text-anchor="end">1,560</text>
-<text x="35" y="255" fill="#006d62" font-size="19" font-weight="650" text-anchor="start">Inside one chart</text>
-<text x="744" y="255" fill="#006d62" font-size="19" font-weight="650" text-anchor="end">Passages</text>
-<rect x="26" y="446" width="728" height="127" rx="10" fill="#e2f1eb" stroke="none" stroke-width="1"/>
-<text x="149" y="502" fill="#006d62" font-size="35" font-weight="730" text-anchor="middle">518,400</text>
-<text x="149" y="545" fill="#172e39" font-size="21" font-weight="520" text-anchor="middle">Charts</text>
-<text x="361" y="502" fill="#006d62" font-size="35" font-weight="730" text-anchor="middle">1,729</text>
-<text x="361" y="545" fill="#172e39" font-size="21" font-weight="520" text-anchor="middle">Per chart</text>
-<text x="611" y="502" fill="#006d62" font-size="34" font-weight="730" text-anchor="middle">896,313,600</text>
-<text x="611" y="545" fill="#172e39" font-size="21" font-weight="520" text-anchor="middle">Total passages</text>
-<text x="255" y="503" fill="#526773" font-size="33" font-weight="550" text-anchor="middle">×</text>
-<text x="469" y="503" fill="#526773" font-size="33" font-weight="550" text-anchor="middle">=</text>
-<text x="36" y="614" fill="#172e39" font-size="22" font-weight="600" text-anchor="start">60 files  ·  8,640 charts per file</text>
-<text x="36" y="650" fill="#526773" font-size="18" font-weight="500" text-anchor="start">github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="274" viewBox="0 0 600 274" role="img" lang="en" xml:lang="en" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Zi Wei Dou Shu  /  Open dataset</title>
+<desc>2.362 TB raw, 38.58 GB compressed. 518,400 charts with 1,729 passages each, or 896,313,600 v3.2 readings.</desc>
+<text x="0" y="14" font-size="13" font-weight="600" fill="#1f2328">Inside one chart</text>
+<text x="600" y="14" font-size="12" fill="#59636e" text-anchor="end">Passages</text>
+<text x="0" y="44" font-size="15" font-weight="600" fill="#1f2328">Natal</text>
+<text x="81" y="44" font-size="12.5" fill="#59636e">1 chart × 13 topics</text>
+<rect x="232" y="34" width="2.59" height="8" rx="2" fill="#0b7a6c"/>
+<text x="600" y="44" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">13</text>
+<text x="0" y="72" font-size="15" font-weight="600" fill="#1f2328">Decades</text>
+<text x="81" y="72" font-size="12.5" fill="#59636e">12 periods × 13 topics</text>
+<rect x="232" y="62" width="31.1" height="8" rx="2" fill="#0b7a6c"/>
+<text x="600" y="72" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">156</text>
+<text x="0" y="100" font-size="15" font-weight="600" fill="#1f2328">Years</text>
+<text x="81" y="100" font-size="12.5" fill="#59636e">120 years × 13 topics</text>
+<rect x="232" y="90" width="311" height="8" rx="2" fill="#0b7a6c"/>
+<text x="600" y="100" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">1,560</text>
+<path d="M0 118.5h600" stroke="#d1d9e0"/>
+<text x="0" y="152" font-size="20" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">518,400</text>
+<text x="0" y="171" font-size="12" fill="#59636e">Charts</text>
+<text x="101" y="150" font-size="16" fill="#59636e" text-anchor="middle">×</text>
+<text x="118" y="152" font-size="20" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">1,729</text>
+<text x="118" y="171" font-size="12" fill="#59636e">Per chart</text>
+<text x="192.96" y="150" font-size="16" fill="#59636e" text-anchor="middle">=</text>
+<text x="209.96" y="152" font-size="24" font-weight="700" fill="#0b7a6c" style="font-variant-numeric:tabular-nums">896,313,600</text>
+<text x="209.96" y="171" font-size="12" font-weight="600" fill="#0b7a6c">Total passages</text>
+<path d="M0 190.5h600" stroke="#d1d9e0"/>
+<text x="0" y="215" font-size="12.5" fill="#1f2328">Raw JSONL</text>
+<rect x="137" y="205" width="382" height="8" rx="2" fill="#59636e" fill-opacity="0.4"/>
+<text x="600" y="215" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">2.362 TB</text>
+<text x="0" y="241" font-size="12.5" fill="#1f2328">Full download · zstd</text>
+<rect x="137" y="231" width="6.24" height="8" rx="2" fill="#0b7a6c"/>
+<text x="600" y="241" font-size="14" font-weight="600" fill="#0b7a6c" text-anchor="end" style="font-variant-numeric:tabular-nums">38.58 GB</text>
+<text x="0" y="266" font-size="12" fill="#59636e">60 files · 8,640 charts per file</text>
 </svg>

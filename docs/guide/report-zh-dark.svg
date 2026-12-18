@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="318" viewBox="0 0 600 318" role="img" lang="zh-Hans" xml:lang="zh-Hans" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">
+<title>紫微斗数 · 开源工程</title>
+<desc>《天纪》课堂笔记、排盘和公开数据集。</desc>
+<text x="0" y="14" font-size="13" font-weight="600" fill="#f0f6fc">课堂校读</text>
+<text x="600" y="14" font-size="12" fill="#9198a1" text-anchor="end">GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash</text>
+<text x="0" y="50" ><tspan font-size="18" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">17</tspan><tspan dx="4" font-size="12" fill="#9198a1">集</tspan></text>
+<text x="0" y="69" font-size="12" fill="#9198a1">课堂录像</text>
+<path d="M64.99 40l5 5l-5 5" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85.1" y="50" ><tspan font-size="18" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">1,604,675</tspan></text>
+<text x="85.1" y="69" font-size="12" fill="#9198a1">录像帧数</text>
+<path d="M191.81 40l5 5l-5 5" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="211.92" y="50" ><tspan font-size="18" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">23,282</tspan></text>
+<text x="211.92" y="69" font-size="12" fill="#9198a1">字幕句数</text>
+<path d="M289.91 40l5 5l-5 5" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310.02" y="50" ><tspan font-size="18" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">51</tspan><tspan dx="4" font-size="12" fill="#9198a1">份</tspan></text>
+<text x="310.02" y="69" font-size="12" fill="#9198a1">三家独立记录</text>
+<path d="M400.45 40l5 5l-5 5" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420.55" y="50" ><tspan font-size="18" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">613</tspan><tspan dx="4" font-size="12" fill="#9198a1">段</tspan></text>
+<text x="420.55" y="69" font-size="12" fill="#9198a1">分段对读</text>
+<path d="M485.81 40l5 5l-5 5" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="505.92" y="50" ><tspan font-size="22" font-weight="700" fill="#4cc2ae" style="font-variant-numeric:tabular-nums">26,337</tspan><tspan dx="4" font-size="12" fill="#9198a1">条</tspan></text>
+<text x="505.92" y="69" font-size="12" font-weight="600" fill="#4cc2ae">校订笔记</text>
+<text x="0" y="112" font-size="13" font-weight="600" fill="#f0f6fc">命盘数据集</text>
+<text x="10" y="138" font-size="12" fill="#9198a1">版本</text>
+<text x="112" y="138" font-size="12" fill="#9198a1">发布</text>
+<text x="190" y="138" font-size="12" fill="#9198a1">收录范围</text>
+<text x="360" y="138" font-size="12" fill="#9198a1" text-anchor="end">命盘</text>
+<text x="391" y="138" font-size="12" fill="#9198a1" text-anchor="middle">本命</text>
+<text x="441" y="138" font-size="12" fill="#9198a1" text-anchor="middle">大限</text>
+<text x="493" y="138" font-size="12" fill="#9198a1" text-anchor="middle">流年</text>
+<text x="590" y="138" font-size="12" fill="#9198a1" text-anchor="end">压缩后</text>
+<path d="M0 147.5h600" stroke="#3d444d"/>
+<text x="10" y="169" font-size="13" font-weight="600" fill="#f0f6fc">v3.0</text>
+<text x="112" y="169" font-size="12.5" fill="#9198a1" style="font-variant-numeric:tabular-nums">2026-05</text>
+<text x="190" y="169" font-size="13" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">1924–1983 年</text>
+<text x="360" y="169" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">518,400</text>
+<text x="441" y="169" font-size="12" fill="#9198a1" text-anchor="middle">样本</text>
+<text x="590" y="169" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">5.5 GB</text>
+<path d="M0 178.5h600" stroke="#3d444d" stroke-opacity="0.6"/>
+<text x="10" y="196" font-size="13" font-weight="600" fill="#f0f6fc">v4.0</text>
+<text x="112" y="196" font-size="12.5" fill="#9198a1" style="font-variant-numeric:tabular-nums">2026-10</text>
+<text x="190" y="196" font-size="13" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">1950–2026 年</text>
+<text x="360" y="196" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">674,976</text>
+<circle cx="391" cy="191.5" r="4" fill="#9198a1"/>
+<circle cx="441" cy="191.5" r="3.5" fill="none" stroke="#3d444d"/>
+<circle cx="493" cy="191.5" r="3.5" fill="none" stroke="#3d444d"/>
+<text x="590" y="196" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">161 MB</text>
+<path d="M0 205.5h600" stroke="#3d444d" stroke-opacity="0.6"/>
+<text x="10" y="223" font-size="13" font-weight="600" fill="#f0f6fc">v5.0</text>
+<text x="112" y="223" font-size="12.5" fill="#9198a1" style="font-variant-numeric:tabular-nums">2026-12</text>
+<text x="190" y="223" font-size="13" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">1950–2050 年</text>
+<text x="360" y="223" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">885,360</text>
+<circle cx="391" cy="218.5" r="4" fill="#9198a1"/>
+<circle cx="441" cy="218.5" r="3.5" fill="none" stroke="#3d444d"/>
+<circle cx="493" cy="218.5" r="3.5" fill="none" stroke="#3d444d"/>
+<text x="590" y="223" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">332 MB</text>
+<path d="M0 232.5h600" stroke="#3d444d" stroke-opacity="0.6"/>
+<text x="10" y="250" font-size="13" font-weight="600" fill="#f0f6fc">v6.0</text>
+<text x="112" y="250" font-size="12.5" fill="#9198a1" style="font-variant-numeric:tabular-nums">2026-12</text>
+<text x="190" y="250" font-size="13" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">1900–2099 年</text>
+<text x="360" y="250" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">516,984</text>
+<circle cx="391" cy="245.5" r="4" fill="#9198a1"/>
+<circle cx="441" cy="245.5" r="4" fill="#9198a1"/>
+<circle cx="493" cy="245.5" r="4" fill="#9198a1"/>
+<text x="590" y="250" font-size="13" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">30.16 GB</text>
+<rect x="0" y="259" width="600" height="28" rx="5" fill="#4cc2ae" fill-opacity="0.11"/>
+<text x="10" y="277" font-size="13" font-weight="600" fill="#4cc2ae">最终版</text>
+<text x="112" y="277" font-size="12.5" fill="#9198a1" style="font-variant-numeric:tabular-nums">2026-12</text>
+<text x="190" y="277" font-size="13" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">六十甲子</text>
+<text x="360" y="277" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">518,400</text>
+<circle cx="391" cy="272.5" r="4" fill="#4cc2ae"/>
+<circle cx="441" cy="272.5" r="4" fill="#4cc2ae"/>
+<circle cx="493" cy="272.5" r="4" fill="#4cc2ae"/>
+<text x="590" y="277" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">38.58 GB</text>
+<text font-size="12" x="10" y="309" ><tspan font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">896,313,600</tspan><tspan dx="5" fill="#9198a1">解读总段数</tspan><tspan dx="8" fill="#9198a1">·</tspan><tspan dx="8" fill="#9198a1">原始数据</tspan><tspan dx="5" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">2.362 TB</tspan></text>
+</svg>

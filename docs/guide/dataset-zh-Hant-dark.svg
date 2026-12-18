@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="274" viewBox="0 0 600 274" role="img" lang="zh-Hant" xml:lang="zh-Hant" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Hiragino Sans CNS','Microsoft JhengHei','Noto Sans CJK TC','Noto Sans TC',sans-serif">
+<title>紫微斗數開放數據集</title>
+<desc>原始數據 2.362 TB，壓縮後 38.58 GB。518,400 張盤，每張 1,729 段，共 896,313,600 段 v3.2 解讀。</desc>
+<text x="0" y="14" font-size="13" font-weight="600" fill="#f0f6fc">一張命盤裡有什麼</text>
+<text x="600" y="14" font-size="12" fill="#9198a1" text-anchor="end">解讀段數</text>
+<text x="0" y="44" font-size="15" font-weight="600" fill="#f0f6fc">本命</text>
+<text x="48" y="44" font-size="12.5" fill="#9198a1">1 張盤 × 13 個主題</text>
+<rect x="176" y="34" width="2.9" height="8" rx="2" fill="#4cc2ae"/>
+<text x="600" y="44" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">13 段</text>
+<text x="0" y="72" font-size="15" font-weight="600" fill="#f0f6fc">大限</text>
+<text x="48" y="72" font-size="12.5" fill="#9198a1">12 步 × 13 個主題</text>
+<rect x="176" y="62" width="34.8" height="8" rx="2" fill="#4cc2ae"/>
+<text x="600" y="72" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">156 段</text>
+<text x="0" y="100" font-size="15" font-weight="600" fill="#f0f6fc">流年</text>
+<text x="48" y="100" font-size="12.5" fill="#9198a1">120 年 × 13 個主題</text>
+<rect x="176" y="90" width="348" height="8" rx="2" fill="#4cc2ae"/>
+<text x="600" y="100" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">1,560 段</text>
+<path d="M0 118.5h600" stroke="#3d444d"/>
+<text x="0" y="152" font-size="20" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">518,400</text>
+<text x="0" y="171" font-size="12" fill="#9198a1">命盤</text>
+<text x="101" y="150" font-size="16" fill="#9198a1" text-anchor="middle">×</text>
+<text x="118" y="152" font-size="20" font-weight="600" fill="#f0f6fc" style="font-variant-numeric:tabular-nums">1,729</text>
+<text x="118" y="171" font-size="12" fill="#9198a1">每張解讀段數</text>
+<text x="207" y="150" font-size="16" fill="#9198a1" text-anchor="middle">=</text>
+<text x="224" y="152" font-size="24" font-weight="700" fill="#4cc2ae" style="font-variant-numeric:tabular-nums">896,313,600</text>
+<text x="224" y="171" font-size="12" font-weight="600" fill="#4cc2ae">解讀總段數</text>
+<path d="M0 190.5h600" stroke="#3d444d"/>
+<text x="0" y="215" font-size="12.5" fill="#f0f6fc">原始數據 · JSONL</text>
+<rect x="131" y="205" width="388" height="8" rx="2" fill="#9198a1" fill-opacity="0.4"/>
+<text x="600" y="215" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end" style="font-variant-numeric:tabular-nums">2.362 TB</text>
+<text x="0" y="241" font-size="12.5" fill="#f0f6fc">整套下載 · zstd 壓縮</text>
+<rect x="131" y="231" width="6.34" height="8" rx="2" fill="#4cc2ae"/>
+<text x="600" y="241" font-size="14" font-weight="600" fill="#4cc2ae" text-anchor="end" style="font-variant-numeric:tabular-nums">38.58 GB</text>
+<text x="0" y="266" font-size="12" fill="#9198a1">60 個甲子文件 · 每個文件 8,640 張盤</text>
+</svg>

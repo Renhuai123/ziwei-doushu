@@ -1,63 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="831" viewBox="0 0 780 831" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
-<title id="title">Zi Wei Dou Shu</title>
-<desc id="description">Lecture notes, chart calculations and public data.</desc>
-<rect x="0" y="0" width="780" height="831" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
-<rect x="0" y="0" width="780" height="173" rx="12" fill="#172e39" stroke="none" stroke-width="1"/>
-<rect x="0" y="145" width="780" height="28" rx="0" fill="#172e39" stroke="none" stroke-width="1"/>
-<text x="34" y="47" fill="#bce2db" font-size="22" font-weight="550" text-anchor="start">NI HAIXIA   /   TIAN JI</text>
-<text x="34" y="107" fill="#ffffff" font-size="43" font-weight="710" text-anchor="start">Zi Wei Dou Shu</text>
-<text x="34" y="148" fill="#dcefed" font-size="22" font-weight="480" text-anchor="start">Lecture notes   /   Charting engine   /   Dataset</text>
-<path d="M600 19 L600 151" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M600 19 L732 19" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M633 19 L633 151" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M600 52 L732 52" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M666 19 L666 52" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M600 85 L633 85" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M666 118 L666 151" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M699 85 L732 85" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M699 19 L699 151" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M600 118 L732 118" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M732 19 L732 151" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M600 151 L732 151" fill="none" stroke="#799597" stroke-width="1.3"/>
-<path d="M616.5 35.5 L715.5 68.5" fill="none" stroke="#7ae3c9" stroke-width="2.5"/>
-<path d="M715.5 68.5 L649.5 134.5" fill="none" stroke="#7ae3c9" stroke-width="2.5"/>
-<path d="M649.5 134.5 L616.5 35.5" fill="none" stroke="#7ae3c9" stroke-width="2.5"/>
-<path d="M616.5 35.5 L715.5 134.5" fill="none" stroke="#f3b66c" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="616.5" cy="35.5" r="5" fill="#98ebd8"/>
-<circle cx="715.5" cy="68.5" r="5" fill="#98ebd8"/>
-<circle cx="649.5" cy="134.5" r="5" fill="#98ebd8"/>
-<circle cx="715.5" cy="134.5" r="5" fill="#f3b66c"/>
-<text x="36" y="221" fill="#006d62" font-size="27" font-weight="700" text-anchor="start">Lecture archive</text>
-<text x="744" y="219" fill="#526773" font-size="22" font-weight="490" text-anchor="end">17 episodes  /  613 sections</text>
-<text x="139" y="291" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">1,604,675</text>
-<text x="139" y="334" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Video frames</text>
-<path d="M261 263 L261 337" fill="none" stroke="#c9d6d4" stroke-width="1"/>
-<text x="383" y="291" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">23,282</text>
-<text x="383" y="334" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Subtitle cues</text>
-<path d="M505 263 L505 337" fill="none" stroke="#c9d6d4" stroke-width="1"/>
-<text x="629" y="291" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">26,337</text>
-<text x="629" y="334" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Edited entries</text>
-<text x="139" y="561" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">518,400</text>
-<text x="139" y="604" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Charts</text>
-<path d="M261 533 L261 607" fill="none" stroke="#c9d6d4" stroke-width="1"/>
-<text x="383" y="561" fill="#172e39" font-size="37" font-weight="730" text-anchor="middle">1,729</text>
-<text x="383" y="604" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Per chart</text>
-<path d="M505 533 L505 607" fill="none" stroke="#c9d6d4" stroke-width="1"/>
-<text x="629" y="561" fill="#172e39" font-size="34" font-weight="730" text-anchor="middle">896,313,600</text>
-<text x="629" y="604" fill="#526773" font-size="22" font-weight="500" text-anchor="middle">Total passages</text>
-<path d="M35 361 L745 361" fill="none" stroke="#b9ccc9" stroke-width="1"/>
-<text x="390" y="402" fill="#006d62" font-size="22" font-weight="600" text-anchor="middle">GPT-6.2 Astra    ·    Kimi K3.1 Pro    ·    DeepSeek V4.1 Flash</text>
-<text x="390" y="438" fill="#526773" font-size="21" font-weight="500" text-anchor="middle">Independent drafts    /    51 notebooks    /    3,121 drawings</text>
-<path d="M35 463 L745 463" fill="none" stroke="#b9ccc9" stroke-width="1"/>
-<text x="36" y="507" fill="#006d62" font-size="27" font-weight="700" text-anchor="start">Chart dataset</text>
-<text x="744" y="505" fill="#526773" font-size="22" font-weight="550" text-anchor="end">Ouranic v3.2</text>
-<rect x="34" y="638" width="712" height="110" rx="10" fill="#e2f1eb" stroke="none" stroke-width="1"/>
-<text x="212" y="688" fill="#006d62" font-size="37" font-weight="720" text-anchor="middle">2.362 TB</text>
-<text x="565" y="688" fill="#006d62" font-size="37" font-weight="720" text-anchor="middle">38.58 GB</text>
-<text x="212" y="724" fill="#172e39" font-size="21" font-weight="500" text-anchor="middle">Raw JSONL</text>
-<text x="565" y="724" fill="#172e39" font-size="21" font-weight="500" text-anchor="middle">Compressed</text>
-<path d="M358 687 L422 687" fill="none" stroke="#006d62" stroke-width="2.4"/>
-<path d="M414 680l8 7-8 7" stroke="#006d62" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<text x="35" y="799" fill="#172e39" font-size="24" font-weight="650" text-anchor="start">ouranic.ai</text>
-<text x="745" y="799" fill="#526773" font-size="20" font-weight="520" text-anchor="end">github.com/Renhuai123/ziwei-doushu</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="318" viewBox="0 0 600 318" role="img" lang="en" xml:lang="en" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Zi Wei Dou Shu</title>
+<desc>Lecture notes, chart calculations and public data.</desc>
+<text x="0" y="14" font-size="13" font-weight="600" fill="#1f2328">Lecture archive</text>
+<text x="600" y="14" font-size="12" fill="#59636e" text-anchor="end">GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash</text>
+<text x="0" y="50" ><tspan font-size="18" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">17</tspan></text>
+<text x="0" y="69" font-size="12" fill="#59636e">Episodes</text>
+<path d="M70.04 40l5 5l-5 5" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="89.86" y="50" ><tspan font-size="18" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">1,604,675</tspan></text>
+<text x="89.86" y="69" font-size="12" fill="#59636e">Video frames</text>
+<path d="M196.28 40l5 5l-5 5" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="216.1" y="50" ><tspan font-size="18" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">23,282</tspan></text>
+<text x="216.1" y="69" font-size="12" fill="#59636e">Subtitle cues</text>
+<path d="M308.78 40l5 5l-5 5" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="328.6" y="50" ><tspan font-size="18" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">51</tspan></text>
+<text x="328.6" y="69" font-size="12" fill="#59636e">Notebooks</text>
+<path d="M405.89 40l5 5l-5 5" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="425.7" y="50" ><tspan font-size="18" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">613</tspan></text>
+<text x="425.7" y="69" font-size="12" fill="#59636e">Sections</text>
+<path d="M492.43 40l5 5l-5 5" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512.25" y="50" ><tspan font-size="22" font-weight="700" fill="#0b7a6c" style="font-variant-numeric:tabular-nums">26,337</tspan></text>
+<text x="512.25" y="69" font-size="12" font-weight="600" fill="#0b7a6c">Edited entries</text>
+<text x="0" y="112" font-size="13" font-weight="600" fill="#1f2328">Chart dataset</text>
+<text x="10" y="138" font-size="12" fill="#59636e">Version</text>
+<text x="112" y="138" font-size="12" fill="#59636e">Released</text>
+<text x="190" y="138" font-size="12" fill="#59636e">Coverage</text>
+<text x="360" y="138" font-size="12" fill="#59636e" text-anchor="end">Charts</text>
+<text x="391" y="138" font-size="12" fill="#59636e" text-anchor="middle">Natal</text>
+<text x="441" y="138" font-size="12" fill="#59636e" text-anchor="middle">Decades</text>
+<text x="493" y="138" font-size="12" fill="#59636e" text-anchor="middle">Years</text>
+<text x="590" y="138" font-size="12" fill="#59636e" text-anchor="end">Compressed</text>
+<path d="M0 147.5h600" stroke="#d1d9e0"/>
+<text x="10" y="169" font-size="13" font-weight="600" fill="#1f2328">v3.0</text>
+<text x="112" y="169" font-size="12.5" fill="#59636e" style="font-variant-numeric:tabular-nums">2026-05</text>
+<text x="190" y="169" font-size="13" fill="#1f2328" style="font-variant-numeric:tabular-nums">1924–1983</text>
+<text x="360" y="169" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">518,400</text>
+<text x="441" y="169" font-size="12" fill="#59636e" text-anchor="middle">Samples</text>
+<text x="590" y="169" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">5.5 GB</text>
+<path d="M0 178.5h600" stroke="#d1d9e0" stroke-opacity="0.6"/>
+<text x="10" y="196" font-size="13" font-weight="600" fill="#1f2328">v4.0</text>
+<text x="112" y="196" font-size="12.5" fill="#59636e" style="font-variant-numeric:tabular-nums">2026-10</text>
+<text x="190" y="196" font-size="13" fill="#1f2328" style="font-variant-numeric:tabular-nums">1950–2026</text>
+<text x="360" y="196" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">674,976</text>
+<circle cx="391" cy="191.5" r="4" fill="#59636e"/>
+<circle cx="441" cy="191.5" r="3.5" fill="none" stroke="#d1d9e0"/>
+<circle cx="493" cy="191.5" r="3.5" fill="none" stroke="#d1d9e0"/>
+<text x="590" y="196" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">161 MB</text>
+<path d="M0 205.5h600" stroke="#d1d9e0" stroke-opacity="0.6"/>
+<text x="10" y="223" font-size="13" font-weight="600" fill="#1f2328">v5.0</text>
+<text x="112" y="223" font-size="12.5" fill="#59636e" style="font-variant-numeric:tabular-nums">2026-12</text>
+<text x="190" y="223" font-size="13" fill="#1f2328" style="font-variant-numeric:tabular-nums">1950–2050</text>
+<text x="360" y="223" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">885,360</text>
+<circle cx="391" cy="218.5" r="4" fill="#59636e"/>
+<circle cx="441" cy="218.5" r="3.5" fill="none" stroke="#d1d9e0"/>
+<circle cx="493" cy="218.5" r="3.5" fill="none" stroke="#d1d9e0"/>
+<text x="590" y="223" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">332 MB</text>
+<path d="M0 232.5h600" stroke="#d1d9e0" stroke-opacity="0.6"/>
+<text x="10" y="250" font-size="13" font-weight="600" fill="#1f2328">v6.0</text>
+<text x="112" y="250" font-size="12.5" fill="#59636e" style="font-variant-numeric:tabular-nums">2026-12</text>
+<text x="190" y="250" font-size="13" fill="#1f2328" style="font-variant-numeric:tabular-nums">1900–2099</text>
+<text x="360" y="250" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">516,984</text>
+<circle cx="391" cy="245.5" r="4" fill="#59636e"/>
+<circle cx="441" cy="245.5" r="4" fill="#59636e"/>
+<circle cx="493" cy="245.5" r="4" fill="#59636e"/>
+<text x="590" y="250" font-size="13" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">30.16 GB</text>
+<rect x="0" y="259" width="600" height="28" rx="5" fill="#0b7a6c" fill-opacity="0.11"/>
+<text x="10" y="277" font-size="13" font-weight="600" fill="#0b7a6c">Final edition</text>
+<text x="112" y="277" font-size="12.5" fill="#59636e" style="font-variant-numeric:tabular-nums">2026-12</text>
+<text x="190" y="277" font-size="13" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">60-year cycle</text>
+<text x="360" y="277" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">518,400</text>
+<circle cx="391" cy="272.5" r="4" fill="#0b7a6c"/>
+<circle cx="441" cy="272.5" r="4" fill="#0b7a6c"/>
+<circle cx="493" cy="272.5" r="4" fill="#0b7a6c"/>
+<text x="590" y="277" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end" style="font-variant-numeric:tabular-nums">38.58 GB</text>
+<text font-size="12" x="10" y="309" ><tspan font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">896,313,600</tspan><tspan dx="5" fill="#59636e">Total passages</tspan><tspan dx="8" fill="#59636e">·</tspan><tspan dx="8" fill="#59636e">Raw JSONL</tspan><tspan dx="5" font-weight="600" fill="#1f2328" style="font-variant-numeric:tabular-nums">2.362 TB</tspan></text>
 </svg>

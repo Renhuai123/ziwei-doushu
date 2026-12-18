@@ -1,55 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="626" viewBox="0 0 780 626" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
-<title id="title">The 14 major stars in 12 palaces</title>
-<desc id="description">From Chou, find Si and You in the same triad and Wei opposite.</desc>
-<rect x="0" y="0" width="780" height="626" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
-<text x="27" y="50" fill="#172e39" font-size="31" font-weight="700" text-anchor="start">The 14 major stars in 12 palaces</text>
-<text x="750" y="48" fill="#526773" font-size="23" font-weight="550" text-anchor="end">120° E</text>
-<rect x="392" y="471" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="482" y="509" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Zi · Siblings</text>
-<text x="482" y="562" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Pojun</text>
-<rect x="207" y="471" width="181" height="127" rx="5" fill="#006d62" stroke="#b9ccc9" stroke-width="1"/>
-<text x="297" y="509" fill="#ffffff" font-size="20" font-weight="700" text-anchor="middle">Chou · Life</text>
-<text x="297" y="562" fill="#ffffff" font-size="23" font-weight="500" text-anchor="middle">Tianji</text>
-<rect x="22" y="471" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="112" y="509" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Yin · Parents</text>
-<text x="112" y="548" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Ziwei</text>
-<text x="112" y="581" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Tianfu</text>
-<rect x="22" y="340" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="112" y="378" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Mao · Spirit</text>
-<text x="112" y="431" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Taiyin</text>
-<rect x="22" y="209" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="112" y="247" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Chen · Property</text>
-<text x="112" y="300" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Tanlang</text>
-<rect x="22" y="78" width="181" height="127" rx="5" fill="#e2f1eb" stroke="#006d62" stroke-width="1.8"/>
-<text x="112" y="116" fill="#006d62" font-size="20" font-weight="700" text-anchor="middle">Si · Career</text>
-<text x="112" y="169" fill="#006d62" font-size="23" font-weight="500" text-anchor="middle">Jumen</text>
-<rect x="207" y="78" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="297" y="116" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Wu · Friends</text>
-<text x="297" y="155" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Lianzhen</text>
-<text x="297" y="188" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Tianxiang</text>
-<rect x="392" y="78" width="181" height="127" rx="5" fill="#fceade" stroke="#a44724" stroke-width="1.8"/>
-<text x="482" y="116" fill="#a44724" font-size="20" font-weight="700" text-anchor="middle">Wei · Travel</text>
-<text x="482" y="169" fill="#a44724" font-size="23" font-weight="500" text-anchor="middle">Tianliang</text>
-<rect x="577" y="78" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="667" y="116" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Shen · Health</text>
-<text x="667" y="169" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Qisha</text>
-<rect x="577" y="209" width="181" height="127" rx="5" fill="#e2f1eb" stroke="#006d62" stroke-width="1.8"/>
-<text x="667" y="247" fill="#006d62" font-size="20" font-weight="700" text-anchor="middle">You · Wealth</text>
-<text x="667" y="300" fill="#006d62" font-size="23" font-weight="500" text-anchor="middle">Tiantong</text>
-<rect x="577" y="340" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="667" y="378" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Xu · Children</text>
-<text x="667" y="431" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Wuqu</text>
-<rect x="577" y="471" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="667" y="509" fill="#172e39" font-size="20" font-weight="700" text-anchor="middle">Hai · Spouse</text>
-<text x="667" y="562" fill="#172e39" font-size="23" font-weight="500" text-anchor="middle">Taiyang</text>
-<rect x="207" y="209" width="366" height="258" rx="5" fill="#eef3f0" stroke="none" stroke-width="1"/>
-<path d="M294 237 L466 267 L354 301 Z" stroke="#006d62" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path d="M354 301 L432 237" fill="none" stroke="#a44724" stroke-width="2.6" stroke-dasharray="6 4"/>
-<circle cx="294" cy="237" r="6" fill="#006d62"/>
-<circle cx="466" cy="267" r="6" fill="#006d62"/>
-<circle cx="354" cy="301" r="6" fill="#006d62"/>
-<circle cx="432" cy="237" r="6" fill="#a44724"/>
-<text x="390" y="352" fill="#172e39" font-size="27" font-weight="700" text-anchor="middle">Life Palace in Chou</text>
-<text x="390" y="396" fill="#006d62" font-size="24" font-weight="650" text-anchor="middle">Triad   Chou · Si · You</text>
-<text x="390" y="433" fill="#a44724" font-size="24" font-weight="650" text-anchor="middle">Opposite   Wei</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="339" viewBox="0 0 600 339" role="img" lang="en" xml:lang="en" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>The 14 major stars in 12 palaces</title>
+<desc>From Chou, find Si and You in the same triad and Wei opposite.</desc>
+<rect x="0.5" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="150.25" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="300" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="0.5" y="85.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="85.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="0.5" y="169.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="169.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="0.5" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="150.25" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="300" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<path d="M225.12 253.5L150.25 85.5L449.75 127.5Z" fill="#0b7a6c" fill-opacity="0.06" stroke="#0b7a6c" stroke-linejoin="round"/>
+<path d="M225.12 253.5L374.88 85.5" stroke="#b0522a" stroke-dasharray="4 4"/>
+<rect x="0.5" y="1.5" width="149.75" height="84" fill="#0b7a6c" fill-opacity="0.05" stroke="#0b7a6c" stroke-width="1"/>
+<text x="12.5" y="26.5" font-size="12.5" fill="#0b7a6c">Si · Career</text>
+<text x="12.5" y="50.5" font-size="17" font-weight="600" fill="#0b7a6c">Jumen</text>
+<text x="12.5" y="72.5" font-size="12" font-weight="600" fill="#0b7a6c">Triad</text>
+<text x="162.25" y="26.5" font-size="12.5" fill="#59636e">Wu · Friends</text>
+<text x="162.25" y="50.5" font-size="17" fill="#1f2328">Lianzhen</text>
+<text x="162.25" y="72.5" font-size="17" fill="#1f2328">Tianxiang</text>
+<rect x="300" y="1.5" width="149.75" height="84" fill="#b0522a" fill-opacity="0.05" stroke="#b0522a" stroke-width="1"/>
+<text x="312" y="26.5" font-size="12.5" fill="#b0522a">Wei · Travel</text>
+<text x="312" y="50.5" font-size="17" font-weight="600" fill="#b0522a">Tianliang</text>
+<text x="312" y="72.5" font-size="12" font-weight="600" fill="#b0522a">Opposite</text>
+<text x="461.75" y="26.5" font-size="12.5" fill="#59636e">Shen · Health</text>
+<text x="461.75" y="50.5" font-size="17" fill="#1f2328">Qisha</text>
+<text x="12.5" y="110.5" font-size="12.5" fill="#59636e">Chen · Property</text>
+<text x="12.5" y="134.5" font-size="17" fill="#1f2328">Tanlang</text>
+<rect x="449.75" y="85.5" width="149.75" height="84" fill="#0b7a6c" fill-opacity="0.05" stroke="#0b7a6c" stroke-width="1"/>
+<text x="461.75" y="110.5" font-size="12.5" fill="#0b7a6c">You · Wealth</text>
+<text x="461.75" y="134.5" font-size="17" font-weight="600" fill="#0b7a6c">Tiantong</text>
+<text x="461.75" y="156.5" font-size="12" font-weight="600" fill="#0b7a6c">Triad</text>
+<text x="12.5" y="194.5" font-size="12.5" fill="#59636e">Mao · Spirit</text>
+<text x="12.5" y="218.5" font-size="17" fill="#1f2328">Taiyin</text>
+<text x="461.75" y="194.5" font-size="12.5" fill="#59636e">Xu · Children</text>
+<text x="461.75" y="218.5" font-size="17" fill="#1f2328">Wuqu</text>
+<text x="12.5" y="278.5" font-size="12.5" fill="#59636e">Yin · Parents</text>
+<text x="12.5" y="302.5" font-size="17" fill="#1f2328">Ziwei</text>
+<text x="12.5" y="324.5" font-size="17" fill="#1f2328">Tianfu</text>
+<rect x="150.25" y="253.5" width="149.75" height="84" fill="#0b7a6c" fill-opacity="0.13" stroke="#0b7a6c" stroke-width="1.5"/>
+<text x="162.25" y="278.5" font-size="12.5" font-weight="600" fill="#0b7a6c">Chou · Life</text>
+<text x="162.25" y="302.5" font-size="17" font-weight="600" fill="#0b7a6c">Tianji</text>
+<text x="312" y="278.5" font-size="12.5" fill="#59636e">Zi · Siblings</text>
+<text x="312" y="302.5" font-size="17" fill="#1f2328">Pojun</text>
+<text x="461.75" y="278.5" font-size="12.5" fill="#59636e">Hai · Spouse</text>
+<text x="461.75" y="302.5" font-size="17" fill="#1f2328">Taiyang</text>
+<circle cx="225.12" cy="253.5" r="3.5" fill="#0b7a6c"/>
+<circle cx="150.25" cy="85.5" r="3.5" fill="#0b7a6c"/>
+<circle cx="449.75" cy="127.5" r="3.5" fill="#0b7a6c"/>
+<circle cx="374.88" cy="85.5" r="3.5" fill="#b0522a"/>
 </svg>

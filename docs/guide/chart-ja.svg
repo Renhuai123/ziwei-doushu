@@ -1,55 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="626" viewBox="0 0 780 626" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'PingFang TC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
-<title id="title">十二宮と十四主星</title>
-<desc id="description">命宮の丑、三合の巳と酉、対宮の未を示す。</desc>
-<rect x="0" y="0" width="780" height="626" rx="14" fill="#f7f8f5" stroke="none" stroke-width="1"/>
-<text x="27" y="50" fill="#172e39" font-size="31" font-weight="700" text-anchor="start">十二宮と十四主星</text>
-<text x="750" y="48" fill="#526773" font-size="23" font-weight="550" text-anchor="end">東経 120°</text>
-<rect x="392" y="471" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="482" y="509" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">子・兄弟</text>
-<text x="482" y="562" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">破軍</text>
-<rect x="207" y="471" width="181" height="127" rx="5" fill="#006d62" stroke="#b9ccc9" stroke-width="1"/>
-<text x="297" y="509" fill="#ffffff" font-size="24" font-weight="700" text-anchor="middle">丑・命宮</text>
-<text x="297" y="562" fill="#ffffff" font-size="26" font-weight="500" text-anchor="middle">天機</text>
-<rect x="22" y="471" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="112" y="509" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">寅・父母</text>
-<text x="112" y="548" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">紫微</text>
-<text x="112" y="581" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">天府</text>
-<rect x="22" y="340" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="112" y="378" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">卯・福德</text>
-<text x="112" y="431" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">太陰</text>
-<rect x="22" y="209" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="112" y="247" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">辰・田宅</text>
-<text x="112" y="300" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">貪狼</text>
-<rect x="22" y="78" width="181" height="127" rx="5" fill="#e2f1eb" stroke="#006d62" stroke-width="1.8"/>
-<text x="112" y="116" fill="#006d62" font-size="24" font-weight="700" text-anchor="middle">巳・官祿</text>
-<text x="112" y="169" fill="#006d62" font-size="26" font-weight="500" text-anchor="middle">巨門</text>
-<rect x="207" y="78" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="297" y="116" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">午・僕役</text>
-<text x="297" y="155" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">廉貞</text>
-<text x="297" y="188" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">天相</text>
-<rect x="392" y="78" width="181" height="127" rx="5" fill="#fceade" stroke="#a44724" stroke-width="1.8"/>
-<text x="482" y="116" fill="#a44724" font-size="24" font-weight="700" text-anchor="middle">未・遷移</text>
-<text x="482" y="169" fill="#a44724" font-size="26" font-weight="500" text-anchor="middle">天梁</text>
-<rect x="577" y="78" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="667" y="116" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">申・疾厄</text>
-<text x="667" y="169" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">七殺</text>
-<rect x="577" y="209" width="181" height="127" rx="5" fill="#e2f1eb" stroke="#006d62" stroke-width="1.8"/>
-<text x="667" y="247" fill="#006d62" font-size="24" font-weight="700" text-anchor="middle">酉・財帛</text>
-<text x="667" y="300" fill="#006d62" font-size="26" font-weight="500" text-anchor="middle">天同</text>
-<rect x="577" y="340" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="667" y="378" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">戌・子女</text>
-<text x="667" y="431" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">武曲</text>
-<rect x="577" y="471" width="181" height="127" rx="5" fill="#ffffff" stroke="#b9ccc9" stroke-width="1"/>
-<text x="667" y="509" fill="#172e39" font-size="24" font-weight="700" text-anchor="middle">亥・夫妻</text>
-<text x="667" y="562" fill="#172e39" font-size="26" font-weight="500" text-anchor="middle">太陽</text>
-<rect x="207" y="209" width="366" height="258" rx="5" fill="#eef3f0" stroke="none" stroke-width="1"/>
-<path d="M294 237 L466 267 L354 301 Z" stroke="#006d62" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path d="M354 301 L432 237" fill="none" stroke="#a44724" stroke-width="2.6" stroke-dasharray="6 4"/>
-<circle cx="294" cy="237" r="6" fill="#006d62"/>
-<circle cx="466" cy="267" r="6" fill="#006d62"/>
-<circle cx="354" cy="301" r="6" fill="#006d62"/>
-<circle cx="432" cy="237" r="6" fill="#a44724"/>
-<text x="390" y="352" fill="#172e39" font-size="27" font-weight="700" text-anchor="middle">命宮は丑</text>
-<text x="390" y="396" fill="#006d62" font-size="24" font-weight="650" text-anchor="middle">三合　丑・巳・酉</text>
-<text x="390" y="433" fill="#a44724" font-size="24" font-weight="650" text-anchor="middle">対宮　未</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="339" viewBox="0 0 600 339" role="img" lang="ja" xml:lang="ja" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<title>十二宮と十四主星</title>
+<desc>命宮の丑、三合の巳と酉、対宮の未を示す。</desc>
+<rect x="0.5" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="150.25" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="300" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="1.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="0.5" y="85.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="85.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="0.5" y="169.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="169.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="0.5" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="150.25" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="300" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<rect x="449.75" y="253.5" width="149.75" height="84" fill="none" stroke="#d1d9e0"/>
+<path d="M225.12 253.5L150.25 85.5L449.75 127.5Z" fill="#0b7a6c" fill-opacity="0.06" stroke="#0b7a6c" stroke-linejoin="round"/>
+<path d="M225.12 253.5L374.88 85.5" stroke="#b0522a" stroke-dasharray="4 4"/>
+<rect x="0.5" y="1.5" width="149.75" height="84" fill="#0b7a6c" fill-opacity="0.05" stroke="#0b7a6c" stroke-width="1"/>
+<text x="12.5" y="26.5" font-size="12.5" fill="#0b7a6c">巳・官祿</text>
+<text x="12.5" y="50.5" font-size="17" font-weight="600" fill="#0b7a6c">巨門</text>
+<text x="12.5" y="72.5" font-size="12" font-weight="600" fill="#0b7a6c">三合</text>
+<text x="162.25" y="26.5" font-size="12.5" fill="#59636e">午・僕役</text>
+<text x="162.25" y="50.5" font-size="17" fill="#1f2328">廉貞</text>
+<text x="162.25" y="72.5" font-size="17" fill="#1f2328">天相</text>
+<rect x="300" y="1.5" width="149.75" height="84" fill="#b0522a" fill-opacity="0.05" stroke="#b0522a" stroke-width="1"/>
+<text x="312" y="26.5" font-size="12.5" fill="#b0522a">未・遷移</text>
+<text x="312" y="50.5" font-size="17" font-weight="600" fill="#b0522a">天梁</text>
+<text x="312" y="72.5" font-size="12" font-weight="600" fill="#b0522a">対宮</text>
+<text x="461.75" y="26.5" font-size="12.5" fill="#59636e">申・疾厄</text>
+<text x="461.75" y="50.5" font-size="17" fill="#1f2328">七殺</text>
+<text x="12.5" y="110.5" font-size="12.5" fill="#59636e">辰・田宅</text>
+<text x="12.5" y="134.5" font-size="17" fill="#1f2328">貪狼</text>
+<rect x="449.75" y="85.5" width="149.75" height="84" fill="#0b7a6c" fill-opacity="0.05" stroke="#0b7a6c" stroke-width="1"/>
+<text x="461.75" y="110.5" font-size="12.5" fill="#0b7a6c">酉・財帛</text>
+<text x="461.75" y="134.5" font-size="17" font-weight="600" fill="#0b7a6c">天同</text>
+<text x="461.75" y="156.5" font-size="12" font-weight="600" fill="#0b7a6c">三合</text>
+<text x="12.5" y="194.5" font-size="12.5" fill="#59636e">卯・福德</text>
+<text x="12.5" y="218.5" font-size="17" fill="#1f2328">太陰</text>
+<text x="461.75" y="194.5" font-size="12.5" fill="#59636e">戌・子女</text>
+<text x="461.75" y="218.5" font-size="17" fill="#1f2328">武曲</text>
+<text x="12.5" y="278.5" font-size="12.5" fill="#59636e">寅・父母</text>
+<text x="12.5" y="302.5" font-size="17" fill="#1f2328">紫微</text>
+<text x="12.5" y="324.5" font-size="17" fill="#1f2328">天府</text>
+<rect x="150.25" y="253.5" width="149.75" height="84" fill="#0b7a6c" fill-opacity="0.13" stroke="#0b7a6c" stroke-width="1.5"/>
+<text x="162.25" y="278.5" font-size="12.5" font-weight="600" fill="#0b7a6c">丑・命宮</text>
+<text x="162.25" y="302.5" font-size="17" font-weight="600" fill="#0b7a6c">天機</text>
+<text x="312" y="278.5" font-size="12.5" fill="#59636e">子・兄弟</text>
+<text x="312" y="302.5" font-size="17" fill="#1f2328">破軍</text>
+<text x="461.75" y="278.5" font-size="12.5" fill="#59636e">亥・夫妻</text>
+<text x="461.75" y="302.5" font-size="17" fill="#1f2328">太陽</text>
+<circle cx="225.12" cy="253.5" r="3.5" fill="#0b7a6c"/>
+<circle cx="150.25" cy="85.5" r="3.5" fill="#0b7a6c"/>
+<circle cx="449.75" cy="127.5" r="3.5" fill="#0b7a6c"/>
+<circle cx="374.88" cy="85.5" r="3.5" fill="#b0522a"/>
 </svg>
