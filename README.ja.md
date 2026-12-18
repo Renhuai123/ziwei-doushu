@@ -12,7 +12,99 @@
 
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/report-ja-dark.svg"><img src="./docs/guide/report-ja.svg" alt="『天紀』講義ノート、命盤の計算、v3.2データセットの公開成果。" width="600"></picture></p>
+**講義の校訂** · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash
+
+<table>
+<thead>
+<tr>
+<th width="174" nowrap>講義映像</th>
+<th width="174" nowrap>フレーム数</th>
+<th width="174" nowrap>字幕の文数</th>
+<th width="174" nowrap>独立した記録</th>
+<th width="174" nowrap>ノートを照合</th>
+<th width="174" nowrap>校訂ノート</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" nowrap>17&nbsp;回</td>
+<td align="center" nowrap>1,604,675</td>
+<td align="center" nowrap>23,282</td>
+<td align="center" nowrap>51&nbsp;冊</td>
+<td align="center" nowrap>613&nbsp;区間</td>
+<td align="center" nowrap><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><b>26,337&nbsp;件</b></a></td>
+</tr>
+</tbody>
+</table>
+
+**命盤データセット**
+
+<table>
+<thead>
+<tr>
+<th width="150" align="left" nowrap>バージョン</th>
+<th width="120" align="left" nowrap>公開</th>
+<th width="180" align="left" nowrap>収録範囲</th>
+<th width="120" align="right" nowrap>命盤</th>
+<th width="100" align="center" nowrap>本命</th>
+<th width="110" align="center" nowrap>大限</th>
+<th width="100" align="center" nowrap>流年</th>
+<th width="160" align="right" nowrap>圧縮後</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v3.0-samples">v3.0</a></td>
+<td nowrap>2026-05</td>
+<td nowrap>1924–1983年</td>
+<td align="right" nowrap>518,400</td>
+<td colspan="3" align="center" nowrap>サンプル</td>
+<td align="right" nowrap>5.5&nbsp;GB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v4.0-13d">v4.0</a></td>
+<td nowrap>2026-10</td>
+<td nowrap>1950–2026年</td>
+<td align="right" nowrap>674,976</td>
+<td align="center">●</td>
+<td align="center">○</td>
+<td align="center">○</td>
+<td align="right" nowrap>161&nbsp;MB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050">v5.0</a></td>
+<td nowrap>2026-12</td>
+<td nowrap>1950–2050年</td>
+<td align="right" nowrap>885,360</td>
+<td align="center">●</td>
+<td align="center">○</td>
+<td align="center">○</td>
+<td align="right" nowrap>332&nbsp;MB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity">v6.0</a></td>
+<td nowrap>2026-12</td>
+<td nowrap>1900–2099年</td>
+<td align="right" nowrap>516,984</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="right" nowrap>30.16&nbsp;GB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><b>最終版</b></a></td>
+<td nowrap>2026-12</td>
+<td nowrap><b>六十干支</b></td>
+<td align="right" nowrap><b>518,400</b></td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="right" nowrap><b>38.58&nbsp;GB</b></td>
+</tr>
+</tbody>
+</table>
+
+**896,313,600** 解説の総数 · 圧縮前 **2.362&nbsp;TB**
 
 ## 1. プロジェクトの背景と目的
 
@@ -28,7 +120,7 @@
 
 ## 2. 研究方法と実装
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-ja-dark.svg"><img src="./docs/guide/overview-ja.svg" alt="全17回の講義から26,337件の記録を作成。出生情報から十二宮を計算し、日付索引で518,400通りの命盤の解説を検索。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-ja-dark.svg"><img src="./docs/guide/overview-ja.svg" alt="全17回の講義から26,337件の記録を作成。出生情報から十二宮を計算し、日付索引で518,400通りの命盤の解説を検索。" width="100%"></picture></p>
 
 <p align="center"><a href="#reading-example">講義の校訂</a> · <a href="#chart-example">命盤の例</a> · <a href="#index-example">検索例</a> · <a href="#results">成果へ</a></p>
 
@@ -75,11 +167,11 @@
 
 経度20度の差は80分に相当します。この日の均時差は約マイナス13分です。補正した[真太陽時](./lib/ziwei/true-solar-time.ts)は、一方が23時を過ぎ、もう一方はまだ23時前です。標準設定では晩子時を翌日とするため、命盤の日付は2月1日と1月31日に分かれます。
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-ja-dark.svg"><img src="./docs/guide/solar-ja.svg" alt="東経100度では21:56:56で当日の亥の刻、120度では23:16:56で翌日の子の刻。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-ja-dark.svg"><img src="./docs/guide/solar-ja.svg" alt="東経100度では21:56:56で当日の亥の刻、120度では23:16:56で翌日の子の刻。" width="100%"></picture></p>
 
 **東経120度の命盤をたどります。** [入力処理](./lib/ziwei/chart-entry.ts)で補正した日付と時支を[命盤の計算部分](./lib/ziwei/algorithm.ts)に渡します。図には十四主星だけを載せました。下の緑色が命宮の丑で、天機が入ります。次に巳の巨門、酉の天同、最後に向かいの未の天梁を確認します。
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-ja-dark.svg"><img src="./docs/guide/chart-ja.svg" alt="命宮は丑で主星は天機。官禄宮は巳、財帛宮は酉、遷移宮は未。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-ja-dark.svg"><img src="./docs/guide/chart-ja.svg" alt="命宮は丑で主星は天機。官禄宮は巳、財帛宮は酉、遷移宮は未。" width="100%"></picture></p>
 
 講義の例は巳から、こちらは丑から出発します。三角形の頂点は同じですが、**対宮は亥から未に変わります**。[講義の図と見比べる](#reading-example)
 
@@ -100,7 +192,7 @@
 
 1985年7月4日20時10分、上海生まれの男性を例にします。検索ツールで真太陽時に直し、暦の索引を引くと乙丑年の旧暦5月17日です。戌の刻と性別を加えると、命盤番号は `01-05-17-10-male` になります。
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-ja-dark.svg"><img src="./docs/guide/lookup-ja.svg" alt="命盤番号 01-05-17-10-male に対応するファイルは jiazi-01-yichou.jsonl.zst。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-ja-dark.svg"><img src="./docs/guide/lookup-ja.svg" alt="命盤番号 01-05-17-10-male に対応するファイルは jiazi-01-yichou.jsonl.zst。" width="100%"></picture></p>
 
 先頭の `01` が乙丑に対応します。索引とツールを含むこの例のダウンロード量は約 **666 MB** です。[検索コマンド](#datasets)を使うと、本命、12期の大限、1歳から120歳までの流年の解説を確認できます。
 
@@ -125,7 +217,7 @@
 
 各命盤には13項目の解説があります。本命1回、12期の大限、1歳から120歳までの流年を合わせて、**命盤1枚につき1,729件**です。
 
-<p align="center"><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-ja-dark.svg"><img src="./docs/guide/dataset-ja.svg" alt="圧縮前2.362 TB、圧縮後38.58 GB。518,400通りの命盤に各1,729件、合計896,313,600件の解説。" width="600"></picture></a></p>
+<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-ja-dark.svg"><img src="./docs/guide/dataset-ja.svg" alt="圧縮前2.362 TB、圧縮後38.58 GB。518,400通りの命盤に各1,729件、合計896,313,600件の解説。" width="100%"></picture></a></p>
 
 **[最終版をダウンロード](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [命盤の検索](#datasets) · [ファイル一覧](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 照合表](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 

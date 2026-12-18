@@ -12,7 +12,99 @@
 
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/report-en-dark.svg"><img src="./docs/guide/report-en.svg" alt="The Tian Ji notes, open charting engine and v3.2 dataset." width="600"></picture></p>
+**Lecture archive** · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash
+
+<table>
+<thead>
+<tr>
+<th width="174" nowrap>Episodes</th>
+<th width="174" nowrap>Video frames</th>
+<th width="174" nowrap>Subtitle cues</th>
+<th width="174" nowrap>Notebooks</th>
+<th width="174" nowrap>Sections</th>
+<th width="174" nowrap>Edited entries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" nowrap>17</td>
+<td align="center" nowrap>1,604,675</td>
+<td align="center" nowrap>23,282</td>
+<td align="center" nowrap>51</td>
+<td align="center" nowrap>613</td>
+<td align="center" nowrap><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><b>26,337</b></a></td>
+</tr>
+</tbody>
+</table>
+
+**Chart dataset**
+
+<table>
+<thead>
+<tr>
+<th width="150" align="left" nowrap>Version</th>
+<th width="120" align="left" nowrap>Released</th>
+<th width="180" align="left" nowrap>Coverage</th>
+<th width="120" align="right" nowrap>Charts</th>
+<th width="100" align="center" nowrap>Natal</th>
+<th width="110" align="center" nowrap>Decades</th>
+<th width="100" align="center" nowrap>Years</th>
+<th width="160" align="right" nowrap>Compressed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v3.0-samples">v3.0</a></td>
+<td nowrap>2026-05</td>
+<td nowrap>1924–1983</td>
+<td align="right" nowrap>518,400</td>
+<td colspan="3" align="center" nowrap>Samples</td>
+<td align="right" nowrap>5.5&nbsp;GB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v4.0-13d">v4.0</a></td>
+<td nowrap>2026-10</td>
+<td nowrap>1950–2026</td>
+<td align="right" nowrap>674,976</td>
+<td align="center">●</td>
+<td align="center">○</td>
+<td align="center">○</td>
+<td align="right" nowrap>161&nbsp;MB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050">v5.0</a></td>
+<td nowrap>2026-12</td>
+<td nowrap>1950–2050</td>
+<td align="right" nowrap>885,360</td>
+<td align="center">●</td>
+<td align="center">○</td>
+<td align="center">○</td>
+<td align="right" nowrap>332&nbsp;MB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity">v6.0</a></td>
+<td nowrap>2026-12</td>
+<td nowrap>1900–2099</td>
+<td align="right" nowrap>516,984</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="right" nowrap>30.16&nbsp;GB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><b>Final&nbsp;edition</b></a></td>
+<td nowrap>2026-12</td>
+<td nowrap><b>60-year&nbsp;cycle</b></td>
+<td align="right" nowrap><b>518,400</b></td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="right" nowrap><b>38.58&nbsp;GB</b></td>
+</tr>
+</tbody>
+</table>
+
+**896,313,600** Total passages · Raw JSONL **2.362&nbsp;TB**
 
 ## 1. Background and purpose
 
@@ -28,7 +120,7 @@ Zi Wei Dou Shu is our first project at [Ouranic](https://ouranic.ai/?from=gh-rea
 
 ## 2. Methods and implementation
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-en-dark.svg"><img src="./docs/guide/overview-en.svg" alt="17 lectures lead to 26,337 entries. Birth data determine a chart. A calendar index locates readings for 518,400 charts." width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-en-dark.svg"><img src="./docs/guide/overview-en.svg" alt="17 lectures lead to 26,337 entries. Birth data determine a chart. A calendar index locates readings for 518,400 charts." width="100%"></picture></p>
 
 <p align="center"><a href="#reading-example">Read a passage</a> · <a href="#chart-example">Trace a chart</a> · <a href="#index-example">Look up a file</a> · <a href="#results">Results</a></p>
 
@@ -75,11 +167,11 @@ Take a [regression test](./scripts/regression/form-true-solar-day.test.ts) for 2
 
 Those 20 degrees of longitude account for 80 minutes. The equation of time adds a correction of about −13 minutes on that date. The two [solar times](./lib/ziwei/true-solar-time.ts) now fall on opposite sides of 23:00. Under the default late Zi rule one chart uses 1 February and the other uses 31 January.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-en-dark.svg"><img src="./docs/guide/solar-en.svg" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-en-dark.svg"><img src="./docs/guide/solar-en.svg" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="100%"></picture></p>
 
 **Follow the 120° E example.** The [chart entry point](./lib/ziwei/chart-entry.ts) passes the adjusted date and hour branch to the [engine](./lib/ziwei/algorithm.ts). The diagram shows only the 14 major stars. Start at Chou, the green Life Palace with Tianji. Find Jumen in Si, Tiantong in You and Tianliang opposite in Wei.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-en-dark.svg"><img src="./docs/guide/chart-en.svg" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-en-dark.svg"><img src="./docs/guide/chart-en.svg" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="100%"></picture></p>
 
 The lecture starts at Si. This example starts at Chou. The triangle stays the same, but **the opposite palace moves from Hai to Wei**. [Compare the lecture drawings](#reading-example).
 
@@ -100,7 +192,7 @@ The [final dataset](https://github.com/Renhuai123/ziwei-doushu/releases/tag/fina
 
 For a male born in Shanghai at 20:10 on 4 July 1985, the offline tool converts the clock reading to solar time. The calendar index gives month 5, day 17 of the Yichou year. Adding the Xu hour and sex gives the chart key `01-05-17-10-male`.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-en-dark.svg"><img src="./docs/guide/lookup-en.svg" alt="Chart 01-05-17-10-male is stored in jiazi-01-yichou.jsonl.zst." width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-en-dark.svg"><img src="./docs/guide/lookup-en.svg" alt="Chart 01-05-17-10-male is stored in jiazi-01-yichou.jsonl.zst." width="100%"></picture></p>
 
 The initial `01` selects the Yichou file. This example needs about **666 MB** including the indexes and tools. Run the [lookup commands](#datasets) to retrieve natal readings, 12 ten-year periods and yearly readings for ages 1 to 120.
 
@@ -125,7 +217,7 @@ The initial `01` selects the Yichou file. This example needs about **666 MB** in
 
 Each chart covers 13 topics at three scales. There is one natal reading per topic, one for each of 12 ten-year periods and one for every age from 1 to 120. That gives **1,729 passages per chart**.
 
-<p align="center"><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-en-dark.svg"><img src="./docs/guide/dataset-en.svg" alt="2.362 TB of JSONL compresses to 38.58 GB. Each of 518,400 charts has 1,729 passages, for 896,313,600 in total." width="600"></picture></a></p>
+<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-en-dark.svg"><img src="./docs/guide/dataset-en.svg" alt="2.362 TB of JSONL compresses to 38.58 GB. Each of 518,400 charts has 1,729 passages, for 896,313,600 in total." width="100%"></picture></a></p>
 
 **[Download the dataset](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [Look up a chart](#datasets) · [Manifest](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 checksums](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 

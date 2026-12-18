@@ -12,7 +12,99 @@
 
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/report-zh-dark.svg"><img src="./docs/guide/report-zh.svg" alt="17 集《天纪》课堂笔记、排盘引擎和 v3.2 数据集的公开成果。" width="600"></picture></p>
+**课堂校读** · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash
+
+<table>
+<thead>
+<tr>
+<th width="174" nowrap>课堂录像</th>
+<th width="174" nowrap>录像帧数</th>
+<th width="174" nowrap>字幕句数</th>
+<th width="174" nowrap>三家独立记录</th>
+<th width="174" nowrap>分段对读</th>
+<th width="174" nowrap>校订笔记</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" nowrap>17&nbsp;集</td>
+<td align="center" nowrap>1,604,675</td>
+<td align="center" nowrap>23,282</td>
+<td align="center" nowrap>51&nbsp;份</td>
+<td align="center" nowrap>613&nbsp;段</td>
+<td align="center" nowrap><a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><b>26,337&nbsp;条</b></a></td>
+</tr>
+</tbody>
+</table>
+
+**命盘数据集**
+
+<table>
+<thead>
+<tr>
+<th width="150" align="left" nowrap>版本</th>
+<th width="120" align="left" nowrap>发布</th>
+<th width="180" align="left" nowrap>收录范围</th>
+<th width="120" align="right" nowrap>命盘</th>
+<th width="100" align="center" nowrap>本命</th>
+<th width="110" align="center" nowrap>大限</th>
+<th width="100" align="center" nowrap>流年</th>
+<th width="160" align="right" nowrap>压缩后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v3.0-samples">v3.0</a></td>
+<td nowrap>2026-05</td>
+<td nowrap>1924–1983&nbsp;年</td>
+<td align="right" nowrap>518,400</td>
+<td colspan="3" align="center" nowrap>样本</td>
+<td align="right" nowrap>5.5&nbsp;GB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v4.0-13d">v4.0</a></td>
+<td nowrap>2026-10</td>
+<td nowrap>1950–2026&nbsp;年</td>
+<td align="right" nowrap>674,976</td>
+<td align="center">●</td>
+<td align="center">○</td>
+<td align="center">○</td>
+<td align="right" nowrap>161&nbsp;MB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v5.0-1950-2050">v5.0</a></td>
+<td nowrap>2026-12</td>
+<td nowrap>1950–2050&nbsp;年</td>
+<td align="right" nowrap>885,360</td>
+<td align="center">●</td>
+<td align="center">○</td>
+<td align="center">○</td>
+<td align="right" nowrap>332&nbsp;MB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/v6.0-all-humanity">v6.0</a></td>
+<td nowrap>2026-12</td>
+<td nowrap>1900–2099&nbsp;年</td>
+<td align="right" nowrap>516,984</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="right" nowrap>30.16&nbsp;GB</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><b>最终版</b></a></td>
+<td nowrap>2026-12</td>
+<td nowrap><b>六十甲子</b></td>
+<td align="right" nowrap><b>518,400</b></td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="center">●</td>
+<td align="right" nowrap><b>38.58&nbsp;GB</b></td>
+</tr>
+</tbody>
+</table>
+
+**896,313,600** 解读总段数 · 原始数据 **2.362&nbsp;TB**
 
 ## 一、项目背景与现状
 
@@ -30,7 +122,7 @@
 
 ## 二、研究方法与工程实现
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-zh-dark.svg"><img src="./docs/guide/overview-zh.svg" alt="17 集课程整理为 26,337 条笔记。排盘引擎根据出生信息排出十二宫。日期索引指向 518,400 张命盘的解读。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-zh-dark.svg"><img src="./docs/guide/overview-zh.svg" alt="17 集课程整理为 26,337 条笔记。排盘引擎根据出生信息排出十二宫。日期索引指向 518,400 张命盘的解读。" width="100%"></picture></p>
 
 <p align="center"><a href="#reading-example">课堂校读</a> · <a href="#chart-example">排盘示例</a> · <a href="#index-example">离线检索</a> · <a href="#results">看成果</a></p>
 
@@ -77,11 +169,11 @@
 
 经度相差 20°，地方时就差了 80 分钟。再计入当天约 −13 分钟的均时差，两个地点的[真太阳时](./lib/ziwei/true-solar-time.ts)恰好分在 23 点两侧。按默认的晚子时换日规则，一张盘用 2 月 1 日，另一张仍用 1 月 31 日。
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-zh-dark.svg"><img src="./docs/guide/solar-zh.svg" alt="东经 100° 为 21:56:56，仍为当日亥时。东经 120° 为 23:16:56，按次日子时排盘。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-zh-dark.svg"><img src="./docs/guide/solar-zh.svg" alt="东经 100° 为 21:56:56，仍为当日亥时。东经 120° 为 23:16:56，按次日子时排盘。" width="100%"></picture></p>
 
 **再看东经 120° 的这张盘。** [排盘入口](./lib/ziwei/chart-entry.ts)把校正后的日期和时辰交给[排盘引擎](./lib/ziwei/algorithm.ts)。下图只列十四主星。先看底排绿色的丑宫，命宫主星是天机。沿三角形看过去，巳宫有巨门，酉宫有天同。再看对面的未宫，主星是天梁。
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-zh-dark.svg"><img src="./docs/guide/chart-zh.svg" alt="命宫在丑，主星天机。巳为官禄宫，酉为财帛宫，未为迁移宫。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-zh-dark.svg"><img src="./docs/guide/chart-zh.svg" alt="命宫在丑，主星天机。巳为官禄宫，酉为财帛宫，未为迁移宫。" width="100%"></picture></p>
 
 课堂示例从巳出发，这里从丑出发。三角形的三个角没有变，**对宫却从亥换到了未**。可以回到[刚才的三张图](#reading-example)对照。
 
@@ -102,7 +194,7 @@
 
 以 1985 年 7 月 4 日 20:10 在上海出生的男性为例。离线查询工具把钟表时间换成真太阳时，再查到乙丑年五月十七日。加上戌时和性别，就得到命盘编号 `01-05-17-10-male`。
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-zh-dark.svg"><img src="./docs/guide/lookup-zh.svg" alt="上海样例的命盘编号为 01-05-17-10-male，对应文件 jiazi-01-yichou.jsonl.zst。" width="600"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-zh-dark.svg"><img src="./docs/guide/lookup-zh.svg" alt="上海样例的命盘编号为 01-05-17-10-male，对应文件 jiazi-01-yichou.jsonl.zst。" width="100%"></picture></p>
 
 编号开头的 `01` 对应乙丑。这份文件约 652 MB，加上索引和工具，合计约 **666 MB**。用[下面的查询命令](#offline)读取这张盘，可以分别查看本命、十二步大限和 1 至 120 岁的流年解读。
 
@@ -127,7 +219,7 @@
 
 每张命盘按 13 个主题展开。本命有 13 段解读，十二步大限有 156 段，120 个流年有 1,560 段，合计 **1,729 段**。
 
-<p align="center"><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-zh-dark.svg"><img src="./docs/guide/dataset-zh.svg" alt="紫微斗数数据集，原始 2.362 TB，压缩后 38.58 GB。518,400 张命盘，每张 1,729 段，共 896,313,600 段解读。" width="600"></picture></a></p>
+<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-zh-dark.svg"><img src="./docs/guide/dataset-zh.svg" alt="紫微斗数数据集，原始 2.362 TB，压缩后 38.58 GB。518,400 张命盘，每张 1,729 段，共 896,313,600 段解读。" width="100%"></picture></a></p>
 
 **[下载最终版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [按日期查一张盘](#offline) · [文件清单](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 校验表](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 
