@@ -37,19 +37,20 @@
 </tbody>
 </table>
 
-**命盤數據集**
+**命盤數據集** · 896,313,600 解讀總段數 · 原始數據 **2.362&nbsp;TB**
 
 <table>
 <thead>
 <tr>
-<th width="150" align="left" nowrap>版本</th>
-<th width="120" align="left" nowrap>發布</th>
-<th width="180" align="left" nowrap>收錄範圍</th>
-<th width="120" align="right" nowrap>命盤</th>
-<th width="100" align="center" nowrap>本命</th>
-<th width="110" align="center" nowrap>大限</th>
-<th width="100" align="center" nowrap>流年</th>
-<th width="160" align="right" nowrap>壓縮後</th>
+<th width="140" align="left" nowrap>版本</th>
+<th width="110" align="left" nowrap>發布</th>
+<th width="170" align="left" nowrap>收錄範圍</th>
+<th width="110" align="right" nowrap>命盤</th>
+<th width="90" align="center" nowrap>本命</th>
+<th width="100" align="center" nowrap>大限</th>
+<th width="90" align="center" nowrap>流年</th>
+<th width="140" align="right" nowrap>原始數據</th>
+<th width="140" align="right" nowrap>壓縮後</th>
 </tr>
 </thead>
 <tbody>
@@ -59,6 +60,7 @@
 <td nowrap>1924–1983&nbsp;年</td>
 <td align="right" nowrap>518,400</td>
 <td colspan="3" align="center" nowrap>樣本</td>
+<td align="right" nowrap>—</td>
 <td align="right" nowrap>5.5&nbsp;GB</td>
 </tr>
 <tr>
@@ -69,6 +71,7 @@
 <td align="center">●</td>
 <td align="center">○</td>
 <td align="center">○</td>
+<td align="right" nowrap>約&nbsp;57&nbsp;GB</td>
 <td align="right" nowrap>161&nbsp;MB</td>
 </tr>
 <tr>
@@ -79,6 +82,7 @@
 <td align="center">●</td>
 <td align="center">○</td>
 <td align="center">○</td>
+<td align="right" nowrap>68.52&nbsp;GB</td>
 <td align="right" nowrap>332&nbsp;MB</td>
 </tr>
 <tr>
@@ -89,6 +93,7 @@
 <td align="center">●</td>
 <td align="center">●</td>
 <td align="center">●</td>
+<td align="right" nowrap><b>1.790&nbsp;TB</b></td>
 <td align="right" nowrap>30.16&nbsp;GB</td>
 </tr>
 <tr>
@@ -99,12 +104,11 @@
 <td align="center">●</td>
 <td align="center">●</td>
 <td align="center">●</td>
+<td align="right" nowrap><b>2.362&nbsp;TB</b></td>
 <td align="right" nowrap><b>38.58&nbsp;GB</b></td>
 </tr>
 </tbody>
 </table>
-
-**896,313,600** 解讀總段數 · 原始數據 **2.362&nbsp;TB**
 
 ## 一、計畫背景與現狀
 
