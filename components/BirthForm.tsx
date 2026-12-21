@@ -1,11 +1,11 @@
 'use client';
-import { useState, useMemo, useEffect } from 'react';
+import { useRef, useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import type { BirthInfo } from '@/lib/ziwei/types';
 import { SHICHEN } from '@/lib/ziwei/constants';
 import { useTheme } from '@/components/ThemeProvider';
 import { PROVINCES } from '@/lib/ziwei/cities';
-import { formToBirthInfo, formToTrueSolarTime } from '@/lib/ziwei/share';
+import { formToBirthInfo, formToTrueSolarTime, formToJson, jsonToForm } from '@/lib/ziwei/share';
 
 export interface BirthFormState {
   name: string;
@@ -59,6 +59,39 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
 
   const [touched, setTouched] = useState<Record<string, boolean>>({});
   const [submitAttempted, setSubmitAttempted] = useState(false);
+  const [importError, setImportError] = useState('');
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  // ─── 导入 / 导出命盘信息（#114） ─────────────────────────
+  const handleExport = () => {
+    const json = formToJson(form);
+    const blob = new Blob([JSON.stringify(json, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const who = form.name ? form.name : '命盘';
+    const stamp = `${form.year || 'XXXX'}${form.month.padStart(2, '0')}${form.day.padStart(2, '0')}`;
+    a.href = url;
+    a.download = `${who}-${stamp}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const handleImportFile = async (file: File) => {
+    setImportError('');
+    try {
+      const text = await file.text();
+      const parsed = jsonToForm(JSON.parse(text));
+      if (!parsed) {
+        setImportError('不是本站导出的命盘文件，或版本不兼容');
+        return;
+      }
+      setForm({ ...form, ...parsed });
+      setTouched({});
+      setSubmitAttempted(false);
+    } catch {
+      setImportError('文件解析失败，请确认是有效的 JSON');
+    }
+  };
 
   // 表单状态变化时实时同步给父级（合盘等场景下父级靠这个收集双方数据）
   useEffect(() => {
@@ -199,6 +232,49 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
       <h3 style={{ color: goldText, fontSize: '12px', letterSpacing: '0.4em', textAlign: 'center', marginBottom: '20px', fontWeight: 500 }}>
         ── 输入生辰八字 ──
       </h3>
+
+      {/* ── 导入 / 导出命盘信息 ── */}
+      <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '12px', marginBottom: '8px' }}>
+        <button
+          type="button"
+          onClick={() => fileInputRef.current?.click()}
+          style={{ fontSize: '11px', color: goldText, background: 'none', border: 'none', cursor: 'pointer', padding: 0, letterSpacing: '0.05em' }}
+        >
+          导入命盘
+        </button>
+        <button
+          type="button"
+          onClick={handleExport}
+          disabled={!form.year || !form.month || !form.day}
+          style={{ fontSize: '11px', color: form.year && form.month && form.day ? goldText : (isDark ? 'rgba(212,168,67,0.35)' : 'rgba(122,80,8,0.35)'), background: 'none', border: 'none', cursor: form.year && form.month && form.day ? 'pointer' : 'not-allowed', padding: 0, letterSpacing: '0.05em' }}
+        >
+          导出命盘
+        </button>
+        <input
+          ref={fileInputRef}
+          type="file"
+          accept=".json,application/json"
+          style={{ display: 'none' }}
+          onChange={e => {
+            const file = e.target.files?.[0];
+            if (file) handleImportFile(file);
+            e.target.value = '';
+          }}
+        />
+      </div>
+      <AnimatePresence>
+        {importError && (
+          <motion.p
+            initial={{ opacity: 0, y: -4 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -4 }}
+            transition={{ duration: 0.18 }}
+            style={{ color: errorClr, fontSize: '11px', textAlign: 'right', marginBottom: '8px' }}
+          >
+            ✕ {importError}
+          </motion.p>
+        )}
+      </AnimatePresence>
 
       {/* ── 进度条 ── */}
       <div style={{ display: 'flex', gap: '4px', marginBottom: '20px' }}>
