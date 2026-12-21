@@ -12,6 +12,8 @@
 
 </div>
 
+**公式サイト** · [ouranic.ai](https://ouranic.ai/?from=gh-readme-ja) · [ouranic.cn](https://ouranic.cn/?from=gh-readme-ja)（中国本土向け）
+
 **講義の校訂** · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash
 
 <table>
