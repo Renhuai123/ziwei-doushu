@@ -12,7 +12,7 @@
 
 </div>
 
-**Product site** · [ouranic.ai](https://ouranic.ai/?from=gh-readme-en)
+**Product site** · International [ouranic.ai](https://ouranic.ai/?from=gh-readme-en) · Mainland China [ouranic.cn](https://ouranic.cn/?from=gh-readme-en)
 
 **Lecture archive** · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash
 

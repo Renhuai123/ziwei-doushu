@@ -12,7 +12,7 @@
 
 </div>
 
-**產品網站** · [ouranic.cn](https://ouranic.cn/?from=gh-readme-hant)
+**產品網站** · 國內 [ouranic.cn](https://ouranic.cn/?from=gh-readme-hant) · 海外 [ouranic.ai](https://ouranic.ai/?from=gh-readme-hant)
 
 **課堂校讀** · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash
 
