@@ -10,9 +10,9 @@
 
 [简体中文](./README.md) · [繁體中文](./README.zh-Hant.md) · [English](./README.en.md) · **日本語**
 
-</div>
-
 **製品サイト** · 海外 [ouranic.ai](https://ouranic.ai/?from=gh-readme-ja) · 中国国内 [ouranic.cn](https://ouranic.cn/?from=gh-readme-ja)
+
+</div>
 
 **講義の校訂** · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash
 
