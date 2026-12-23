@@ -145,6 +145,31 @@ const fail = (m: string) => { bad++; console.log(`  ❌ ${m}`); };
   if (!bad) console.log('  ✅ 闰月三十日保留三十日，1944 闰四月三十两种口径主星与 iztro 原盘一致');
 }
 
+/* ── ⑥ 保持闰月：闰月 30 天、本月 29 天时，三十日也要排得出盘 ──────── */
+{
+  console.log('⑥ 闰月三十日在 origin-month 下排得出盘');
+  // 1900–2050 年里「闰月 30 天、同名本月 29 天」的全部 14 个生日
+  const days: Array<[number, number, number]> = [
+    [1906, 6, 21], [1914, 7, 22], [1919, 9, 23], [1925, 6, 20], [1936, 5, 20], [1938, 9, 23], [1941, 8, 22],
+    [1944, 6, 20], [1952, 7, 21], [1955, 5, 21], [2017, 8, 21], [2036, 8, 21], [2047, 7, 22], [2050, 5, 20],
+  ];
+  for (const [y, m, d] of days) {
+    const birth = { year: y, month: m, day: d, hour: 6, gender: 'female' } as const;
+    try {
+      const chart = generateChart(birth, { leapMonth: 'origin-month' });
+      const { lunarDay } = chart.lunarInfo;
+      if (lunarDay !== 30) fail(`origin-month @ ${y}-${m}-${d} 农历日 = ${lunarDay}，应为 30`);
+      // 整个闰月归本月与保持闰月，安星月份相同，主星应逐宫一致
+      const stars = (c: ReturnType<typeof generateChart>) =>
+        c.palaces.map((p) => `${p.branch}:${p.stars.filter((s) => s.type === 'major').map((s) => s.name).sort().join('')}`).sort().join(' ');
+      if (stars(chart) !== stars(generateChart(birth, { leapMonth: 'prev-month' }))) fail(`origin-month @ ${y}-${m}-${d} 主星与 prev-month 不一致`);
+    } catch (e) {
+      fail(`origin-month @ ${y}-${m}-${d} 排盘抛错：${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+  if (!bad) console.log(`  ✅ ${days.length} 个生日全部排出，农历日为三十`);
+}
+
 if (bad) {
   console.error(`\n❌ ${bad} 项不符 —— 闰月归属 policy 校验或口径与定义不一致，会导致整盘错位。`);
   process.exit(1);

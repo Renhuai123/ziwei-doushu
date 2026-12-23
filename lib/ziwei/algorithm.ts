@@ -491,12 +491,14 @@ export function generateChart(
   const { lunarYear: effYear, lunarMonth: effMonth, lunarDay: effDay, isLeapMonth: effLeap } = effectiveLunar;
   if (
     leapMode !== 'split' && effectiveLunar.rawLunarMonth < 0 &&
-    !lunarMonthHasDay(effYear, effLeap ? -effMonth : effMonth, effDay)
+    (leapMode === 'origin-month' || !lunarMonthHasDay(effYear, effLeap ? -effMonth : effMonth, effDay))
   ) {
     // 闰月三十日、归属的本月/下月只有 29 天（#112）：byLunar 不接受这个日期，截成二十九日又会整盘错位。
     // 改用公历日期交给 iztro，由 fixLeap 决定月份归属并保留三十日：
-    //   prev-month → fixLeap=false（整个闰月归本月）
-    //   next-month → fixLeap=true（三十日在下半月，归下月）
+    //   prev-month   → fixLeap=false（整个闰月归本月）
+    //   next-month   → fixLeap=true（三十日在下半月，归下月）
+    //   origin-month → fixLeap=false。保持闰月一律走这里：byLunar 拿本月的天数去查闰月，
+    //                  闰月 30 天、本月 29 天时会报「only 29 days」排不出盘（SylarLong/iztro#320）。
     astrolabe = astro.bySolar(`${year}-${month}-${day}`, hour, iztroGender, leapMode === 'next-month', 'zh-CN');
   } else if (leapMode !== 'split' && effectiveLunar.rawLunarMonth < 0) {
       // 闰月生人 → 按用户选项切换月份归属
