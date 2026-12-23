@@ -185,21 +185,26 @@ export function resolveEffectiveLunarDate(
     lunarYear += 1;
   }
 
-  let lunarDay = rawLunarDay;
-  try {
-    const monthKey = isLeapMonth ? -lunarMonth : lunarMonth;
-    const dayCount = LunarMonth.fromYm(lunarYear, monthKey)?.getDayCount?.();
-    if (typeof dayCount === 'number' && dayCount > 0 && lunarDay > dayCount) lunarDay = dayCount;
-  } catch { /* 查不到月信息则保留原日，维持下游既有容错 */ }
-
+  // 不截日期（#112）：闰月三十日归到只有 29 天的本月/下月时，仍是「三十日」出生。
+  // 截成二十九日会让主星和按日安的星整盘错位；generateChart 对这种日期改走 bySolar。
   return {
     lunarYear,
     lunarMonth,
-    lunarDay,
+    lunarDay: rawLunarDay,
     isLeapMonth,
     rawLunarMonth,
     rawLunarDay,
   };
+}
+
+/** 该农历月（闰月传负数）是否有这一天；查不到月信息时按存在处理，维持下游既有容错。 */
+function lunarMonthHasDay(lunarYear: number, monthKey: number, lunarDay: number): boolean {
+  try {
+    const dayCount = LunarMonth.fromYm(lunarYear, monthKey)?.getDayCount?.();
+    return !(typeof dayCount === 'number' && dayCount > 0 && lunarDay > dayCount);
+  } catch {
+    return true;
+  }
 }
 
 // ─── 农历信息（兼容保留）────────────────────────────────────────
@@ -483,7 +488,17 @@ export function generateChart(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let astrolabe: any;
 
-  if (leapMode !== 'split' && effectiveLunar.rawLunarMonth < 0) {
+  const { lunarYear: effYear, lunarMonth: effMonth, lunarDay: effDay, isLeapMonth: effLeap } = effectiveLunar;
+  if (
+    leapMode !== 'split' && effectiveLunar.rawLunarMonth < 0 &&
+    !lunarMonthHasDay(effYear, effLeap ? -effMonth : effMonth, effDay)
+  ) {
+    // 闰月三十日、归属的本月/下月只有 29 天（#112）：byLunar 不接受这个日期，截成二十九日又会整盘错位。
+    // 改用公历日期交给 iztro，由 fixLeap 决定月份归属并保留三十日：
+    //   prev-month → fixLeap=false（整个闰月归本月）
+    //   next-month → fixLeap=true（三十日在下半月，归下月）
+    astrolabe = astro.bySolar(`${year}-${month}-${day}`, hour, iztroGender, leapMode === 'next-month', 'zh-CN');
+  } else if (leapMode !== 'split' && effectiveLunar.rawLunarMonth < 0) {
       // 闰月生人 → 按用户选项切换月份归属
       const lunarDateStr = `${effectiveLunar.lunarYear}-${effectiveLunar.lunarMonth}-${effectiveLunar.lunarDay}`;
       astrolabe = astro.byLunar(
