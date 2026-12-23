@@ -18,7 +18,7 @@
     "framer-motion": "^11.3.0",
     "html2canvas": "^1.4.1",
     "ioredis": "^5.10.1",
-    "iztro": "^2.5.8",
+    "iztro": "^2.7.1",
     "lunar-javascript": "^1.7.3",
     "next": "^16.4.6",
     "pg": "^8.20.0",
