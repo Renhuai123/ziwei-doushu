@@ -6,6 +6,7 @@ import { SHICHEN } from '@/lib/ziwei/constants';
 import { useTheme } from '@/components/ThemeProvider';
 import { PROVINCES } from '@/lib/ziwei/cities';
 import { formToBirthInfo, formToTrueSolarTime } from '@/lib/ziwei/share';
+import { BIRTH_YEAR_MAX, BIRTH_YEAR_MIN, birthYearOptions, isBirthYearInRange } from '@/lib/ziwei/birth-year';
 
 export interface BirthFormState {
   name: string;
@@ -83,7 +84,7 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
 
   const errors = {
     year: !form.year ? '请选择出生年份'
-      : y < 1900 || y > 2026 ? '年份范围：1900–2026'
+      : !isBirthYearInRange(y) ? `年份范围：${BIRTH_YEAR_MIN}–${BIRTH_YEAR_MAX}`
       : '',
     month: !form.month ? '请选择月份' : '',
     day: !form.day ? '请选择日期'
@@ -238,7 +239,7 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
               required
             >
               <option value="">年份</option>
-              {Array.from({ length: 127 }, (_, i) => 2026 - i).map(yr => (
+              {birthYearOptions().map(yr => (
                 <option key={yr} value={String(yr)}>{yr}</option>
               ))}
             </select>
