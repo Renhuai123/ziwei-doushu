@@ -2,7 +2,7 @@
 
 # 紫微斗數 · 開源排盤引擎
 
-### 算法是公開的傳統智慧，不應該被鎖在圍牆裡
+### 演算法是公開的傳統智慧，不應該被鎖在圍牆裡
 
 [![CI](https://github.com/Renhuai123/ziwei-doushu/actions/workflows/ci.yml/badge.svg)](https://github.com/Renhuai123/ziwei-doushu/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](./LICENSE)
@@ -231,7 +231,7 @@
 
 **518,400 張盤從哪裡來？** 六十甲子中，每個年次分 12 個有效農曆月，每月按 30 個日期編號，每天分 12 個時辰，再分男女，得到 `60 × 12 × 30 × 12 × 2` 種組合。每種組合對應一個命盤編號。解讀由 Ouranic v3.2 按規則生成，適合查閱、比較和復算。這裡統計的是程式生成的內容，不能據此衡量現實預測的準確率。
 
-隨附的歷法索引覆蓋公元前 4713 年到公元 2099 年，共 2,488,070 天。另有 241 個國家和地區的 35,050 個地點可查真太陽時，以及 6,220,800 條流月、流日、流時移宮記錄。
+隨附的曆法索引覆蓋公元前 4713 年到公元 2099 年，共 2,488,070 天。另有 241 個國家和地區的 35,050 個地點可查真太陽時，以及 6,220,800 條流月、流日、流時移宮記錄。
 
 <a name="一本輪更新2026-12-15"></a>
 
@@ -369,7 +369,7 @@ node query-offline.mjs --date 1985-07-04 --time 20:10 --gender male --city 上�
 | 配套資料 | 241 個國家和地區、35,050 個地點的真太陽時資料，《天紀》陽宅 64 卦表 |
 | 發佈文件 | 60 個甲子檔案、3 個配套資料檔案、查詢腳本、清單、校驗檔案，共 66 個 |
 
-JSONL 原始大小為 2,362,348,330,494 字節，約 2.36 TB。處理時建議邊解壓邊讀。例如，安裝 [jq](https://jqlang.org/) 後，可以這樣查看乙丑文件的第一條記錄。
+JSONL 原始大小為 2,362,348,330,494 位元組，約 2.36 TB。處理時建議邊解壓邊讀。例如，安裝 [jq](https://jqlang.org/) 後，可以這樣查看乙丑文件的第一條記錄。
 
 ```bash
 zstd -dc --long=27 jiazi-01-yichou.jsonl.zst | head -n 1 | jq '{k, jzName, wxj, mingBranch, natalKeys: (.natal|keys), daxianSteps: (.daxian|length), liunianAges: (.liunian|length), flow12: (.flow12|length)}'
