@@ -1,5 +1,7 @@
 import type { BirthFormState } from '@/components/BirthForm';
 import type { BirthInfo } from './types';
+import { PROVINCES } from './cities';
+import { BIRTH_YEAR_MAX, BIRTH_YEAR_MIN } from './birth-year';
 import { calculateTrueSolarTime, resolveZiweiDayOffset, shiftGregorianDate } from './true-solar-time';
 
 function isValidLongitude(longitude: number): boolean {
@@ -56,7 +58,7 @@ export function formToBirthInfo(form: BirthFormState): BirthInfo {
  *
  * 与分享链接（formToSearchParams）的区别：分享链接是短键 + 只保留非默认值，
  * 适合放进 URL；JSON 文件是给人存档、备份、手工编辑的，所以键名写全、带
- * schema 版本号，导入时逐字段校验。两者都只搬 BirthFormState，不含排盘结果。
+ * schema 版本号，导入时逐字段校验（见 jsonToForm）。两者都只搬 BirthFormState，不含排盘结果。
  */
 export const BIRTH_FORM_JSON_VERSION = 1;
 
@@ -99,31 +101,51 @@ function isRecord(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
 }
 
-function asString(v: unknown, fallback: string): string {
-  return typeof v === 'string' ? v : fallback;
+/** 只收 "8"、8、"08" 这类 1 到 4 位的整数写法；越界或带别的字符返回 null */
+function intInRange(v: unknown, min: number, max: number): number | null {
+  const text = typeof v === 'number' ? String(v) : typeof v === 'string' ? v.trim() : '';
+  if (!/^\d{1,4}$/.test(text)) return null;
+  const n = Number(text);
+  return n >= min && n <= max ? n : null;
 }
 
-/** 导入校验：返回 null 表示不是本仓库的命盘文件或版本不兼容。
- *  字段级问题不整体拒绝，而是回退到默认值——这样手工编辑过、缺了一两个字段
- *  的文件仍能导入，由 BirthForm 自身的日期校验兜底。 */
-export function jsonToForm(raw: unknown): Partial<BirthFormState> | null {
+/** 导入校验：返回 null 表示不是本仓库的命盘文件、版本不兼容，或出生日期不正确。
+ *
+ *  文件可能手工改过，坏字段不能悄悄换成别的值，否则会排出一张看着正常的错盘
+ *  （原先 clockHour 写成 '99'，日期会推后四天）：
+ *   · 出生日期：缺了、越界或不存在（2 月 30 日），整份不收；
+ *   · 出生时间：写坏了按「时辰不详」处理，由表单提示用户重选；
+ *   · 出生地：只认内置城市表，经度取表里的；对不上就留空，不作校正。 */
+export function jsonToForm(raw: unknown): BirthFormState | null {
   if (!isRecord(raw)) return null;
   if (raw.$schema !== 'ziwei-doushu/birth-form') return null;
   if (raw.version !== BIRTH_FORM_JSON_VERSION) return null;
-  const gender = raw.gender === 'female' ? 'female' : 'male';
-  const longitude = typeof raw.longitude === 'number' && isValidLongitude(raw.longitude) ? raw.longitude : 120;
+
+  const year = intInRange(raw.year, BIRTH_YEAR_MIN, BIRTH_YEAR_MAX);
+  const month = intInRange(raw.month, 1, 12);
+  const day = intInRange(raw.day, 1, 31);
+  if (year === null || month === null || day === null) return null;
+  const date = new Date(Date.UTC(year, month - 1, day));
+  if (date.getUTCMonth() !== month - 1 || date.getUTCDate() !== day) return null;
+
+  const hour = intInRange(raw.clockHour, 0, 23);
+  const minute = intInRange(raw.clockMinute, 0, 59);
+  const timeOk = hour !== null && minute !== null;
+
+  const city = PROVINCES.find(p => p.name === raw.province)?.cities.find(c => c.name === raw.city);
+
   return {
-    name: asString(raw.name, ''),
-    year: asString(raw.year, ''),
-    month: asString(raw.month, '1'),
-    day: asString(raw.day, '1'),
-    unknownTime: raw.unknownTime === true,
-    clockHour: asString(raw.clockHour, '8'),
-    clockMinute: asString(raw.clockMinute, '0'),
-    province: asString(raw.province, ''),
-    city: asString(raw.city, ''),
-    longitude,
-    gender,
+    name: typeof raw.name === 'string' ? raw.name.trim().slice(0, 40) : '',
+    year: String(year),
+    month: String(month),
+    day: String(day),
+    unknownTime: raw.unknownTime === true || !timeOk,
+    clockHour: timeOk ? String(hour) : '8',
+    clockMinute: timeOk ? String(minute) : '0',
+    province: city ? String(raw.province) : '',
+    city: city ? city.name : '',
+    longitude: city ? city.longitude : 120,
+    gender: raw.gender === 'female' ? 'female' : 'male',
   };
 }
 

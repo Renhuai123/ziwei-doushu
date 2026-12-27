@@ -76,23 +76,31 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
     a.href = url;
     a.download = `${who}-${stamp}.json`;
     a.click();
-    URL.revokeObjectURL(url);
+    // 晚一点再释放：个别浏览器还没存完就释放，会存不下来
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
 
   const handleImportFile = async (file: File) => {
     setImportError('');
+    // 正常的命盘文件不到 1 KB
+    if (file.size > 100 * 1024) {
+      setImportError('文件过大');
+      return;
+    }
     try {
-      const text = await file.text();
-      const parsed = jsonToForm(JSON.parse(text));
+      const raw = JSON.parse(await file.text());
+      const parsed = jsonToForm(raw);
       if (!parsed) {
-        setImportError('不是本站导出的命盘文件，或版本不兼容');
+        setImportError('文件无法识别，或出生日期不正确');
         return;
       }
-      setForm({ ...form, ...parsed });
+      // 读文件要等一会儿，以当时最新的表单为底，别把期间的改动盖回去
+      setForm(prev => ({ ...prev, ...parsed }));
       setTouched({});
       setSubmitAttempted(false);
+      if (parsed.unknownTime && raw.unknownTime !== true) setImportError('文件中的出生时间不正确，请重新选择');
     } catch {
-      setImportError('文件解析失败，请确认是有效的 JSON');
+      setImportError('文件格式不正确');
     }
   };
 
@@ -470,7 +478,7 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
           <input
             type="checkbox"
             checked={form.unknownTime}
-            onChange={e => setForm({ ...form, unknownTime: e.target.checked })}
+            onChange={e => { setForm({ ...form, unknownTime: e.target.checked }); setImportError(''); }}
             style={{ width: '14px', height: '14px', borderRadius: '4px', cursor: 'pointer' }}
           />
           <span style={{ fontSize: '10px', color: isDark ? 'rgba(165,185,210,0.7)' : 'rgba(140,100,20,0.45)' }}>
