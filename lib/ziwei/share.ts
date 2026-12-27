@@ -52,6 +52,81 @@ export function formToBirthInfo(form: BirthFormState): BirthInfo {
   };
 }
 
+/** 命盘 JSON 导入/导出（#114）
+ *
+ * 与分享链接（formToSearchParams）的区别：分享链接是短键 + 只保留非默认值，
+ * 适合放进 URL；JSON 文件是给人存档、备份、手工编辑的，所以键名写全、带
+ * schema 版本号，导入时逐字段校验。两者都只搬 BirthFormState，不含排盘结果。
+ */
+export const BIRTH_FORM_JSON_VERSION = 1;
+
+export interface BirthFormJson extends Record<string, unknown> {
+  $schema: 'ziwei-doushu/birth-form';
+  version: number;
+  name: string;
+  year: string;
+  month: string;
+  day: string;
+  unknownTime: boolean;
+  clockHour: string;
+  clockMinute: string;
+  province: string;
+  city: string;
+  longitude: number;
+  gender: 'male' | 'female';
+}
+
+/** BirthFormState → 可直接 JSON.stringify 的普通对象 */
+export function formToJson(form: BirthFormState): BirthFormJson {
+  return {
+    $schema: 'ziwei-doushu/birth-form',
+    version: BIRTH_FORM_JSON_VERSION,
+    name: form.name ?? '',
+    year: form.year ?? '',
+    month: form.month ?? '',
+    day: form.day ?? '',
+    unknownTime: !!form.unknownTime,
+    clockHour: form.clockHour ?? '8',
+    clockMinute: form.clockMinute ?? '0',
+    province: form.province ?? '',
+    city: form.city ?? '',
+    longitude: typeof form.longitude === 'number' ? form.longitude : 120,
+    gender: form.gender === 'female' ? 'female' : 'male',
+  };
+}
+
+function isRecord(v: unknown): v is Record<string, unknown> {
+  return typeof v === 'object' && v !== null && !Array.isArray(v);
+}
+
+function asString(v: unknown, fallback: string): string {
+  return typeof v === 'string' ? v : fallback;
+}
+
+/** 导入校验：返回 null 表示不是本仓库的命盘文件或版本不兼容。
+ *  字段级问题不整体拒绝，而是回退到默认值——这样手工编辑过、缺了一两个字段
+ *  的文件仍能导入，由 BirthForm 自身的日期校验兜底。 */
+export function jsonToForm(raw: unknown): Partial<BirthFormState> | null {
+  if (!isRecord(raw)) return null;
+  if (raw.$schema !== 'ziwei-doushu/birth-form') return null;
+  if (raw.version !== BIRTH_FORM_JSON_VERSION) return null;
+  const gender = raw.gender === 'female' ? 'female' : 'male';
+  const longitude = typeof raw.longitude === 'number' && isValidLongitude(raw.longitude) ? raw.longitude : 120;
+  return {
+    name: asString(raw.name, ''),
+    year: asString(raw.year, ''),
+    month: asString(raw.month, '1'),
+    day: asString(raw.day, '1'),
+    unknownTime: raw.unknownTime === true,
+    clockHour: asString(raw.clockHour, '8'),
+    clockMinute: asString(raw.clockMinute, '0'),
+    province: asString(raw.province, ''),
+    city: asString(raw.city, ''),
+    longitude,
+    gender,
+  };
+}
+
 /** BirthFormState → URLSearchParams（用于分享链接） */
 export function formToSearchParams(form: BirthFormState): URLSearchParams {
   const p = new URLSearchParams();
