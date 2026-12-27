@@ -296,7 +296,7 @@ Open [localhost:3000/chart](http://localhost:3000/chart). Charting runs in the b
 | Feature | Notes |
 |---|---|
 | True solar time | Longitude offset plus the equation of time, so births near hour boundaries are not off by one double-hour |
-| China DST | 1986–1991 daylight-saving periods are detected (not subtracted automatically; convert the clock reading with `clock-adjust.ts` once the user confirms) |
+| Daylight saving | Mainland China 1986–1991 ([dst-cn.ts](./lib/ziwei/dst-cn.ts)) and the Hong Kong, Macao and Taiwan records ([dst-regions.ts](./lib/ziwei/dst-regions.ts)) are detected (not subtracted automatically; convert the clock reading with `clock-adjust.ts` once the user confirms) |
 | Leap months | Four configurable conventions (previous month / next month / split by day / same month) |
 | Late Zi hour | 23:00–23:59 is charted on the next day, 00:00–00:59 on the same day; with a birthplace the cutoff uses true solar time (same as the hour branch); switchable |
 | Star brightness | 7 levels (庙 旺 得 利 平 不 陷); brightness tables of different schools are switchable, not hard-coded |

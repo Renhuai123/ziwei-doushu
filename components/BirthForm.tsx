@@ -8,7 +8,7 @@ import { PROVINCES } from '@/lib/ziwei/cities';
 import { formToBirthInfo, formToTrueSolarTime } from '@/lib/ziwei/share';
 import { BIRTH_YEAR_MAX, BIRTH_YEAR_MIN, birthYearOptions, isBirthYearInRange } from '@/lib/ziwei/birth-year';
 import { isChinaDST } from '@/lib/ziwei/dst-cn';
-import { dstRegionForProvince, isRegionDST } from '@/lib/ziwei/dst-regions';
+import { DST_REGION_LABEL, dstRegionForProvince, isRegionDST } from '@/lib/ziwei/dst-regions';
 
 export interface BirthFormState {
   name: string;
@@ -79,17 +79,14 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
   const offsetMin = Math.round(solarTime.totalCorrectionMinutes);
   const shichenInfo = SHICHEN[branch];
 
-  // 夏令时提示（只提示、不自动减 1 小时，见 dst-cn.ts 文件头）：
-  //   · 中国大陆 1986–1991 → dst-cn.ts
-  //   · 台湾地区 / 中国香港 → dst-regions.ts（Issue #121）
-  //   · 港澳台以外的海外出生地暂无夏令时表，不提示
+  // 出生当天当地钟表是否拨快过 1 小时（只提示、不自动减，见 dst-cn.ts 文件头）。
+  // 没选出生地、时辰不详时不提示。
   const dstRegion = dstRegionForProvince(form.province);
   const dstHit = (() => {
-    if (!form.year || !form.month || !form.day) return false;
+    if (form.unknownTime || !form.year || !form.month || !form.day) return false;
     const y = parseInt(form.year); const m = parseInt(form.month); const d = parseInt(form.day);
     if (dstRegion) return isRegionDST(dstRegion, y, m, d);
-    if (form.province && !form.province.includes('澳门')) return isChinaDST(y, m, d);
-    return false;
+    return form.province ? isChinaDST(y, m, d) : false;
   })();
 
   // ─── 校验逻辑 ───────────────────────────────────────────
@@ -387,10 +384,9 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
               key="dst-hint"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              style={{ fontSize: '10px', lineHeight: 1.5, marginTop: '6px', color: isDark ? 'rgba(255,205,130,0.9)' : 'rgba(160,100,10,0.75)' }}
+              style={{ fontSize: '12px', lineHeight: 1.5, marginTop: '6px', color: isDark ? 'rgba(255,205,130,0.9)' : 'rgba(160,100,10,0.75)' }}
             >
-              * 该出生日期处于夏令时期间（{dstRegion ? (dstRegion === 'tw' ? '台湾地区' : '中国香港') : '中国大陆'}）。
-              若填写的是当年钟表读数，实际标准时间应减 1 小时；若已换算为标准时间则无需调整。
+              出生当天，{dstRegion ? DST_REGION_LABEL[dstRegion] : '中国大陆'}的钟表比标准时间快 1 小时。若填写的是当年钟表读数，请减去 1 小时。
             </motion.p>
           )}
         </div>

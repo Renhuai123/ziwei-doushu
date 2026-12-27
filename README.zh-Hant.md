@@ -478,7 +478,7 @@ npm test
 
 | 要核對的地方 | 相關程式碼 |
 | --- | --- |
-| 出生時間 | [真太陽時](./lib/ziwei/true-solar-time.ts)按經度差和均時差校正。遇到[中國夏令時](./lib/ziwei/dst-cn.ts)，先確認鐘錶讀數，再[換算成標準時間](./lib/ziwei/clock-adjust.ts)。 |
+| 出生時間 | [真太陽時](./lib/ziwei/true-solar-time.ts)按經度差和均時差校正。出生當天實行[中國大陸夏令時](./lib/ziwei/dst-cn.ts)或[港澳臺夏令時](./lib/ziwei/dst-regions.ts)的，先確認鐘錶讀數，再[換算成標準時間](./lib/ziwei/clock-adjust.ts)。 |
 | 跨月和換日 | [曆法轉換](./lib/ziwei/lunar-solar.ts)和[流派設置](./lib/ziwei/school-config.ts)處理閏月和晚子時。預設將 23 時至午夜前的子時歸入次日。 |
 | 星曜與四化 | [亮度表](./lib/ziwei/school-data.ts)區分廟、旺、得、利、平、不、陷。[四化](./lib/ziwei/sihua.ts)包括生年、大限和流年。 |
 | 格局與合盤 | [格局](./lib/ziwei/patterns.ts)包括紫府同宮、日月並明、七殺朝斗等。[合盤](./lib/ziwei/heming-knowledge.ts)另有雙盤對照說明。 |
