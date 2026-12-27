@@ -8,7 +8,7 @@ on:
 
 jobs:
   check:
-    name: 类型检查 + 排盘回归
+    name: 类型检查 + 试编译 + 排盘回归
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +24,12 @@ jobs:
 
       - name: 类型检查
         run: npm run typecheck
+
+      # 页面和依赖有没有问题，类型检查看不全，要真编译一次
+      - name: 试编译
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
 
       - name: 排盘引擎回归
         run: npm test

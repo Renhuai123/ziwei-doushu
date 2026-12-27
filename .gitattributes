@@ -1,0 +1,13 @@
+# 文本文件入库一律用 LF，避免换行不同造成整份文件都显示改动
+* text=auto eol=lf
+
+# 图片、压缩包等二进制文件不处理（svg 是文本，不要列进来，否则看不到改动对比）
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.woff2 binary
+*.zst   binary
+*.gz    binary
