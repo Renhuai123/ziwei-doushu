@@ -25,6 +25,7 @@ npm test             # 排盘回归
 
 - 一个 PR 只做一件事，说明里写清改了什么、为什么。
 - **改排盘结果的**：附上对照证据（出处，或其他排盘软件的截图），并在 `scripts/regression/` 加回归测试、登记到 `package.json` 的 `test` 脚本。没有出处的口径改动一般不收。
+- **盘有没有变**：`golden-charts` 会把排盘结果和存下来的标准盘逐宫逐星对一遍，升级 `iztro` 也会经过这一关。报错里写着变在哪张盘、哪一宫。不是有意改的，就是改坏了；确实要改，先附依据，再跑 `npm run golden:update`，并在提交说明里写清为什么变。
 - CI 会在每次 push 和 PR 上跑同一套检查。
 
 ## 许可
@@ -37,4 +38,4 @@ npm test             # 排盘回归
 
 ---
 
-**English.** Issues and PRs are welcome. This repo is an open snapshot of the charting engine behind ouranic.cn; the interpretation database, AI prompts and all `/api/*` backend routes are not included, so AI features return 404 by design. For a chart you believe is wrong, please use the "Chart result question" form with full birth data and a reference result. Before opening a PR, run `npm ci`, `npm run typecheck` and `npm test`; changes to chart results need evidence and a regression test.
+**English.** Issues and PRs are welcome. This repo is an open snapshot of the charting engine behind ouranic.cn; the interpretation database, AI prompts and all `/api/*` backend routes are not included, so AI features return 404 by design. For a chart you believe is wrong, please use the "Chart result question" form with full birth data and a reference result. Before opening a PR, run `npm ci`, `npm run typecheck` and `npm test`; changes to chart results need evidence and a regression test. `golden-charts` compares every palace and star with stored reference charts; if a change is intended, run `npm run golden:update` and explain why in the commit message.
