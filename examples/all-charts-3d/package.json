@@ -1,0 +1,17 @@
+{
+  "name": "all-charts-3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node check.mjs",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "iztro": "2.5.8",
+    "playwright-core": "1.60.0"
+  }
+}
